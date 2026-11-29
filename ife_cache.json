@@ -200277,7 +200277,122 @@
       "ife_system": null,
       "ife_system_inferred": false,
       "ife_system_guess": "Oryx One",
-      "chapters": [],
+      "chapters": [
+        {
+          "t": "00:00",
+          "sec": 0,
+          "title": "Highlights and Introduction",
+          "ife": false
+        },
+        {
+          "t": "00:58",
+          "sec": 58,
+          "title": "Hamad International Airport Highlights and Overview",
+          "ife": false
+        },
+        {
+          "t": "02:03",
+          "sec": 123,
+          "title": "How Planes windshield get cleaned",
+          "ife": false
+        },
+        {
+          "t": "02:20",
+          "sec": 140,
+          "title": "Time to boarding QR-628 and seat overview",
+          "ife": false
+        },
+        {
+          "t": "02:37",
+          "sec": 157,
+          "title": "Tow Driver sleeping 😂",
+          "ife": false
+        },
+        {
+          "t": "02:43",
+          "sec": 163,
+          "title": "Window view from our seat",
+          "ife": false
+        },
+        {
+          "t": "03:17",
+          "sec": 197,
+          "title": "Pushback & GEnx Engine Startup Procedure",
+          "ife": false
+        },
+        {
+          "t": "06:20",
+          "sec": 380,
+          "title": "Taxi to Runway for Departure",
+          "ife": false
+        },
+        {
+          "t": "08:35",
+          "sec": 515,
+          "title": "Takeoff and Departure from Doha",
+          "ife": false
+        },
+        {
+          "t": "10:26",
+          "sec": 626,
+          "title": "Passing over Dubai",
+          "ife": false
+        },
+        {
+          "t": "11:06",
+          "sec": 666,
+          "title": "In-Flight Meal Service",
+          "ife": false
+        },
+        {
+          "t": "11:12",
+          "sec": 672,
+          "title": "Sunrise and some captures",
+          "ife": false
+        },
+        {
+          "t": "11:43",
+          "sec": 703,
+          "title": "THE BEST PART! Clouds Reflection over B787 Wings",
+          "ife": false
+        },
+        {
+          "t": "14:12",
+          "sec": 852,
+          "title": "Passing over farmlands",
+          "ife": false
+        },
+        {
+          "t": "14:32",
+          "sec": 872,
+          "title": "Descent & more better cloud reflection on wings",
+          "ife": false
+        },
+        {
+          "t": "17:10",
+          "sec": 1030,
+          "title": "Allama Iqbal International Airport Overview",
+          "ife": false
+        },
+        {
+          "t": "21:30",
+          "sec": 1290,
+          "title": "Final Approach",
+          "ife": false
+        },
+        {
+          "t": "22:28",
+          "sec": 1348,
+          "title": "Landing in Lahore",
+          "ife": false
+        },
+        {
+          "t": "28:38",
+          "sec": 1718,
+          "title": "Final Captures, Wrap-up & Outro",
+          "ife": false
+        }
+      ],
       "media_type": "video",
       "airlines_mentioned": [
         {
