@@ -209474,7 +209474,9 @@
       "captions": [],
       "transcript_full": "",
       "source_tier": 2,
-      "source_name": "Creator"
+      "source_name": "Creator",
+      "sentiment": "neutral",
+      "sentiment_score": 0.0
     },
     {
       "url": "https://www.youtube.com/watch?v=TCyJEiHC47o",
@@ -209608,7 +209610,9 @@
       "captions": [],
       "transcript_full": "",
       "source_tier": 2,
-      "source_name": "Creator"
+      "source_name": "Creator",
+      "sentiment": "neutral",
+      "sentiment_score": 0.0
     },
     {
       "url": "https://www.youtube.com/watch?v=vjUgmuYTg2Q",
@@ -209657,7 +209661,9 @@
       "captions": [],
       "transcript_full": "",
       "source_tier": 2,
-      "source_name": "Creator"
+      "source_name": "Creator",
+      "sentiment": "neutral",
+      "sentiment_score": 0.0
     },
     {
       "url": "https://www.youtube.com/watch?v=ugxpM4TKE_Q",
@@ -209795,7 +209801,9 @@
       "captions": [],
       "transcript_full": "",
       "source_tier": 2,
-      "source_name": "Creator"
+      "source_name": "Creator",
+      "sentiment": "neutral",
+      "sentiment_score": 0.0
     },
     {
       "url": "https://www.youtube.com/watch?v=CwhQ_udJMoI",
@@ -210133,7 +210141,9 @@
       "captions": [],
       "transcript_full": "",
       "source_tier": 2,
-      "source_name": "Creator"
+      "source_name": "Creator",
+      "sentiment": "neutral",
+      "sentiment_score": 0.0
     },
     {
       "url": "https://www.youtube.com/watch?v=g3Zo0y0ZMq4",
@@ -210263,7 +210273,9 @@
       "captions": [],
       "transcript_full": "",
       "source_tier": 2,
-      "source_name": "Creator"
+      "source_name": "Creator",
+      "sentiment": "neutral",
+      "sentiment_score": 0.0
     },
     {
       "url": "https://www.youtube.com/watch?v=VF275dffq_Q",
@@ -210308,7 +210320,9 @@
       "captions": [],
       "transcript_full": "",
       "source_tier": 2,
-      "source_name": "Creator"
+      "source_name": "Creator",
+      "sentiment": "neutral",
+      "sentiment_score": 0.0
     },
     {
       "url": "https://www.youtube.com/watch?v=_gnsE7FFn5k",
@@ -210416,7 +210430,9 @@
       "captions": [],
       "transcript_full": "",
       "source_tier": 2,
-      "source_name": "Creator"
+      "source_name": "Creator",
+      "sentiment": "neutral",
+      "sentiment_score": 0.0
     },
     {
       "url": "https://www.youtube.com/watch?v=N7-Mi6YrbKM",
@@ -210467,7 +210483,9 @@
       "captions": [],
       "transcript_full": "",
       "source_tier": 2,
-      "source_name": "Creator"
+      "source_name": "Creator",
+      "sentiment": "neutral",
+      "sentiment_score": 0.0
     },
     {
       "url": "https://www.youtube.com/watch?v=GACiCYROEZw",
@@ -210515,7 +210533,9 @@
       "captions": [],
       "transcript_full": "",
       "source_tier": 2,
-      "source_name": "Creator"
+      "source_name": "Creator",
+      "sentiment": "neutral",
+      "sentiment_score": 0.0
     },
     {
       "url": "https://www.youtube.com/watch?v=O_Z71tJf2qw",
@@ -210546,7 +210566,9 @@
       "captions": [],
       "transcript_full": "",
       "source_tier": 2,
-      "source_name": "Creator"
+      "source_name": "Creator",
+      "sentiment": "positive",
+      "sentiment_score": 0.713
     },
     {
       "url": "https://www.youtube.com/watch?v=eU_WfWTjsbM",
@@ -210637,7 +210659,9 @@
       "captions": [],
       "transcript_full": "",
       "source_tier": 2,
-      "source_name": "Creator"
+      "source_name": "Creator",
+      "sentiment": "positive",
+      "sentiment_score": 0.637
     },
     {
       "url": "https://www.youtube.com/watch?v=SegSt1IsmRk",
@@ -210709,7 +210733,9 @@
       "captions": [],
       "transcript_full": "",
       "source_tier": 2,
-      "source_name": "Creator"
+      "source_name": "Creator",
+      "sentiment": "neutral",
+      "sentiment_score": 0.0
     },
     {
       "url": "https://www.youtube.com/watch?v=vUJI_-YEbKc",
@@ -210744,7 +210770,9 @@
       "captions": [],
       "transcript_full": "",
       "source_tier": 2,
-      "source_name": "Creator"
+      "source_name": "Creator",
+      "sentiment": "positive",
+      "sentiment_score": 0.421
     },
     {
       "url": "https://www.youtube.com/watch?v=KOa3vl9VjcU",
@@ -210834,7 +210862,9 @@
       "captions": [],
       "transcript_full": "",
       "source_tier": 2,
-      "source_name": "Creator"
+      "source_name": "Creator",
+      "sentiment": "neutral",
+      "sentiment_score": 0.0
     },
     {
       "url": "https://www.youtube.com/watch?v=mWnIlpsyJmI",
@@ -210962,7 +210992,9 @@
       "captions": [],
       "transcript_full": "",
       "source_tier": 2,
-      "source_name": "Creator"
+      "source_name": "Creator",
+      "sentiment": "positive",
+      "sentiment_score": 0.226
     },
     {
       "url": "https://www.youtube.com/watch?v=3DgPZxYWReo",
@@ -211119,7 +211151,9 @@
       "captions": [],
       "transcript_full": "",
       "source_tier": 2,
-      "source_name": "Creator"
+      "source_name": "Creator",
+      "sentiment": "positive",
+      "sentiment_score": 0.807
     },
     {
       "url": "https://www.youtube.com/watch?v=x2XCHhHY8J0",
@@ -211276,7 +211310,9 @@
       "captions": [],
       "transcript_full": "",
       "source_tier": 2,
-      "source_name": "Creator"
+      "source_name": "Creator",
+      "sentiment": "positive",
+      "sentiment_score": 0.713
     },
     {
       "url": "https://www.youtube.com/watch?v=DobwMmwYBjI",
@@ -211310,7 +211346,9 @@
       "captions": [],
       "transcript_full": "",
       "source_tier": 2,
-      "source_name": "Creator"
+      "source_name": "Creator",
+      "sentiment": "neutral",
+      "sentiment_score": 0.0
     },
     {
       "url": "https://www.youtube.com/watch?v=ZYOWCZhH4lw",
@@ -211500,7 +211538,9 @@
       "captions": [],
       "transcript_full": "",
       "source_tier": 2,
-      "source_name": "Creator"
+      "source_name": "Creator",
+      "sentiment": "neutral",
+      "sentiment_score": 0.0
     },
     {
       "url": "https://www.youtube.com/watch?v=F2p54gcwmXY",
@@ -211549,7 +211589,9 @@
       "captions": [],
       "transcript_full": "",
       "source_tier": 2,
-      "source_name": "Creator"
+      "source_name": "Creator",
+      "sentiment": "negative",
+      "sentiment_score": -0.4
     },
     {
       "url": "https://www.youtube.com/watch?v=aKA9t54RDyY",
@@ -211726,7 +211768,9 @@
       "captions": [],
       "transcript_full": "",
       "source_tier": 2,
-      "source_name": "Creator"
+      "source_name": "Creator",
+      "sentiment": "positive",
+      "sentiment_score": 0.389
     },
     {
       "url": "https://www.youtube.com/watch?v=pyKlL2Fq7yk",
@@ -211762,7 +211806,9 @@
       "captions": [],
       "transcript_full": "",
       "source_tier": 2,
-      "source_name": "Creator"
+      "source_name": "Creator",
+      "sentiment": "positive",
+      "sentiment_score": 0.226
     },
     {
       "url": "https://www.youtube.com/watch?v=HgLXSC7mj20",
@@ -211797,7 +211843,9 @@
       "captions": [],
       "transcript_full": "",
       "source_tier": 2,
-      "source_name": "Creator"
+      "source_name": "Creator",
+      "sentiment": "neutral",
+      "sentiment_score": 0.0
     },
     {
       "url": "https://www.youtube.com/watch?v=tOcRWGcY7HI",
@@ -211846,7 +211894,9 @@
       "captions": [],
       "transcript_full": "",
       "source_tier": 2,
-      "source_name": "Creator"
+      "source_name": "Creator",
+      "sentiment": "neutral",
+      "sentiment_score": 0.0
     },
     {
       "url": "https://www.youtube.com/watch?v=-KM5TlJk8Ug",
@@ -211983,7 +212033,9 @@
       "captions": [],
       "transcript_full": "",
       "source_tier": 2,
-      "source_name": "Creator"
+      "source_name": "Creator",
+      "sentiment": "neutral",
+      "sentiment_score": 0.0
     },
     {
       "url": "https://www.youtube.com/watch?v=aa7yy0al9Ag",
@@ -212023,7 +212075,9 @@
       "captions": [],
       "transcript_full": "",
       "source_tier": 2,
-      "source_name": "Creator"
+      "source_name": "Creator",
+      "sentiment": "neutral",
+      "sentiment_score": 0.0
     },
     {
       "url": "https://www.youtube.com/watch?v=AXA4oPkgo1g",
@@ -212166,7 +212220,9 @@
       "captions": [],
       "transcript_full": "",
       "source_tier": 2,
-      "source_name": "Creator"
+      "source_name": "Creator",
+      "sentiment": "neutral",
+      "sentiment_score": 0.0
     },
     {
       "url": "https://www.youtube.com/watch?v=Dan4mRQA9rM",
@@ -212212,8 +212268,1727 @@
       "captions": [],
       "transcript_full": "",
       "source_tier": 2,
+      "source_name": "Creator",
+      "sentiment": "neutral",
+      "sentiment_score": 0.0
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=BJVL3aInvaw",
+      "title": "FLYING AN AVIATION ICON! | LUFTHANSA BOEING 747-400 TRIP REPORT: Frankfurt to Toronto",
+      "year": 2026,
+      "published_at": "2026-12-05T10:33:10Z",
+      "channel_title": "ZRH Trainspotter",
+      "view_count": 1027,
+      "like_count": 25,
+      "ife_system": null,
+      "ife_system_inferred": false,
+      "ife_system_guess": "Panasonic eX3",
+      "chapters": [
+        {
+          "t": "0:00",
+          "sec": 0,
+          "title": "Intro",
+          "ife": false
+        },
+        {
+          "t": "0:29",
+          "sec": 29,
+          "title": "Frankfurt Airport",
+          "ife": false
+        },
+        {
+          "t": "1:55",
+          "sec": 115,
+          "title": "Boarding",
+          "ife": false
+        },
+        {
+          "t": "3:07",
+          "sec": 187,
+          "title": "Seat Review, 41A",
+          "ife": false
+        },
+        {
+          "t": "4:16",
+          "sec": 256,
+          "title": "Welcome Announcement",
+          "ife": false
+        },
+        {
+          "t": "5:07",
+          "sec": 307,
+          "title": "Pushback and Engine Startup",
+          "ife": false
+        },
+        {
+          "t": "7:19",
+          "sec": 439,
+          "title": "Taxiing",
+          "ife": false
+        },
+        {
+          "t": "7:50",
+          "sec": 470,
+          "title": "Takeoff",
+          "ife": false
+        },
+        {
+          "t": "13:08",
+          "sec": 788,
+          "title": "Inflight Menu",
+          "ife": false
+        },
+        {
+          "t": "13:38",
+          "sec": 818,
+          "title": "Appetiser Service",
+          "ife": false
+        },
+        {
+          "t": "14:00",
+          "sec": 840,
+          "title": "Route Impressions 1 (Netherlands, North Sea, England)",
+          "ife": false
+        },
+        {
+          "t": "16:48",
+          "sec": 1008,
+          "title": "Meal Service, Lunch",
+          "ife": false
+        },
+        {
+          "t": "17:58",
+          "sec": 1078,
+          "title": "Route Impressions 2 (Scotland, Atlantic Ocean + Racing another Boeing 747)",
+          "ife": false
+        },
+        {
+          "t": "21:28",
+          "sec": 1288,
+          "title": "Lavatory",
+          "ife": false
+        },
+        {
+          "t": "21:56",
+          "sec": 1316,
+          "title": "Cabin Tour",
+          "ife": false
+        },
+        {
+          "t": "22:34",
+          "sec": 1354,
+          "title": "Route Impressions 3 (Greenland)",
+          "ife": false
+        },
+        {
+          "t": "25:54",
+          "sec": 1554,
+          "title": "Inflight Entertainment System",
+          "ife": true
+        },
+        {
+          "t": "27:25",
+          "sec": 1645,
+          "title": "Route Impressions 4 (Labrador Sea, Canada)",
+          "ife": false
+        },
+        {
+          "t": "29:39",
+          "sec": 1779,
+          "title": "Hot Snack Service",
+          "ife": false
+        },
+        {
+          "t": "30:01",
+          "sec": 1801,
+          "title": "Route Impressions 5 (Canada)",
+          "ife": false
+        },
+        {
+          "t": "32:08",
+          "sec": 1928,
+          "title": "Captain Announcement",
+          "ife": false
+        },
+        {
+          "t": "32:34",
+          "sec": 1954,
+          "title": "Route Impressions 6 (Canada)",
+          "ife": false
+        },
+        {
+          "t": "34:30",
+          "sec": 2070,
+          "title": "Approaching Toronto",
+          "ife": false
+        },
+        {
+          "t": "38:35",
+          "sec": 2315,
+          "title": "Landing",
+          "ife": false
+        },
+        {
+          "t": "40:31",
+          "sec": 2431,
+          "title": "Flight Review",
+          "ife": false
+        },
+        {
+          "t": "42:13",
+          "sec": 2533,
+          "title": "Toronto Pearson Airport",
+          "ife": false
+        }
+      ],
+      "media_type": "video",
+      "airlines_mentioned": [
+        {
+          "keyword": "ana",
+          "mentions": 4
+        },
+        {
+          "keyword": "lufthansa",
+          "mentions": 3
+        }
+      ],
+      "aircraft_mentioned": [
+        {
+          "keyword": "boeing",
+          "mentions": 7
+        }
+      ],
+      "ife_features": {
+        "entertainment_system": true,
+        "seat": true
+      },
+      "ife_specs": {},
+      "transcript_available": false,
+      "transcript_excerpt": null,
+      "captions": [],
+      "transcript_full": "",
+      "source_tier": 2,
+      "source_name": "Creator"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=APz-WUlp8OI",
+      "title": "Does Lufthansa TAKE CARE of Their Aging Planes? | A340-300 Vancouver to Frankfurt Review",
+      "year": 2026,
+      "published_at": "2026-11-25T15:00:39Z",
+      "channel_title": "Legitimate Aviation",
+      "view_count": 639,
+      "like_count": 6,
+      "ife_system": null,
+      "ife_system_inferred": false,
+      "ife_system_guess": "Thales AVANT",
+      "chapters": [],
+      "media_type": "video",
+      "airlines_mentioned": [
+        {
+          "keyword": "lufthansa",
+          "mentions": 3
+        },
+        {
+          "keyword": "level",
+          "mentions": 1
+        }
+      ],
+      "aircraft_mentioned": [
+        {
+          "keyword": "a350",
+          "mentions": 1
+        }
+      ],
+      "ife_features": {
+        "entertainment_system": true,
+        "connectivity": true,
+        "seat": true
+      },
+      "ife_specs": {
+        "wifi_type": "Streaming"
+      },
+      "transcript_available": false,
+      "transcript_excerpt": null,
+      "captions": [],
+      "transcript_full": "",
+      "source_tier": 2,
+      "source_name": "Creator"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=-GwrtO_fri8",
+      "title": "Turkish Airlines A321Neo Business Class | Istanbul–Geneva (THE BEST EUROPEAN PRODUCT!) SUBTITLES",
+      "year": 2026,
+      "published_at": "2026-12-06T13:00:26Z",
+      "channel_title": "Travel Expertos",
+      "view_count": 666,
+      "like_count": 12,
+      "ife_system": null,
+      "ife_system_inferred": false,
+      "ife_system_guess": "Panasonic eX3",
+      "chapters": [
+        {
+          "t": "00:00",
+          "sec": 0,
+          "title": "Intro & Flight Preview",
+          "ife": false
+        },
+        {
+          "t": "02:29",
+          "sec": 149,
+          "title": "Arriving in Istanbul from Miami",
+          "ife": false
+        },
+        {
+          "t": "09:20",
+          "sec": 560,
+          "title": "Night Approach & Istanbul History",
+          "ife": false
+        },
+        {
+          "t": "11:25",
+          "sec": 685,
+          "title": "Landing in Istanbul",
+          "ife": false
+        },
+        {
+          "t": "13:25",
+          "sec": 805,
+          "title": "Welcome to Istanbul & Taxi to the Gate",
+          "ife": false
+        },
+        {
+          "t": "17:51",
+          "sec": 1071,
+          "title": "Leaving the Boeing 787-9",
+          "ife": false
+        },
+        {
+          "t": "18:20",
+          "sec": 1100,
+          "title": "Connecting Through Istanbul Airport",
+          "ife": false
+        },
+        {
+          "t": "18:46",
+          "sec": 1126,
+          "title": "Turkish Airlines Lounge Istanbul",
+          "ife": false
+        },
+        {
+          "t": "20:36",
+          "sec": 1236,
+          "title": "Freshly Prepared Omelette",
+          "ife": false
+        },
+        {
+          "t": "20:47",
+          "sec": 1247,
+          "title": "Walking to Gate B7A",
+          "ife": false
+        },
+        {
+          "t": "21:51",
+          "sec": 1311,
+          "title": "Boarding TK1917 to Geneva",
+          "ife": false
+        },
+        {
+          "t": "22:59",
+          "sec": 1379,
+          "title": "Welcome Onboard the A321neo",
+          "ife": false
+        },
+        {
+          "t": "23:09",
+          "sec": 1389,
+          "title": "Business Class Seat 2F",
+          "ife": false
+        },
+        {
+          "t": "24:07",
+          "sec": 1447,
+          "title": "Welcome Drinks, Storage & Power",
+          "ife": false
+        },
+        {
+          "t": "24:37",
+          "sec": 1477,
+          "title": "Pre-Departure Breakfast Menu",
+          "ife": false
+        },
+        {
+          "t": "24:52",
+          "sec": 1492,
+          "title": "Pushback from Istanbul",
+          "ife": false
+        },
+        {
+          "t": "25:48",
+          "sec": 1548,
+          "title": "Turkish Airlines Safety Video",
+          "ife": false
+        },
+        {
+          "t": "26:41",
+          "sec": 1601,
+          "title": "Taxi for Takeoff",
+          "ife": false
+        },
+        {
+          "t": "30:24",
+          "sec": 1824,
+          "title": "Runway Line-Up & Takeoff from Istanbul",
+          "ife": false
+        },
+        {
+          "t": "32:31",
+          "sec": 1951,
+          "title": "Climbing Above the Black Sea Coast",
+          "ife": false
+        },
+        {
+          "t": "33:09",
+          "sec": 1989,
+          "title": "Window Blind & Inflight Entertainment",
+          "ife": true
+        },
+        {
+          "t": "34:39",
+          "sec": 2079,
+          "title": "Interactive Flight Map",
+          "ife": false
+        },
+        {
+          "t": "35:02",
+          "sec": 2102,
+          "title": "Towel Service & Tray Table",
+          "ife": false
+        },
+        {
+          "t": "35:25",
+          "sec": 2125,
+          "title": "Breakfast & Drinks Menu",
+          "ife": false
+        },
+        {
+          "t": "35:53",
+          "sec": 2153,
+          "title": "Business Class Headphones",
+          "ife": false
+        },
+        {
+          "t": "36:11",
+          "sec": 2171,
+          "title": "Entertainment Remote",
+          "ife": true
+        },
+        {
+          "t": "36:29",
+          "sec": 2189,
+          "title": "Seat Recline & Leg Rest",
+          "ife": false
+        },
+        {
+          "t": "36:50",
+          "sec": 2210,
+          "title": "Business Class Breakfast",
+          "ife": false
+        },
+        {
+          "t": "37:33",
+          "sec": 2253,
+          "title": "Blueberry Pancakes with Apples & Vanilla Sauce",
+          "ife": false
+        },
+        {
+          "t": "38:01",
+          "sec": 2281,
+          "title": "After-Breakfast Hot Drink",
+          "ife": false
+        },
+        {
+          "t": "38:16",
+          "sec": 2296,
+          "title": "Stowing the Tray Table",
+          "ife": false
+        },
+        {
+          "t": "38:33",
+          "sec": 2313,
+          "title": "Lavatory Tour",
+          "ife": false
+        },
+        {
+          "t": "38:53",
+          "sec": 2333,
+          "title": "Relaxing in Business Class",
+          "ife": false
+        },
+        {
+          "t": "40:01",
+          "sec": 2401,
+          "title": "Hazelnuts & Pre-Arrival Service",
+          "ife": false
+        },
+        {
+          "t": "40:27",
+          "sec": 2427,
+          "title": "Final Look at Seat Comfort & Controls",
+          "ife": false
+        },
+        {
+          "t": "40:47",
+          "sec": 2447,
+          "title": "Descent Towards Geneva",
+          "ife": false
+        },
+        {
+          "t": "41:47",
+          "sec": 2507,
+          "title": "Conclusion & Final Verdict",
+          "ife": false
+        },
+        {
+          "t": "43:38",
+          "sec": 2618,
+          "title": "Lake Geneva Through the Clouds",
+          "ife": false
+        },
+        {
+          "t": "44:30",
+          "sec": 2670,
+          "title": "Lake Geneva & the Airport’s History",
+          "ife": false
+        },
+        {
+          "t": "47:35",
+          "sec": 2855,
+          "title": "Landing in Geneva",
+          "ife": false
+        },
+        {
+          "t": "49:35",
+          "sec": 2975,
+          "title": "Welcome to Geneva & Taxi to the Gate",
+          "ife": false
+        },
+        {
+          "t": "52:34",
+          "sec": 3154,
+          "title": "Final Business Class Cabin Tour",
+          "ife": false
+        },
+        {
+          "t": "52:53",
+          "sec": 3173,
+          "title": "Deboarding TK1917",
+          "ife": false
+        },
+        {
+          "t": "53:38",
+          "sec": 3218,
+          "title": "Inside Geneva Airport",
+          "ife": false
+        },
+        {
+          "t": "53:59",
+          "sec": 3239,
+          "title": "Final Look at TC-LSA",
+          "ife": false
+        },
+        {
+          "t": "54:13",
+          "sec": 3253,
+          "title": "Walking Towards Arrivals",
+          "ife": false
+        },
+        {
+          "t": "54:36",
+          "sec": 3276,
+          "title": "Baggage Claim & Outro",
+          "ife": false
+        }
+      ],
+      "media_type": "video",
+      "airlines_mentioned": [
+        {
+          "keyword": "turkish airlines",
+          "mentions": 8
+        },
+        {
+          "keyword": "eva air",
+          "mentions": 1
+        },
+        {
+          "keyword": "swiss",
+          "mentions": 1
+        }
+      ],
+      "aircraft_mentioned": [
+        {
+          "keyword": "a321",
+          "mentions": 8
+        },
+        {
+          "keyword": "a321neo",
+          "mentions": 8
+        },
+        {
+          "keyword": "airbus",
+          "mentions": 4
+        },
+        {
+          "keyword": "787",
+          "mentions": 2
+        },
+        {
+          "keyword": "boeing",
+          "mentions": 2
+        }
+      ],
+      "ife_features": {
+        "content": true,
+        "connectivity": true,
+        "quality": true,
+        "seat": true,
+        "usb_power": true,
+        "moving_map": true
+      },
+      "ife_specs": {
+        "wifi_type": "Wi-Fi",
+        "controller": "Touchscreen"
+      },
+      "transcript_available": false,
+      "transcript_excerpt": null,
+      "captions": [],
+      "transcript_full": "",
+      "source_tier": 2,
+      "source_name": "Creator"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=nLL0taXujrE",
+      "title": "Turkish vs SWISS Business Class: One Wins by Just 2 Points!",
+      "year": 2026,
+      "published_at": "2026-12-07T03:00:01Z",
+      "channel_title": "Pats Travel Pass",
+      "view_count": 47,
+      "like_count": 2,
+      "ife_system": null,
+      "ife_system_inferred": false,
+      "ife_system_guess": "Thales AVANT",
+      "chapters": [],
+      "media_type": "video",
+      "airlines_mentioned": [
+        {
+          "keyword": "swiss",
+          "mentions": 6
+        },
+        {
+          "keyword": "turkish airlines",
+          "mentions": 4
+        }
+      ],
+      "aircraft_mentioned": [
+        {
+          "keyword": "boeing",
+          "mentions": 4
+        },
+        {
+          "keyword": "787",
+          "mentions": 2
+        },
+        {
+          "keyword": "777",
+          "mentions": 2
+        },
+        {
+          "keyword": "787-9",
+          "mentions": 2
+        }
+      ],
+      "ife_features": {
+        "seat": true
+      },
+      "ife_specs": {},
+      "transcript_available": false,
+      "transcript_excerpt": null,
+      "captions": [],
+      "transcript_full": "",
+      "source_tier": 2,
+      "source_name": "Creator"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=RSD2qgoG7U0",
+      "title": "KLM A321 Neo and 787-10 Trip Review",
+      "year": 2026,
+      "published_at": "2026-11-27T16:53:55Z",
+      "channel_title": "Fly To Destination",
+      "view_count": 27,
+      "like_count": 0,
+      "ife_system": null,
+      "ife_system_inferred": false,
+      "ife_system_guess": "Thales AVANT",
+      "chapters": [],
+      "media_type": "video",
+      "airlines_mentioned": [
+        {
+          "keyword": "klm",
+          "mentions": 1
+        }
+      ],
+      "aircraft_mentioned": [
+        {
+          "keyword": "787",
+          "mentions": 2
+        },
+        {
+          "keyword": "a321",
+          "mentions": 2
+        },
+        {
+          "keyword": "787-10",
+          "mentions": 2
+        }
+      ],
+      "ife_features": {
+        "entertainment_system": true,
+        "seat": true
+      },
+      "ife_specs": {},
+      "transcript_available": false,
+      "transcript_excerpt": null,
+      "captions": [],
+      "transcript_full": "",
+      "source_tier": 2,
+      "source_name": "Creator"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=gA5IVd1QmFo",
+      "title": "I Tried United’s BRAND NEW Plane (Brutally Honest Review)",
+      "year": 2026,
+      "published_at": "2026-12-05T16:00:32Z",
+      "channel_title": "Jeb Brooks",
+      "view_count": 447480,
+      "like_count": 6964,
+      "ife_system": null,
+      "ife_system_inferred": false,
+      "ife_system_guess": "Panasonic eX3",
+      "chapters": [
+        {
+          "t": "0:00",
+          "sec": 0,
+          "title": "Introduction",
+          "ife": false
+        },
+        {
+          "t": "0:24",
+          "sec": 24,
+          "title": "What is the A321XLR?",
+          "ife": false
+        },
+        {
+          "t": "3:12",
+          "sec": 192,
+          "title": "Boarding the United A321XLR",
+          "ife": false
+        },
+        {
+          "t": "4:57",
+          "sec": 297,
+          "title": "Incogni",
+          "ife": false
+        },
+        {
+          "t": "6:09",
+          "sec": 369,
+          "title": "United IFE & Service",
+          "ife": true
+        },
+        {
+          "t": "8:41",
+          "sec": 521,
+          "title": "A321XLR Seating Options",
+          "ife": false
+        },
+        {
+          "t": "9:42",
+          "sec": 582,
+          "title": "A321XLR Polaris Bed",
+          "ife": false
+        },
+        {
+          "t": "11:35",
+          "sec": 695,
+          "title": "JebScore & Final Verdict",
+          "ife": false
+        }
+      ],
+      "media_type": "video",
+      "airlines_mentioned": [
+        {
+          "keyword": "united airlines",
+          "mentions": 1
+        }
+      ],
+      "aircraft_mentioned": [
+        {
+          "keyword": "a321",
+          "mentions": 7
+        },
+        {
+          "keyword": "airbus",
+          "mentions": 1
+        }
+      ],
+      "ife_features": {
+        "entertainment_system": true,
+        "content": true,
+        "seat": true
+      },
+      "ife_specs": {},
+      "transcript_available": false,
+      "transcript_excerpt": null,
+      "captions": [],
+      "transcript_full": "",
+      "source_tier": 2,
+      "source_name": "Creator"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=jxtbi-LfgNc",
+      "title": "Is United Premium Plus Worth Upgrading?",
+      "year": 2026,
+      "published_at": "2026-11-29T16:00:18Z",
+      "channel_title": "Charles On Travels",
+      "view_count": 14333,
+      "like_count": 225,
+      "ife_system": null,
+      "ife_system_inferred": false,
+      "ife_system_guess": "Panasonic eX3",
+      "chapters": [
+        {
+          "t": "00:00",
+          "sec": 0,
+          "title": "Chicago O’Hare United Check In",
+          "ife": false
+        },
+        {
+          "t": "04:05",
+          "sec": 245,
+          "title": "United Club Lounge",
+          "ife": false
+        },
+        {
+          "t": "05:32",
+          "sec": 332,
+          "title": "Boarding the United 767-300",
+          "ife": false
+        },
+        {
+          "t": "06:42",
+          "sec": 402,
+          "title": "United Premium Plus Seat Tour",
+          "ife": false
+        },
+        {
+          "t": "08:17",
+          "sec": 497,
+          "title": "Pricing",
+          "ife": false
+        },
+        {
+          "t": "09:42",
+          "sec": 582,
+          "title": "United In Flight Entertainment",
+          "ife": true
+        },
+        {
+          "t": "10:35",
+          "sec": 635,
+          "title": "United Premium Plus Food and Drink",
+          "ife": false
+        },
+        {
+          "t": "13:15",
+          "sec": 795,
+          "title": "Premium Plus Recline and Bed Mode",
+          "ife": false
+        },
+        {
+          "t": "14:58",
+          "sec": 898,
+          "title": "Premium Economy Breakfast",
+          "ife": false
+        },
+        {
+          "t": "15:37",
+          "sec": 937,
+          "title": "Overall Thoughts on United Premium Plus",
+          "ife": false
+        }
+      ],
+      "media_type": "video",
+      "airlines_mentioned": [
+        {
+          "keyword": "level",
+          "mentions": 2
+        },
+        {
+          "keyword": "united airlines",
+          "mentions": 1
+        },
+        {
+          "keyword": "american airlines",
+          "mentions": 1
+        },
+        {
+          "keyword": "delta",
+          "mentions": 1
+        }
+      ],
+      "aircraft_mentioned": [],
+      "ife_features": {
+        "seat": true
+      },
+      "ife_specs": {},
+      "transcript_available": false,
+      "transcript_excerpt": null,
+      "captions": [],
+      "transcript_full": "",
+      "source_tier": 2,
+      "source_name": "Creator"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=jKj5oZk4OoE",
+      "title": "United Polaris 787-9 Business Class Review | Newark to Seoul #businessclass",
+      "year": 2026,
+      "published_at": "2026-12-06T00:30:20Z",
+      "channel_title": "The Aircraft King",
+      "view_count": 739,
+      "like_count": 12,
+      "ife_system": null,
+      "ife_system_inferred": false,
+      "ife_system_guess": "Panasonic eX3",
+      "chapters": [],
+      "media_type": "video",
+      "airlines_mentioned": [],
+      "aircraft_mentioned": [
+        {
+          "keyword": "787",
+          "mentions": 2
+        },
+        {
+          "keyword": "787-9",
+          "mentions": 2
+        },
+        {
+          "keyword": "boeing",
+          "mentions": 1
+        }
+      ],
+      "ife_features": {
+        "seat": true
+      },
+      "ife_specs": {},
+      "transcript_available": false,
+      "transcript_excerpt": null,
+      "captions": [],
+      "transcript_full": "",
+      "source_tier": 2,
+      "source_name": "Creator"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=z1GuWNkRkRo",
+      "title": "American Airlines 737 MAX 8 First Class Review: DC to Dallas",
+      "year": 2026,
+      "published_at": "2026-11-29T14:00:10Z",
+      "channel_title": "First Travel",
+      "view_count": 229,
+      "like_count": 4,
+      "ife_system": null,
+      "ife_system_inferred": false,
+      "ife_system_guess": "Panasonic eX3",
+      "chapters": [
+        {
+          "t": "00:00",
+          "sec": 0,
+          "title": "Welcome to Washington Reagan National",
+          "ife": false
+        },
+        {
+          "t": "00:14",
+          "sec": 14,
+          "title": "Domestic First Class Seat Tour",
+          "ife": false
+        },
+        {
+          "t": "01:38",
+          "sec": 98,
+          "title": "Takeoff from Washington DC",
+          "ife": false
+        },
+        {
+          "t": "02:07",
+          "sec": 127,
+          "title": "In-Flight Entertainment and Wi-Fi",
+          "ife": true
+        },
+        {
+          "t": "02:42",
+          "sec": 162,
+          "title": "Domestic Breakfast Service Review",
+          "ife": false
+        },
+        {
+          "t": "03:16",
+          "sec": 196,
+          "title": "Landing at Dallas Fort Worth - Final Verdict and 5-Star Rating",
+          "ife": false
+        }
+      ],
+      "media_type": "video",
+      "airlines_mentioned": [
+        {
+          "keyword": "american airlines",
+          "mentions": 3
+        },
+        {
+          "keyword": "ana",
+          "mentions": 1
+        }
+      ],
+      "aircraft_mentioned": [
+        {
+          "keyword": "737",
+          "mentions": 5
+        },
+        {
+          "keyword": "boeing",
+          "mentions": 4
+        },
+        {
+          "keyword": "737 max",
+          "mentions": 4
+        }
+      ],
+      "ife_features": {
+        "entertainment_system": true,
+        "connectivity": true,
+        "seat": true
+      },
+      "ife_specs": {
+        "wifi_type": "Wi-Fi"
+      },
+      "transcript_available": false,
+      "transcript_excerpt": null,
+      "captions": [],
+      "transcript_full": "",
+      "source_tier": 2,
+      "source_name": "Creator"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=ah2DI4bOWHU",
+      "title": "American Airlines London Heathrow to JFK New York International First Class Lay Flat Seat Review!",
+      "year": 2026,
+      "published_at": "2026-11-29T18:00:35Z",
+      "channel_title": "TipsNNTricks",
+      "view_count": 812,
+      "like_count": 3,
+      "ife_system": null,
+      "ife_system_inferred": false,
+      "ife_system_guess": "Panasonic eX3",
+      "chapters": [],
+      "media_type": "video",
+      "airlines_mentioned": [
+        {
+          "keyword": "american airlines",
+          "mentions": 6
+        },
+        {
+          "keyword": "ana",
+          "mentions": 1
+        }
+      ],
+      "aircraft_mentioned": [],
+      "ife_features": {
+        "entertainment_system": true,
+        "seat": true
+      },
+      "ife_specs": {},
+      "transcript_available": false,
+      "transcript_excerpt": null,
+      "captions": [],
+      "transcript_full": "",
+      "source_tier": 2,
+      "source_name": "Creator"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=rHXr4p88SPI",
+      "title": "13 Hours in EVA Air Business Class (Taipei to Dallas)",
+      "year": 2026,
+      "published_at": "2026-12-06T19:00:16Z",
+      "channel_title": "Sebby Fung",
+      "view_count": 4749,
+      "like_count": 80,
+      "ife_system": null,
+      "ife_system_inferred": false,
+      "ife_system_guess": "Panasonic eX3",
+      "chapters": [
+        {
+          "t": "00:00",
+          "sec": 0,
+          "title": "EVA Air Business Class Review",
+          "ife": false
+        },
+        {
+          "t": "00:30",
+          "sec": 30,
+          "title": "EVA Air Infinity Lounge at Taipei Taoyuan",
+          "ife": false
+        },
+        {
+          "t": "02:43",
+          "sec": 163,
+          "title": "Inflight Entertainment and Takeoff",
+          "ife": true
+        },
+        {
+          "t": "03:46",
+          "sec": 226,
+          "title": "Boeing 787-9 Royal Laurel Seat Tour",
+          "ife": false
+        },
+        {
+          "t": "06:37",
+          "sec": 397,
+          "title": "Booking EVA Air with United Miles",
+          "ife": false
+        },
+        {
+          "t": "07:26",
+          "sec": 446,
+          "title": "Business Class Menu and Drinks",
+          "ife": false
+        },
+        {
+          "t": "10:09",
+          "sec": 609,
+          "title": "Dinner and Dessert",
+          "ife": false
+        },
+        {
+          "t": "15:36",
+          "sec": 936,
+          "title": "Lie-Flat Bed, Bedding, and Headphones",
+          "ife": false
+        },
+        {
+          "t": "17:22",
+          "sec": 1042,
+          "title": "Maison Kitsuné Amenity Kit",
+          "ife": false
+        },
+        {
+          "t": "19:11",
+          "sec": 1151,
+          "title": "Soft-Shell Crab Burger and Taro Milk",
+          "ife": false
+        },
+        {
+          "t": "20:03",
+          "sec": 1203,
+          "title": "Lavatory and Pajamas",
+          "ife": false
+        },
+        {
+          "t": "22:20",
+          "sec": 1340,
+          "title": "Wagyu Gua Bao and Dumplings",
+          "ife": false
+        },
+        {
+          "t": "23:38",
+          "sec": 1418,
+          "title": "Breakfast Before Landing in Dallas",
+          "ife": false
+        },
+        {
+          "t": "27:02",
+          "sec": 1622,
+          "title": "Is EVA Air Business Class Worth It?",
+          "ife": false
+        }
+      ],
+      "media_type": "video",
+      "airlines_mentioned": [
+        {
+          "keyword": "eva air",
+          "mentions": 10
+        },
+        {
+          "keyword": "ana",
+          "mentions": 1
+        },
+        {
+          "keyword": "air canada",
+          "mentions": 1
+        },
+        {
+          "keyword": "china airlines",
+          "mentions": 1
+        }
+      ],
+      "aircraft_mentioned": [
+        {
+          "keyword": "787",
+          "mentions": 2
+        },
+        {
+          "keyword": "boeing",
+          "mentions": 2
+        },
+        {
+          "keyword": "787-9",
+          "mentions": 2
+        },
+        {
+          "keyword": "dreamliner",
+          "mentions": 1
+        }
+      ],
+      "ife_features": {
+        "seat": true
+      },
+      "ife_specs": {},
+      "transcript_available": false,
+      "transcript_excerpt": null,
+      "captions": [],
+      "transcript_full": "",
+      "source_tier": 2,
+      "source_name": "Creator"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=ljBVJiufjl8",
+      "title": "Manila to Seattle with Philippine Airlines 🇵🇭🇺🇸 | PAL Flight Experience & US Arrival",
+      "year": 2026,
+      "published_at": "2026-12-02T05:50:52Z",
+      "channel_title": "Cyra's Life Vlog",
+      "view_count": 1390,
+      "like_count": 12,
+      "ife_system": null,
+      "ife_system_inferred": false,
+      "ife_system_guess": "Panasonic eX3",
+      "chapters": [],
+      "media_type": "video",
+      "airlines_mentioned": [],
+      "aircraft_mentioned": [
+        {
+          "keyword": "777",
+          "mentions": 1
+        },
+        {
+          "keyword": "boeing",
+          "mentions": 1
+        }
+      ],
+      "ife_features": {
+        "entertainment_system": true,
+        "seat": true
+      },
+      "ife_specs": {},
+      "transcript_available": false,
+      "transcript_excerpt": null,
+      "captions": [],
+      "transcript_full": "",
+      "source_tier": 2,
+      "source_name": "Creator"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=TYy-pM_XAao",
+      "title": "Qantas Business Class REVIEW: Melbourne to Hong Kong | Is this 9hrs or luxury? ✈️",
+      "year": 2026,
+      "published_at": "2026-12-04T21:30:29Z",
+      "channel_title": "Passpours",
+      "view_count": 98,
+      "like_count": 0,
+      "ife_system": null,
+      "ife_system_inferred": false,
+      "ife_system_guess": "Panasonic eX3",
+      "chapters": [],
+      "media_type": "video",
+      "airlines_mentioned": [
+        {
+          "keyword": "qantas",
+          "mentions": 7
+        }
+      ],
+      "aircraft_mentioned": [
+        {
+          "keyword": "a330",
+          "mentions": 2
+        },
+        {
+          "keyword": "airbus",
+          "mentions": 2
+        }
+      ],
+      "ife_features": {
+        "entertainment_system": true,
+        "content": true,
+        "seat": true,
+        "usb_power": true
+      },
+      "ife_specs": {},
+      "transcript_available": false,
+      "transcript_excerpt": null,
+      "captions": [],
+      "transcript_full": "",
+      "source_tier": 2,
+      "source_name": "Creator"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=UJhLH9invFs",
+      "title": "Cathay Pacific Business Class BEFORE the Aria Suite | 777-300ER LAX → Hong Kong",
+      "year": 2026,
+      "published_at": "2026-12-05T18:23:56Z",
+      "channel_title": "Travelogue",
+      "view_count": 2383,
+      "like_count": 18,
+      "ife_system": null,
+      "ife_system_inferred": false,
+      "ife_system_guess": "StudioCX",
+      "chapters": [
+        {
+          "t": "00:00",
+          "sec": 0,
+          "title": "Intro",
+          "ife": false
+        },
+        {
+          "t": "00:20",
+          "sec": 20,
+          "title": "CX883 Route & Flight Stats",
+          "ife": false
+        },
+        {
+          "t": "00:30",
+          "sec": 30,
+          "title": "Tom Bradley International Terminal",
+          "ife": false
+        },
+        {
+          "t": "00:44",
+          "sec": 44,
+          "title": "LAX SkyLink APM Update",
+          "ife": false
+        },
+        {
+          "t": "01:11",
+          "sec": 71,
+          "title": "Cathay Pacific Check-in",
+          "ife": false
+        },
+        {
+          "t": "01:40",
+          "sec": 100,
+          "title": "Security & Walk to the Lounge",
+          "ife": false
+        },
+        {
+          "t": "02:23",
+          "sec": 143,
+          "title": "oneworld Lounge LAX",
+          "ife": false
+        },
+        {
+          "t": "03:54",
+          "sec": 234,
+          "title": "Walk to the Gate & Boarding",
+          "ife": false
+        },
+        {
+          "t": "04:35",
+          "sec": 275,
+          "title": "Business Class Seat Review (Safran Cirrus II)",
+          "ife": false
+        },
+        {
+          "t": "06:45",
+          "sec": 405,
+          "title": "Takeoff from LAX",
+          "ife": false
+        },
+        {
+          "t": "07:17",
+          "sec": 437,
+          "title": "Inflight Entertainment",
+          "ife": true
+        },
+        {
+          "t": "08:13",
+          "sec": 493,
+          "title": "Dinner Menu & Wine List",
+          "ife": false
+        },
+        {
+          "t": "09:01",
+          "sec": 541,
+          "title": "Dinner & Dessert Service",
+          "ife": false
+        },
+        {
+          "t": "10:25",
+          "sec": 625,
+          "title": "Loo Review",
+          "ife": false
+        },
+        {
+          "t": "11:23",
+          "sec": 683,
+          "title": "Lights Out & Amenity Kit",
+          "ife": false
+        },
+        {
+          "t": "11:54",
+          "sec": 714,
+          "title": "Breakfast Service",
+          "ife": false
+        },
+        {
+          "t": "12:48",
+          "sec": 768,
+          "title": "Landing at Hong Kong",
+          "ife": false
+        },
+        {
+          "t": "14:28",
+          "sec": 868,
+          "title": "My Honest Review",
+          "ife": false
+        }
+      ],
+      "media_type": "video",
+      "airlines_mentioned": [
+        {
+          "keyword": "cathay pacific",
+          "mentions": 5
+        }
+      ],
+      "aircraft_mentioned": [
+        {
+          "keyword": "777",
+          "mentions": 6
+        },
+        {
+          "keyword": "boeing",
+          "mentions": 3
+        }
+      ],
+      "ife_features": {
+        "content": true,
+        "seat": true
+      },
+      "ife_specs": {},
+      "transcript_available": false,
+      "transcript_excerpt": null,
+      "captions": [],
+      "transcript_full": "",
+      "source_tier": 2,
+      "source_name": "Creator"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=DUgQLlhV6JA",
+      "title": "Does Air India's legacy 787-8 hold up on long flights? - Economy Class| AI-312| VT-AND|Trip Report",
+      "year": 2026,
+      "published_at": "2026-11-28T07:30:10Z",
+      "channel_title": "Window Seat Logs",
+      "view_count": 334,
+      "like_count": 5,
+      "ife_system": null,
+      "ife_system_inferred": false,
+      "ife_system_guess": "Panasonic eX3",
+      "chapters": [
+        {
+          "t": "0:00",
+          "sec": 0,
+          "title": "Introduction",
+          "ife": false
+        },
+        {
+          "t": "0:22",
+          "sec": 22,
+          "title": "Delhi Airport & Transfer Experience",
+          "ife": false
+        },
+        {
+          "t": "03:00",
+          "sec": 180,
+          "title": "Boarding the Boeing 787-8",
+          "ife": false
+        },
+        {
+          "t": "05:37",
+          "sec": 337,
+          "title": "Flight Information",
+          "ife": false
+        },
+        {
+          "t": "06:21",
+          "sec": 381,
+          "title": "Cabin & Seat Tour",
+          "ife": false
+        },
+        {
+          "t": "07:45",
+          "sec": 465,
+          "title": "Pushback, Taxi & Takeoff",
+          "ife": false
+        },
+        {
+          "t": "18:37",
+          "sec": 1117,
+          "title": "Snack Service",
+          "ife": false
+        },
+        {
+          "t": "19:19",
+          "sec": 1159,
+          "title": "Cruising at 39,000 ft",
+          "ife": false
+        },
+        {
+          "t": "19:37",
+          "sec": 1177,
+          "title": "Inflight Entertainment & Amenity Kit",
+          "ife": true
+        },
+        {
+          "t": "20:27",
+          "sec": 1227,
+          "title": "Cabin Experience",
+          "ife": false
+        },
+        {
+          "t": "21:20",
+          "sec": 1280,
+          "title": "Breakfast Service",
+          "ife": false
+        },
+        {
+          "t": "21:51",
+          "sec": 1311,
+          "title": "Lavatory Visit",
+          "ife": false
+        },
+        {
+          "t": "22:19",
+          "sec": 1339,
+          "title": "Some More Window Views",
+          "ife": false
+        },
+        {
+          "t": "24:13",
+          "sec": 1453,
+          "title": "Descent into Seoul",
+          "ife": false
+        },
+        {
+          "t": "30:30",
+          "sec": 1830,
+          "title": "Landing at Incheon (ICN) & Taxi to Gate",
+          "ife": false
+        },
+        {
+          "t": "35:40",
+          "sec": 2140,
+          "title": "My Honest Verdict & Final Thoughts",
+          "ife": false
+        }
+      ],
+      "media_type": "video",
+      "airlines_mentioned": [
+        {
+          "keyword": "air india",
+          "mentions": 7
+        }
+      ],
+      "aircraft_mentioned": [
+        {
+          "keyword": "787",
+          "mentions": 8
+        },
+        {
+          "keyword": "dreamliner",
+          "mentions": 7
+        },
+        {
+          "keyword": "boeing",
+          "mentions": 7
+        }
+      ],
+      "ife_features": {
+        "content": true,
+        "seat": true
+      },
+      "ife_specs": {},
+      "transcript_available": false,
+      "transcript_excerpt": null,
+      "captions": [],
+      "transcript_full": "",
+      "source_tier": 2,
+      "source_name": "Creator"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=ibc1os5nIrc",
+      "title": "Is Air India Premium Economy Delhi to Bengaluru worth the Upgrade? #airindia #flight #nboeing",
+      "year": 2026,
+      "published_at": "2026-12-05T10:28:50Z",
+      "channel_title": "RoamingGemz",
+      "view_count": 172,
+      "like_count": 4,
+      "ife_system": null,
+      "ife_system_inferred": false,
+      "ife_system_guess": "Panasonic eX3",
+      "chapters": [
+        {
+          "t": "00:00",
+          "sec": 0,
+          "title": "Introduction",
+          "ife": false
+        },
+        {
+          "t": "00:26",
+          "sec": 26,
+          "title": "Airport review",
+          "ife": false
+        },
+        {
+          "t": "00:56",
+          "sec": 56,
+          "title": "Boarding",
+          "ife": false
+        },
+        {
+          "t": "01:17",
+          "sec": 77,
+          "title": "Seat review",
+          "ife": false
+        },
+        {
+          "t": "02:04",
+          "sec": 124,
+          "title": "Problem!",
+          "ife": false
+        },
+        {
+          "t": "02:13",
+          "sec": 133,
+          "title": "Taxiing",
+          "ife": false
+        },
+        {
+          "t": "02:22",
+          "sec": 142,
+          "title": "Take off (slept)!",
+          "ife": false
+        },
+        {
+          "t": "02:39",
+          "sec": 159,
+          "title": "In flight review",
+          "ife": false
+        },
+        {
+          "t": "03:14",
+          "sec": 194,
+          "title": "Food!",
+          "ife": false
+        },
+        {
+          "t": "03:52",
+          "sec": 232,
+          "title": "Toilet review",
+          "ife": false
+        },
+        {
+          "t": "04:04",
+          "sec": 244,
+          "title": "In flight walk",
+          "ife": false
+        },
+        {
+          "t": "04:18",
+          "sec": 258,
+          "title": "Landing",
+          "ife": false
+        },
+        {
+          "t": "05:40",
+          "sec": 340,
+          "title": "Final thoughts",
+          "ife": false
+        }
+      ],
+      "media_type": "video",
+      "airlines_mentioned": [
+        {
+          "keyword": "air india",
+          "mentions": 3
+        }
+      ],
+      "aircraft_mentioned": [
+        {
+          "keyword": "boeing",
+          "mentions": 1
+        }
+      ],
+      "ife_features": {
+        "entertainment_system": true,
+        "seat": true
+      },
+      "ife_specs": {},
+      "transcript_available": false,
+      "transcript_excerpt": null,
+      "captions": [],
+      "transcript_full": "",
+      "source_tier": 2,
+      "source_name": "Creator"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=TzQFA_WasVg",
+      "title": "Macao Didn't Need an Airport. They Built One Anyway.",
+      "year": 2026,
+      "published_at": "2026-11-29T07:36:49Z",
+      "channel_title": "Flight Formula",
+      "view_count": 139726,
+      "like_count": 2200,
+      "ife_system": null,
+      "ife_system_inferred": false,
+      "ife_system_guess": "Panasonic eX3",
+      "chapters": [],
+      "media_type": "video",
+      "airlines_mentioned": [
+        {
+          "keyword": "air india",
+          "mentions": 1
+        },
+        {
+          "keyword": "qantas",
+          "mentions": 1
+        }
+      ],
+      "aircraft_mentioned": [],
+      "ife_features": {
+        "entertainment_system": true,
+        "seat": true
+      },
+      "ife_specs": {},
+      "transcript_available": false,
+      "transcript_excerpt": null,
+      "captions": [],
+      "transcript_full": "",
+      "source_tier": 2,
       "source_name": "Creator"
     }
   ],
-  "last_updated": "2026-12-06T11:39:56.082126"
+  "last_updated": "2026-12-07T12:58:58.014372"
 }
