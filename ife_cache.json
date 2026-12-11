@@ -217186,7 +217186,9 @@
       "captions": [],
       "transcript_full": "",
       "source_tier": 2,
-      "source_name": "Creator"
+      "source_name": "Creator",
+      "sentiment": "positive",
+      "sentiment_score": 0.504
     },
     {
       "url": "https://www.youtube.com/watch?v=2ulSHTtNtJ4",
@@ -217218,7 +217220,9 @@
       "captions": [],
       "transcript_full": "",
       "source_tier": 2,
-      "source_name": "Creator"
+      "source_name": "Creator",
+      "sentiment": "neutral",
+      "sentiment_score": 0.0
     },
     {
       "url": "https://www.youtube.com/watch?v=M0RDLo1xXGg",
@@ -217318,7 +217322,9 @@
       "captions": [],
       "transcript_full": "",
       "source_tier": 2,
-      "source_name": "Creator"
+      "source_name": "Creator",
+      "sentiment": "neutral",
+      "sentiment_score": 0.0
     },
     {
       "url": "https://www.youtube.com/watch?v=oASWY4G3_uA",
@@ -217344,7 +217350,9 @@
       "captions": [],
       "transcript_full": "",
       "source_tier": 2,
-      "source_name": "Creator"
+      "source_name": "Creator",
+      "sentiment": "positive",
+      "sentiment_score": 0.475
     },
     {
       "url": "https://www.youtube.com/watch?v=5wP4ErU6Ip8",
@@ -217514,7 +217522,9 @@
       "captions": [],
       "transcript_full": "",
       "source_tier": 2,
-      "source_name": "Creator"
+      "source_name": "Creator",
+      "sentiment": "negative",
+      "sentiment_score": -0.178
     },
     {
       "url": "https://www.youtube.com/watch?v=LUCZtaPLr28",
@@ -217566,8 +217576,1635 @@
       "captions": [],
       "transcript_full": "",
       "source_tier": 2,
+      "source_name": "Creator",
+      "sentiment": "neutral",
+      "sentiment_score": 0.0
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=oyAbWpkaTig",
+      "title": "I Flew Emirates A380 First Class for Just $550",
+      "year": 2026,
+      "published_at": "2026-12-11T11:00:01Z",
+      "channel_title": "LuxuryAvGeek",
+      "view_count": 3671,
+      "like_count": 104,
+      "ife_system": "Emirates ICE",
+      "ife_system_inferred": false,
+      "ife_system_guess": null,
+      "chapters": [
+        {
+          "t": "00:00",
+          "sec": 0,
+          "title": "Emirates First Class A380 Bangkok to Hong Kong",
+          "ife": false
+        },
+        {
+          "t": "01:05",
+          "sec": 65,
+          "title": "Bangkok Suvarnabhumi Airport",
+          "ife": false
+        },
+        {
+          "t": "03:20",
+          "sec": 200,
+          "title": "Heading to the Satellite Terminal",
+          "ife": false
+        },
+        {
+          "t": "04:50",
+          "sec": 290,
+          "title": "Emirates Lounge Bangkok",
+          "ife": false
+        },
+        {
+          "t": "06:30",
+          "sec": 390,
+          "title": "Our Emirates A380",
+          "ife": false
+        },
+        {
+          "t": "09:40",
+          "sec": 580,
+          "title": "Time to Board",
+          "ife": false
+        },
+        {
+          "t": "10:55",
+          "sec": 655,
+          "title": "Emirates A380 First Class",
+          "ife": false
+        },
+        {
+          "t": "11:35",
+          "sec": 695,
+          "title": "My First Class Suite Seat 2K",
+          "ife": false
+        },
+        {
+          "t": "13:50",
+          "sec": 830,
+          "title": "First Class Menu",
+          "ife": false
+        },
+        {
+          "t": "15:40",
+          "sec": 940,
+          "title": "Taxiing at Bangkok",
+          "ife": false
+        },
+        {
+          "t": "16:55",
+          "sec": 1015,
+          "title": "Takeoff",
+          "ife": false
+        },
+        {
+          "t": "17:50",
+          "sec": 1070,
+          "title": "Exploring the First Class Suite",
+          "ife": false
+        },
+        {
+          "t": "19:05",
+          "sec": 1145,
+          "title": "First Class Bathroom & Shower Spa",
+          "ife": false
+        },
+        {
+          "t": "20:15",
+          "sec": 1215,
+          "title": "Turning the Suite into a Bed",
+          "ife": false
+        },
+        {
+          "t": "21:30",
+          "sec": 1290,
+          "title": "First Class Dining",
+          "ife": false
+        },
+        {
+          "t": "22:15",
+          "sec": 1335,
+          "title": "Emirates Caviar Service",
+          "ife": false
+        },
+        {
+          "t": "24:15",
+          "sec": 1455,
+          "title": "Main Meal",
+          "ife": false
+        },
+        {
+          "t": "25:30",
+          "sec": 1530,
+          "title": "Emirates A380 Onboard Bar",
+          "ife": false
+        },
+        {
+          "t": "26:40",
+          "sec": 1600,
+          "title": "Emirates ICE Entertainment",
+          "ife": true
+        },
+        {
+          "t": "27:30",
+          "sec": 1650,
+          "title": "Approaching Hong Kong",
+          "ife": false
+        },
+        {
+          "t": "29:15",
+          "sec": 1755,
+          "title": "Landing in Hong Kong",
+          "ife": false
+        },
+        {
+          "t": "30:40",
+          "sec": 1840,
+          "title": "Leaving the A380",
+          "ife": false
+        }
+      ],
+      "media_type": "video",
+      "airlines_mentioned": [
+        {
+          "keyword": "emirates",
+          "mentions": 18
+        }
+      ],
+      "aircraft_mentioned": [
+        {
+          "keyword": "a380",
+          "mentions": 13
+        },
+        {
+          "keyword": "airbus",
+          "mentions": 3
+        }
+      ],
+      "ife_features": {
+        "4k_display": true,
+        "seat": true
+      },
+      "ife_specs": {},
+      "transcript_available": false,
+      "transcript_excerpt": null,
+      "captions": [],
+      "transcript_full": "",
+      "source_tier": 2,
+      "source_name": "Creator"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=eFneXhtutjs",
+      "title": "What is it like flying with Etihad Airways? | Abu Dhabi to Manchester",
+      "year": 2026,
+      "published_at": "2026-12-01T12:12:19Z",
+      "channel_title": "George Redfern Travels",
+      "view_count": 378,
+      "like_count": 7,
+      "ife_system": null,
+      "ife_system_inferred": false,
+      "ife_system_guess": "Panasonic eX3",
+      "chapters": [],
+      "media_type": "video",
+      "airlines_mentioned": [
+        {
+          "keyword": "etihad",
+          "mentions": 7
+        }
+      ],
+      "aircraft_mentioned": [],
+      "ife_features": {
+        "entertainment_system": true,
+        "seat": true
+      },
+      "ife_specs": {},
+      "transcript_available": false,
+      "transcript_excerpt": null,
+      "captions": [],
+      "transcript_full": "",
+      "source_tier": 2,
+      "source_name": "Creator"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=3yIK0fBoaBo",
+      "title": "13hrs Singapore Airlines A380 Business Class – As Good as It Gets?",
+      "year": 2026,
+      "published_at": "2026-12-11T11:32:10Z",
+      "channel_title": "mosmiles",
+      "view_count": 246,
+      "like_count": 15,
+      "ife_system": null,
+      "ife_system_inferred": false,
+      "ife_system_guess": "KrisWorld",
+      "chapters": [
+        {
+          "t": "00:00",
+          "sec": 0,
+          "title": "Intro",
+          "ife": false
+        },
+        {
+          "t": "00:49",
+          "sec": 49,
+          "title": "Lounge",
+          "ife": false
+        },
+        {
+          "t": "01:48",
+          "sec": 108,
+          "title": "Boarding and configuration",
+          "ife": false
+        },
+        {
+          "t": "02:42",
+          "sec": 162,
+          "title": "Seat tour",
+          "ife": false
+        },
+        {
+          "t": "05:16",
+          "sec": 316,
+          "title": "Menu",
+          "ife": false
+        },
+        {
+          "t": "06:44",
+          "sec": 404,
+          "title": "Amenity kit",
+          "ife": false
+        },
+        {
+          "t": "07:04",
+          "sec": 424,
+          "title": "Push back/Take off",
+          "ife": false
+        },
+        {
+          "t": "07:55",
+          "sec": 475,
+          "title": "Headphones",
+          "ife": false
+        },
+        {
+          "t": "08:08",
+          "sec": 488,
+          "title": "Breakfast service",
+          "ife": false
+        },
+        {
+          "t": "08:57",
+          "sec": 537,
+          "title": "Lie flat bed",
+          "ife": false
+        },
+        {
+          "t": "09:58",
+          "sec": 598,
+          "title": "In flight entertainment",
+          "ife": true
+        },
+        {
+          "t": "10:26",
+          "sec": 626,
+          "title": "Dinner service",
+          "ife": false
+        },
+        {
+          "t": "11:42",
+          "sec": 702,
+          "title": "Thoughts and landing",
+          "ife": false
+        },
+        {
+          "t": "12:29",
+          "sec": 749,
+          "title": "Cost of booking",
+          "ife": false
+        },
+        {
+          "t": "13:06",
+          "sec": 786,
+          "title": "Bye to crew",
+          "ife": false
+        }
+      ],
+      "media_type": "video",
+      "airlines_mentioned": [
+        {
+          "keyword": "singapore airlines",
+          "mentions": 4
+        }
+      ],
+      "aircraft_mentioned": [
+        {
+          "keyword": "a380",
+          "mentions": 4
+        },
+        {
+          "keyword": "airbus",
+          "mentions": 2
+        }
+      ],
+      "ife_features": {
+        "seat": true
+      },
+      "ife_specs": {},
+      "transcript_available": false,
+      "transcript_excerpt": null,
+      "captions": [],
+      "transcript_full": "",
+      "source_tier": 2,
+      "source_name": "Creator"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=9lI9Bu8HW6k",
+      "title": "SAUDIA BOEING 787-10 (Business Class) | Singapore - Bali | Flight Review",
+      "year": 2026,
+      "published_at": "2026-12-11T16:30:03Z",
+      "channel_title": "Million Miles Marc",
+      "view_count": 945,
+      "like_count": 36,
+      "ife_system": null,
+      "ife_system_inferred": false,
+      "ife_system_guess": "Panasonic eX3",
+      "chapters": [],
+      "media_type": "video",
+      "airlines_mentioned": [],
+      "aircraft_mentioned": [
+        {
+          "keyword": "787",
+          "mentions": 4
+        },
+        {
+          "keyword": "boeing",
+          "mentions": 4
+        },
+        {
+          "keyword": "787-10",
+          "mentions": 4
+        },
+        {
+          "keyword": "dreamliner",
+          "mentions": 3
+        }
+      ],
+      "ife_features": {
+        "entertainment_system": true,
+        "content": true,
+        "seat": true
+      },
+      "ife_specs": {},
+      "transcript_available": false,
+      "transcript_excerpt": null,
+      "captions": [],
+      "transcript_full": "",
+      "source_tier": 2,
+      "source_name": "Creator"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=z2AAUaBANBw",
+      "title": "I Was NOT Expecting This From TURKMENISTAN AIRLINES!",
+      "year": 2026,
+      "published_at": "2026-12-11T10:00:09Z",
+      "channel_title": "Forgot My Passport",
+      "view_count": 2221,
+      "like_count": 48,
+      "ife_system": null,
+      "ife_system_inferred": false,
+      "ife_system_guess": "Panasonic eX3",
+      "chapters": [],
+      "media_type": "video",
+      "airlines_mentioned": [
+        {
+          "keyword": "ana",
+          "mentions": 2
+        },
+        {
+          "keyword": "cathay pacific",
+          "mentions": 1
+        },
+        {
+          "keyword": "jal",
+          "mentions": 1
+        }
+      ],
+      "aircraft_mentioned": [
+        {
+          "keyword": "777",
+          "mentions": 6
+        },
+        {
+          "keyword": "boeing",
+          "mentions": 6
+        }
+      ],
+      "ife_features": {
+        "content": true,
+        "seat": true
+      },
+      "ife_specs": {},
+      "transcript_available": false,
+      "transcript_excerpt": null,
+      "captions": [],
+      "transcript_full": "",
+      "source_tier": 2,
+      "source_name": "Creator"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=mL_9I5FfjO8",
+      "title": "American Airlines’ Brand-New 787-9 Flagship Suite: Better Than BA?",
+      "year": 2026,
+      "published_at": "2026-12-06T22:10:03Z",
+      "channel_title": "Alexander's Altitude",
+      "view_count": 264,
+      "like_count": 7,
+      "ife_system": null,
+      "ife_system_inferred": false,
+      "ife_system_guess": "Panasonic eX3",
+      "chapters": [
+        {
+          "t": "0:00",
+          "sec": 0,
+          "title": "Intro & Highlights",
+          "ife": false
+        },
+        {
+          "t": "0:39",
+          "sec": 39,
+          "title": "Heathrow T3 & Qantas London Lounge",
+          "ife": false
+        },
+        {
+          "t": "1:31",
+          "sec": 91,
+          "title": "Cathay Pacific First Class Lounge",
+          "ife": false
+        },
+        {
+          "t": "2:03",
+          "sec": 123,
+          "title": "American Airlines Lounge (LHR T3)",
+          "ife": false
+        },
+        {
+          "t": "2:29",
+          "sec": 149,
+          "title": "Boarding & New 787-9 Flagship Suite Tour",
+          "ife": false
+        },
+        {
+          "t": "3:13",
+          "sec": 193,
+          "title": "Power, Slippers, 100th Anniversary Kit & Tech",
+          "ife": false
+        },
+        {
+          "t": "4:22",
+          "sec": 262,
+          "title": "Takeoff, Bedding, Free Wi-Fi & Champagne",
+          "ife": true
+        },
+        {
+          "t": "5:07",
+          "sec": 307,
+          "title": "Service Flow First Impressions",
+          "ife": false
+        },
+        {
+          "t": "5:57",
+          "sec": 357,
+          "title": "DO & CO Lunch & Food Verdict",
+          "ife": false
+        },
+        {
+          "t": "6:44",
+          "sec": 404,
+          "title": "Air-to-Air Spotting & DO & CO Dessert",
+          "ife": false
+        },
+        {
+          "t": "7:08",
+          "sec": 428,
+          "title": "My Biggest Pet Peeve on the Dreamliner",
+          "ife": false
+        },
+        {
+          "t": "8:40",
+          "sec": 520,
+          "title": "New IFE Watch Party & Pre-Landing Steak Sandwich",
+          "ife": true
+        },
+        {
+          "t": "9:16",
+          "sec": 556,
+          "title": "Final Verdict: Worth Flying Over BA?",
+          "ife": false
+        },
+        {
+          "t": "11:01",
+          "sec": 661,
+          "title": "Landing at New York JFK",
+          "ife": false
+        }
+      ],
+      "media_type": "video",
+      "airlines_mentioned": [
+        {
+          "keyword": "american airlines",
+          "mentions": 4
+        },
+        {
+          "keyword": "cathay pacific",
+          "mentions": 2
+        },
+        {
+          "keyword": "qantas",
+          "mentions": 2
+        },
+        {
+          "keyword": "british airways",
+          "mentions": 1
+        },
+        {
+          "keyword": "ana",
+          "mentions": 1
+        }
+      ],
+      "aircraft_mentioned": [
+        {
+          "keyword": "787",
+          "mentions": 5
+        },
+        {
+          "keyword": "787-9",
+          "mentions": 4
+        },
+        {
+          "keyword": "dreamliner",
+          "mentions": 3
+        },
+        {
+          "keyword": "boeing",
+          "mentions": 2
+        }
+      ],
+      "ife_features": {
+        "entertainment_system": true,
+        "connectivity": true,
+        "watch_party": true
+      },
+      "ife_specs": {
+        "wifi_type": "Wi-Fi"
+      },
+      "transcript_available": false,
+      "transcript_excerpt": null,
+      "captions": [],
+      "transcript_full": "",
+      "source_tier": 2,
+      "source_name": "Creator"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=9_lFDd7lUgs",
+      "title": "STARLUX GOLD AIRSORAYAMA A350-1000 Business Class | Unbox JX102 Prague–Taipei 星宇金色空山基商務艙 | PRG-TPE",
+      "year": 2026,
+      "published_at": "2026-12-11T07:06:41Z",
+      "channel_title": "TriPapa’s Here~ Live & Travel Smarter together!",
+      "view_count": 56,
+      "like_count": 5,
+      "ife_system": null,
+      "ife_system_inferred": false,
+      "ife_system_guess": "Panasonic eX3",
+      "chapters": [],
+      "media_type": "video",
+      "airlines_mentioned": [],
+      "aircraft_mentioned": [
+        {
+          "keyword": "a350",
+          "mentions": 10
+        },
+        {
+          "keyword": "a350-1000",
+          "mentions": 9
+        },
+        {
+          "keyword": "airbus",
+          "mentions": 3
+        }
+      ],
+      "ife_features": {
+        "connectivity": true,
+        "seat": true,
+        "usb_power": true
+      },
+      "ife_specs": {
+        "wifi_type": "Wi-Fi"
+      },
+      "transcript_available": false,
+      "transcript_excerpt": null,
+      "captions": [],
+      "transcript_full": "",
+      "source_tier": 2,
+      "source_name": "Creator"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=Sdh2lXT7OFc",
+      "title": "The Truth About Flying Delta Economy to Europe (Airbus A330-300 Orlando MCO to Rome FCO)",
+      "year": 2026,
+      "published_at": "2026-11-28T20:00:04Z",
+      "channel_title": "Floridaman Homeschool Adventures",
+      "view_count": 48,
+      "like_count": 0,
+      "ife_system": null,
+      "ife_system_inferred": false,
+      "ife_system_guess": "Thales AVANT",
+      "chapters": [
+        {
+          "t": "0:00",
+          "sec": 0,
+          "title": "Delta International Economy Overview",
+          "ife": false
+        },
+        {
+          "t": "0:17",
+          "sec": 17,
+          "title": "Flight Route & Schedule (MCO to FCO)",
+          "ife": false
+        },
+        {
+          "t": "0:30",
+          "sec": 30,
+          "title": "Seat Comfort, Legroom & Trays",
+          "ife": false
+        },
+        {
+          "t": "0:49",
+          "sec": 49,
+          "title": "In-Flight Entertainment System",
+          "ife": true
+        },
+        {
+          "t": "1:04",
+          "sec": 64,
+          "title": "Airline Food: Dinner & Breakfast Review",
+          "ife": false
+        },
+        {
+          "t": "1:29",
+          "sec": 89,
+          "title": "Final Verdict: Is It Worth It?",
+          "ife": false
+        },
+        {
+          "t": "1:38",
+          "sec": 98,
+          "title": "Next Up: Rome Airport Guide",
+          "ife": false
+        }
+      ],
+      "media_type": "video",
+      "airlines_mentioned": [
+        {
+          "keyword": "delta",
+          "mentions": 4
+        }
+      ],
+      "aircraft_mentioned": [
+        {
+          "keyword": "a330",
+          "mentions": 2
+        },
+        {
+          "keyword": "airbus",
+          "mentions": 2
+        }
+      ],
+      "ife_features": {
+        "entertainment_system": true,
+        "seat": true
+      },
+      "ife_specs": {},
+      "transcript_available": false,
+      "transcript_excerpt": null,
+      "captions": [],
+      "transcript_full": "",
+      "source_tier": 2,
+      "source_name": "Creator"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=Ue9LP0XPgns",
+      "title": "Our Last Delta Airlines Flight! Delayed & Rerouted to NYC (Economy Seat Review)",
+      "year": 2026,
+      "published_at": "2026-12-04T14:00:33Z",
+      "channel_title": "Khiz & Eesa",
+      "view_count": 1606,
+      "like_count": 40,
+      "ife_system": null,
+      "ife_system_inferred": false,
+      "ife_system_guess": "Thales AVANT",
+      "chapters": [],
+      "media_type": "video",
+      "airlines_mentioned": [
+        {
+          "keyword": "delta",
+          "mentions": 4
+        }
+      ],
+      "aircraft_mentioned": [
+        {
+          "keyword": "a321",
+          "mentions": 2
+        },
+        {
+          "keyword": "airbus",
+          "mentions": 2
+        }
+      ],
+      "ife_features": {
+        "entertainment_system": true,
+        "seat": true
+      },
+      "ife_specs": {},
+      "transcript_available": false,
+      "transcript_excerpt": null,
+      "captions": [],
+      "transcript_full": "",
+      "source_tier": 2,
+      "source_name": "Creator"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=gGO7lTydPB0",
+      "title": "Delta Comfort Review: Is It Worth the Upgrade? | A321neo Flight Experience",
+      "year": 2026,
+      "published_at": "2026-11-28T14:00:08Z",
+      "channel_title": "Travel At Random",
+      "view_count": 1614,
+      "like_count": 32,
+      "ife_system": null,
+      "ife_system_inferred": false,
+      "ife_system_guess": "Thales AVANT",
+      "chapters": [
+        {
+          "t": "00:00",
+          "sec": 0,
+          "title": "Introduction: Is Delta Comfort+ Worth It?",
+          "ife": false
+        },
+        {
+          "t": "00:30",
+          "sec": 30,
+          "title": "Salt Lake City (SLC) & Ground Perks",
+          "ife": false
+        },
+        {
+          "t": "01:48",
+          "sec": 108,
+          "title": "Flight Details & Priority Boarding",
+          "ife": false
+        },
+        {
+          "t": "02:18",
+          "sec": 138,
+          "title": "A321neo Comfort+ Cabin & Seat Tour",
+          "ife": false
+        },
+        {
+          "t": "03:32",
+          "sec": 212,
+          "title": "Power Outlets & Storage",
+          "ife": false
+        },
+        {
+          "t": "03:50",
+          "sec": 230,
+          "title": "Pushback & Takeoff",
+          "ife": false
+        },
+        {
+          "t": "04:33",
+          "sec": 273,
+          "title": "Premium Snack & Drink Service",
+          "ife": false
+        },
+        {
+          "t": "05:02",
+          "sec": 302,
+          "title": "Buy-On-Board Food Options",
+          "ife": false
+        },
+        {
+          "t": "05:33",
+          "sec": 333,
+          "title": "In-Flight Entertainment & Free Wi-Fi",
+          "ife": true
+        },
+        {
+          "t": "06:42",
+          "sec": 402,
+          "title": "Lavatory Tour & Seats to Avoid",
+          "ife": false
+        },
+        {
+          "t": "07:10",
+          "sec": 430,
+          "title": "Scenic River Visual Approach into DC",
+          "ife": false
+        },
+        {
+          "t": "07:32",
+          "sec": 452,
+          "title": "Upgrade Cost vs. Value",
+          "ife": false
+        },
+        {
+          "t": "08:09",
+          "sec": 489,
+          "title": "Final Verdict & Summary",
+          "ife": false
+        }
+      ],
+      "media_type": "video",
+      "airlines_mentioned": [
+        {
+          "keyword": "delta",
+          "mentions": 13
+        }
+      ],
+      "aircraft_mentioned": [
+        {
+          "keyword": "a321",
+          "mentions": 5
+        },
+        {
+          "keyword": "a321neo",
+          "mentions": 5
+        },
+        {
+          "keyword": "airbus",
+          "mentions": 1
+        }
+      ],
+      "ife_features": {
+        "entertainment_system": true,
+        "connectivity": true,
+        "seat": true,
+        "usb_power": true
+      },
+      "ife_specs": {
+        "wifi_type": "Wi-Fi"
+      },
+      "transcript_available": false,
+      "transcript_excerpt": null,
+      "captions": [],
+      "transcript_full": "",
+      "source_tier": 2,
+      "source_name": "Creator"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=YQlLvPu-Ufc",
+      "title": "Avengers: Doomsday @soumyamavelikkara6118",
+      "year": 2026,
+      "published_at": "2026-11-28T19:47:04Z",
+      "channel_title": "Samvex",
+      "view_count": 2,
+      "like_count": 0,
+      "ife_system": null,
+      "ife_system_inferred": false,
+      "ife_system_guess": "Thales AVANT",
+      "chapters": [],
+      "media_type": "video",
+      "airlines_mentioned": [
+        {
+          "keyword": "delta",
+          "mentions": 2
+        }
+      ],
+      "aircraft_mentioned": [],
+      "ife_features": {
+        "entertainment_system": true,
+        "content": true,
+        "seat": true
+      },
+      "ife_specs": {},
+      "transcript_available": false,
+      "transcript_excerpt": null,
+      "captions": [],
+      "transcript_full": "",
+      "source_tier": 2,
+      "source_name": "Creator"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=eWG3nz6MuOk",
+      "title": "Florida 2026 🇺🇸 | Day 14 – TIME TO GO HOME! ✈️😢 Orlando to Scotland via Atlanta | Our Florida Vlog",
+      "year": 2026,
+      "published_at": "2026-12-05T18:00:38Z",
+      "channel_title": "Andrew Blyth",
+      "view_count": 94,
+      "like_count": 2,
+      "ife_system": null,
+      "ife_system_inferred": false,
+      "ife_system_guess": "Thales AVANT",
+      "chapters": [],
+      "media_type": "video",
+      "airlines_mentioned": [
+        {
+          "keyword": "delta",
+          "mentions": 4
+        }
+      ],
+      "aircraft_mentioned": [],
+      "ife_features": {
+        "seat": true
+      },
+      "ife_specs": {},
+      "transcript_available": false,
+      "transcript_excerpt": null,
+      "captions": [],
+      "transcript_full": "",
+      "source_tier": 2,
+      "source_name": "Creator"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=EzU-Di9BJHg",
+      "title": "Bangkok Airways: THIS Is Asia's Boutique Airline?",
+      "year": 2026,
+      "published_at": "2026-12-07T16:20:55Z",
+      "channel_title": "The Plane Insider - by Travel Sing Fly",
+      "view_count": 0,
+      "like_count": 1,
+      "ife_system": null,
+      "ife_system_inferred": false,
+      "ife_system_guess": "Panasonic eX3",
+      "chapters": [],
+      "media_type": "video",
+      "airlines_mentioned": [
+        {
+          "keyword": "level",
+          "mentions": 4
+        },
+        {
+          "keyword": "etihad",
+          "mentions": 1
+        },
+        {
+          "keyword": "ana",
+          "mentions": 1
+        }
+      ],
+      "aircraft_mentioned": [],
+      "ife_features": {
+        "connectivity": true
+      },
+      "ife_specs": {
+        "wifi_type": "Wi-Fi"
+      },
+      "transcript_available": false,
+      "transcript_excerpt": null,
+      "captions": [],
+      "transcript_full": "",
+      "source_tier": 2,
+      "source_name": "Creator"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=uYB_33oZzxE",
+      "title": "🇫🇷 Air France B777 Economy · Paris to Zanzibar via Kilimanjaro · CDG Lounge · Flight Review",
+      "year": 2026,
+      "published_at": "2026-12-11T10:00:00Z",
+      "channel_title": "Silent Miles",
+      "view_count": 53,
+      "like_count": 4,
+      "ife_system": null,
+      "ife_system_inferred": false,
+      "ife_system_guess": "Thales AVANT",
+      "chapters": [
+        {
+          "t": "00:00",
+          "sec": 0,
+          "title": "Introduction",
+          "ife": false
+        },
+        {
+          "t": "02:42",
+          "sec": 162,
+          "title": "Welcome — Charles de Gaulle Terminal 2E",
+          "ife": false
+        },
+        {
+          "t": "04:00",
+          "sec": 240,
+          "title": "The story of Air France — seaplanes, Concorde, KLM",
+          "ife": false
+        },
+        {
+          "t": "05:08",
+          "sec": 308,
+          "title": "Kilimanjaro again — after 28 years",
+          "ife": false
+        },
+        {
+          "t": "06:00",
+          "sec": 360,
+          "title": "The plan — 2 flights, 1 aircraft",
+          "ife": false
+        },
+        {
+          "t": "07:00",
+          "sec": 420,
+          "title": "The Air France Lounge — bought for 90 euro",
+          "ife": false
+        },
+        {
+          "t": "09:20",
+          "sec": 560,
+          "title": "The honest lounge verdict",
+          "ife": false
+        },
+        {
+          "t": "10:01",
+          "sec": 601,
+          "title": "F-GSPA — Air France's very first Boeing 777",
+          "ife": false
+        },
+        {
+          "t": "10:46",
+          "sec": 646,
+          "title": "The GE90 — the giant engine",
+          "ife": false
+        },
+        {
+          "t": "11:08",
+          "sec": 668,
+          "title": "On board — Premium Economy and Economy",
+          "ife": false
+        },
+        {
+          "t": "13:24",
+          "sec": 804,
+          "title": "The safety video — serious entertainment",
+          "ife": true
+        },
+        {
+          "t": "19:13",
+          "sec": 1153,
+          "title": "Take-off from runway 26R",
+          "ife": false
+        },
+        {
+          "t": "24:06",
+          "sec": 1446,
+          "title": "Africa — the Nile and the Red Sea",
+          "ife": false
+        },
+        {
+          "t": "27:18",
+          "sec": 1638,
+          "title": "Lunch — champagne in Economy",
+          "ife": false
+        },
+        {
+          "t": "29:16",
+          "sec": 1756,
+          "title": "Kilimanjaro — the roof of Africa",
+          "ife": false
+        },
+        {
+          "t": "31:28",
+          "sec": 1888,
+          "title": "Turbulence and applause — landing at JRO",
+          "ife": false
+        },
+        {
+          "t": "32:16",
+          "sec": 1936,
+          "title": "The stopover at Kilimanjaro Airport",
+          "ife": false
+        },
+        {
+          "t": "34:58",
+          "sec": 2098,
+          "title": "Take-off from runway 09",
+          "ife": false
+        },
+        {
+          "t": "36:39",
+          "sec": 2199,
+          "title": "Zanzibar in sight — Nungwi and Stone Town",
+          "ife": false
+        },
+        {
+          "t": "38:33",
+          "sec": 2313,
+          "title": "Landing in Zanzibar",
+          "ife": false
+        },
+        {
+          "t": "40:59",
+          "sec": 2459,
+          "title": "Outro",
+          "ife": false
+        }
+      ],
+      "media_type": "video",
+      "airlines_mentioned": [
+        {
+          "keyword": "air france",
+          "mentions": 13
+        },
+        {
+          "keyword": "klm",
+          "mentions": 1
+        },
+        {
+          "keyword": "level",
+          "mentions": 1
+        }
+      ],
+      "aircraft_mentioned": [
+        {
+          "keyword": "777",
+          "mentions": 8
+        },
+        {
+          "keyword": "boeing",
+          "mentions": 5
+        }
+      ],
+      "ife_features": {
+        "content": true,
+        "4k_display": true,
+        "seat": true,
+        "usb_power": true
+      },
+      "ife_specs": {},
+      "transcript_available": false,
+      "transcript_excerpt": null,
+      "captions": [],
+      "transcript_full": "",
+      "source_tier": 2,
+      "source_name": "Creator"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=Pbz8harWzv8",
+      "title": "My 11-Year-Old Nephew Reviews Virgin Atlantic Upper Class vs Economy",
+      "year": 2026,
+      "published_at": "2026-12-04T17:00:44Z",
+      "channel_title": "The Points Guy | Departures",
+      "view_count": 38476,
+      "like_count": 619,
+      "ife_system": null,
+      "ife_system_inferred": false,
+      "ife_system_guess": "Thales AVANT",
+      "chapters": [
+        {
+          "t": "00:00",
+          "sec": 0,
+          "title": "Joshy takes over Nicky’s job",
+          "ife": false
+        },
+        {
+          "t": "00:50",
+          "sec": 50,
+          "title": "Ground Experience",
+          "ife": false
+        },
+        {
+          "t": "04:53",
+          "sec": 293,
+          "title": "Upper Class Seat",
+          "ife": false
+        },
+        {
+          "t": "06:45",
+          "sec": 405,
+          "title": "Economy Seat",
+          "ife": false
+        },
+        {
+          "t": "07:35",
+          "sec": 455,
+          "title": "Amenities and IFE",
+          "ife": true
+        },
+        {
+          "t": "11:21",
+          "sec": 681,
+          "title": "Food",
+          "ife": false
+        },
+        {
+          "t": "15:29",
+          "sec": 929,
+          "title": "Call Ball Challenge",
+          "ife": false
+        },
+        {
+          "t": "16:44",
+          "sec": 1004,
+          "title": "Joshy's final verdict",
+          "ife": false
+        }
+      ],
+      "media_type": "video",
+      "airlines_mentioned": [
+        {
+          "keyword": "virgin atlantic",
+          "mentions": 7
+        }
+      ],
+      "aircraft_mentioned": [
+        {
+          "keyword": "a350",
+          "mentions": 1
+        },
+        {
+          "keyword": "airbus",
+          "mentions": 1
+        },
+        {
+          "keyword": "a350-1000",
+          "mentions": 1
+        }
+      ],
+      "ife_features": {
+        "entertainment_system": true,
+        "seat": true
+      },
+      "ife_specs": {},
+      "transcript_available": false,
+      "transcript_excerpt": null,
+      "captions": [],
+      "transcript_full": "",
+      "source_tier": 2,
+      "source_name": "Creator"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=ayADWZ4WkLI",
+      "title": "Is LATAM Plus Worth It? | Boeing 787-9 | Amsterdam to São Paulo Full Flight Report",
+      "year": 2026,
+      "published_at": "2026-12-05T15:00:09Z",
+      "channel_title": "Everything Flight",
+      "view_count": 387,
+      "like_count": 8,
+      "ife_system": null,
+      "ife_system_inferred": false,
+      "ife_system_guess": "Panasonic eX3",
+      "chapters": [],
+      "media_type": "video",
+      "airlines_mentioned": [
+        {
+          "keyword": "ana",
+          "mentions": 1
+        }
+      ],
+      "aircraft_mentioned": [
+        {
+          "keyword": "787",
+          "mentions": 10
+        },
+        {
+          "keyword": "boeing",
+          "mentions": 10
+        },
+        {
+          "keyword": "787-9",
+          "mentions": 7
+        },
+        {
+          "keyword": "dreamliner",
+          "mentions": 6
+        }
+      ],
+      "ife_features": {
+        "entertainment_system": true,
+        "seat": true,
+        "usb_power": true
+      },
+      "ife_specs": {},
+      "transcript_available": false,
+      "transcript_excerpt": null,
+      "captions": [],
+      "transcript_full": "",
+      "source_tier": 2,
+      "source_name": "Creator"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=4i7XqFacM8g",
+      "title": "16 Hours in LATAM Business Class! Boeing 787 from Chile to Australia 🇨🇱🇦🇺",
+      "year": 2026,
+      "published_at": "2026-12-02T08:47:07Z",
+      "channel_title": "Charles Shan | Eagle Jetss",
+      "view_count": 8770,
+      "like_count": 71,
+      "ife_system": null,
+      "ife_system_inferred": false,
+      "ife_system_guess": "Panasonic eX3",
+      "chapters": [],
+      "media_type": "video",
+      "airlines_mentioned": [],
+      "aircraft_mentioned": [
+        {
+          "keyword": "787",
+          "mentions": 4
+        },
+        {
+          "keyword": "boeing",
+          "mentions": 4
+        },
+        {
+          "keyword": "dreamliner",
+          "mentions": 3
+        }
+      ],
+      "ife_features": {},
+      "ife_specs": {},
+      "transcript_available": false,
+      "transcript_excerpt": null,
+      "captions": [],
+      "transcript_full": "",
+      "source_tier": 2,
+      "source_name": "Creator"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=7U7JYn2meYA",
+      "title": "This Budget Airline Has a Premium Economy Secret…",
+      "year": 2026,
+      "published_at": "2026-12-11T12:00:34Z",
+      "channel_title": "LiftOffandTravel",
+      "view_count": 447,
+      "like_count": 23,
+      "ife_system": null,
+      "ife_system_inferred": false,
+      "ife_system_guess": "Panasonic eX3",
+      "chapters": [
+        {
+          "t": "0:00",
+          "sec": 0,
+          "title": "Intro",
+          "ife": false
+        },
+        {
+          "t": "1:37",
+          "sec": 97,
+          "title": "Check-in",
+          "ife": false
+        },
+        {
+          "t": "2:10",
+          "sec": 130,
+          "title": "Fare Options",
+          "ife": false
+        },
+        {
+          "t": "3:35",
+          "sec": 215,
+          "title": "Boarding",
+          "ife": false
+        },
+        {
+          "t": "4:15",
+          "sec": 255,
+          "title": "Seat Tour",
+          "ife": false
+        },
+        {
+          "t": "5:43",
+          "sec": 343,
+          "title": "Amenities",
+          "ife": false
+        },
+        {
+          "t": "6:07",
+          "sec": 367,
+          "title": "Take-Off",
+          "ife": false
+        },
+        {
+          "t": "6:34",
+          "sec": 394,
+          "title": "Entertainment",
+          "ife": true
+        },
+        {
+          "t": "7:43",
+          "sec": 463,
+          "title": "Food",
+          "ife": false
+        },
+        {
+          "t": "9:14",
+          "sec": 554,
+          "title": "Bathroom",
+          "ife": false
+        },
+        {
+          "t": "9:49",
+          "sec": 589,
+          "title": "Landing",
+          "ife": false
+        }
+      ],
+      "media_type": "video",
+      "airlines_mentioned": [
+        {
+          "keyword": "korean air",
+          "mentions": 1
+        }
+      ],
+      "aircraft_mentioned": [
+        {
+          "keyword": "787",
+          "mentions": 2
+        },
+        {
+          "keyword": "boeing",
+          "mentions": 2
+        }
+      ],
+      "ife_features": {
+        "seat": true
+      },
+      "ife_specs": {},
+      "transcript_available": false,
+      "transcript_excerpt": null,
+      "captions": [],
+      "transcript_full": "",
+      "source_tier": 2,
+      "source_name": "Creator"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=OzFNwK4oVzg",
+      "title": "Jakarta (CGK) 🇮🇩 to Jeddah (JED) 🇸🇦 | SAUDIA Boeing 777 Economy Class | Full Flight",
+      "year": 2026,
+      "published_at": "2026-12-10T13:30:49Z",
+      "channel_title": "Aviation Shorts",
+      "view_count": 491,
+      "like_count": 12,
+      "ife_system": null,
+      "ife_system_inferred": false,
+      "ife_system_guess": "Panasonic eX3",
+      "chapters": [],
+      "media_type": "video",
+      "airlines_mentioned": [
+        {
+          "keyword": "ana",
+          "mentions": 1
+        }
+      ],
+      "aircraft_mentioned": [
+        {
+          "keyword": "777",
+          "mentions": 5
+        },
+        {
+          "keyword": "boeing",
+          "mentions": 4
+        }
+      ],
+      "ife_features": {
+        "entertainment_system": true,
+        "seat": true
+      },
+      "ife_specs": {},
+      "transcript_available": false,
+      "transcript_excerpt": null,
+      "captions": [],
+      "transcript_full": "",
+      "source_tier": 2,
+      "source_name": "Creator"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=XxP-QkbWLfY",
+      "title": "SANSA AIRLINES CESSNA 208B Grand Caravan | San José - Limon | Flight Review",
+      "year": 2026,
+      "published_at": "2026-12-08T16:30:40Z",
+      "channel_title": "Million Miles Marc",
+      "view_count": 18608,
+      "like_count": 264,
+      "ife_system": null,
+      "ife_system_inferred": false,
+      "ife_system_guess": null,
+      "chapters": [],
+      "media_type": "video",
+      "airlines_mentioned": [],
+      "aircraft_mentioned": [],
+      "ife_features": {},
+      "ife_specs": {},
+      "transcript_available": false,
+      "transcript_excerpt": null,
+      "captions": [],
+      "transcript_full": "",
+      "source_tier": 2,
+      "source_name": "Creator"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=K_z0EJdb9hU",
+      "title": "[TRIP REPORT] United Airlines Boeing 737 MAX 9 (FIRST CLASS) Minneapolis (MSP) - Newark (EWR)",
+      "year": 2026,
+      "published_at": "2026-12-07T17:00:27Z",
+      "channel_title": "theplanesguy",
+      "view_count": 2273,
+      "like_count": 35,
+      "ife_system": null,
+      "ife_system_inferred": false,
+      "ife_system_guess": "Panasonic eX3",
+      "chapters": [],
+      "media_type": "video",
+      "airlines_mentioned": [
+        {
+          "keyword": "united airlines",
+          "mentions": 2
+        }
+      ],
+      "aircraft_mentioned": [
+        {
+          "keyword": "737",
+          "mentions": 2
+        },
+        {
+          "keyword": "boeing",
+          "mentions": 2
+        },
+        {
+          "keyword": "737 max",
+          "mentions": 2
+        }
+      ],
+      "ife_features": {
+        "seat": true
+      },
+      "ife_specs": {},
+      "transcript_available": false,
+      "transcript_excerpt": null,
+      "captions": [],
+      "transcript_full": "",
+      "source_tier": 2,
+      "source_name": "Creator"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=5XLuSMNL9nY",
+      "title": "[RETIREMENT FLIGHT] Lufthansa Airbus A340-600 (ECONOMY) Washington Dulles (IAD) - Frankfurt (FRA)",
+      "year": 2026,
+      "published_at": "2026-12-04T17:00:10Z",
+      "channel_title": "theplanesguy",
+      "view_count": 1165,
+      "like_count": 26,
+      "ife_system": null,
+      "ife_system_inferred": false,
+      "ife_system_guess": "Thales AVANT",
+      "chapters": [],
+      "media_type": "video",
+      "airlines_mentioned": [
+        {
+          "keyword": "lufthansa",
+          "mentions": 2
+        }
+      ],
+      "aircraft_mentioned": [
+        {
+          "keyword": "airbus",
+          "mentions": 2
+        }
+      ],
+      "ife_features": {
+        "seat": true
+      },
+      "ife_specs": {},
+      "transcript_available": false,
+      "transcript_excerpt": null,
+      "captions": [],
+      "transcript_full": "",
+      "source_tier": 2,
+      "source_name": "Creator"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=aki4ya-PPnU",
+      "title": "What It Takes to Fly a Boeing 747? The Inspiration Behind My Flying Dream",
+      "year": 2026,
+      "published_at": "2026-12-05T13:00:45Z",
+      "channel_title": "Sam Chui",
+      "view_count": 717951,
+      "like_count": 8403,
+      "ife_system": null,
+      "ife_system_inferred": false,
+      "ife_system_guess": null,
+      "chapters": [],
+      "media_type": "video",
+      "airlines_mentioned": [],
+      "aircraft_mentioned": [
+        {
+          "keyword": "boeing",
+          "mentions": 4
+        }
+      ],
+      "ife_features": {},
+      "ife_specs": {},
+      "transcript_available": false,
+      "transcript_excerpt": null,
+      "captions": [],
+      "transcript_full": "",
+      "source_tier": 2,
       "source_name": "Creator"
     }
   ],
-  "last_updated": "2026-12-10T17:56:03.333114"
+  "last_updated": "2026-12-11T19:15:18.672527"
 }
