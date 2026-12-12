@@ -217752,7 +217752,9 @@
       "captions": [],
       "transcript_full": "",
       "source_tier": 2,
-      "source_name": "Creator"
+      "source_name": "Creator",
+      "sentiment": "neutral",
+      "sentiment_score": 0.0
     },
     {
       "url": "https://www.youtube.com/watch?v=eFneXhtutjs",
@@ -217784,7 +217786,9 @@
       "captions": [],
       "transcript_full": "",
       "source_tier": 2,
-      "source_name": "Creator"
+      "source_name": "Creator",
+      "sentiment": "positive",
+      "sentiment_score": 0.361
     },
     {
       "url": "https://www.youtube.com/watch?v=3yIK0fBoaBo",
@@ -217915,7 +217919,9 @@
       "captions": [],
       "transcript_full": "",
       "source_tier": 2,
-      "source_name": "Creator"
+      "source_name": "Creator",
+      "sentiment": "positive",
+      "sentiment_score": 0.44
     },
     {
       "url": "https://www.youtube.com/watch?v=9lI9Bu8HW6k",
@@ -217960,7 +217966,9 @@
       "captions": [],
       "transcript_full": "",
       "source_tier": 2,
-      "source_name": "Creator"
+      "source_name": "Creator",
+      "sentiment": "neutral",
+      "sentiment_score": 0.0
     },
     {
       "url": "https://www.youtube.com/watch?v=z2AAUaBANBw",
@@ -218009,7 +218017,9 @@
       "captions": [],
       "transcript_full": "",
       "source_tier": 2,
-      "source_name": "Creator"
+      "source_name": "Creator",
+      "sentiment": "neutral",
+      "sentiment_score": 0.0
     },
     {
       "url": "https://www.youtube.com/watch?v=mL_9I5FfjO8",
@@ -218162,7 +218172,9 @@
       "captions": [],
       "transcript_full": "",
       "source_tier": 2,
-      "source_name": "Creator"
+      "source_name": "Creator",
+      "sentiment": "positive",
+      "sentiment_score": 0.511
     },
     {
       "url": "https://www.youtube.com/watch?v=9_lFDd7lUgs",
@@ -218205,7 +218217,9 @@
       "captions": [],
       "transcript_full": "",
       "source_tier": 2,
-      "source_name": "Creator"
+      "source_name": "Creator",
+      "sentiment": "neutral",
+      "sentiment_score": 0.0
     },
     {
       "url": "https://www.youtube.com/watch?v=Sdh2lXT7OFc",
@@ -218289,7 +218303,9 @@
       "captions": [],
       "transcript_full": "",
       "source_tier": 2,
-      "source_name": "Creator"
+      "source_name": "Creator",
+      "sentiment": "positive",
+      "sentiment_score": 0.318
     },
     {
       "url": "https://www.youtube.com/watch?v=Ue9LP0XPgns",
@@ -218330,7 +218346,9 @@
       "captions": [],
       "transcript_full": "",
       "source_tier": 2,
-      "source_name": "Creator"
+      "source_name": "Creator",
+      "sentiment": "negative",
+      "sentiment_score": -0.294
     },
     {
       "url": "https://www.youtube.com/watch?v=gGO7lTydPB0",
@@ -218458,7 +218476,9 @@
       "captions": [],
       "transcript_full": "",
       "source_tier": 2,
-      "source_name": "Creator"
+      "source_name": "Creator",
+      "sentiment": "positive",
+      "sentiment_score": 0.527
     },
     {
       "url": "https://www.youtube.com/watch?v=YQlLvPu-Ufc",
@@ -218491,7 +218511,9 @@
       "captions": [],
       "transcript_full": "",
       "source_tier": 2,
-      "source_name": "Creator"
+      "source_name": "Creator",
+      "sentiment": "negative",
+      "sentiment_score": -0.586
     },
     {
       "url": "https://www.youtube.com/watch?v=eWG3nz6MuOk",
@@ -218522,7 +218544,9 @@
       "captions": [],
       "transcript_full": "",
       "source_tier": 2,
-      "source_name": "Creator"
+      "source_name": "Creator",
+      "sentiment": "neutral",
+      "sentiment_score": 0.0
     },
     {
       "url": "https://www.youtube.com/watch?v=EzU-Di9BJHg",
@@ -218563,7 +218587,9 @@
       "captions": [],
       "transcript_full": "",
       "source_tier": 2,
-      "source_name": "Creator"
+      "source_name": "Creator",
+      "sentiment": "neutral",
+      "sentiment_score": 0.0
     },
     {
       "url": "https://www.youtube.com/watch?v=uYB_33oZzxE",
@@ -218741,7 +218767,9 @@
       "captions": [],
       "transcript_full": "",
       "source_tier": 2,
-      "source_name": "Creator"
+      "source_name": "Creator",
+      "sentiment": "neutral",
+      "sentiment_score": 0.0
     },
     {
       "url": "https://www.youtube.com/watch?v=Pbz8harWzv8",
@@ -218835,7 +218863,9 @@
       "captions": [],
       "transcript_full": "",
       "source_tier": 2,
-      "source_name": "Creator"
+      "source_name": "Creator",
+      "sentiment": "neutral",
+      "sentiment_score": 0.0
     },
     {
       "url": "https://www.youtube.com/watch?v=ayADWZ4WkLI",
@@ -218885,7 +218915,9 @@
       "captions": [],
       "transcript_full": "",
       "source_tier": 2,
-      "source_name": "Creator"
+      "source_name": "Creator",
+      "sentiment": "positive",
+      "sentiment_score": 0.226
     },
     {
       "url": "https://www.youtube.com/watch?v=4i7XqFacM8g",
@@ -218922,7 +218954,9 @@
       "captions": [],
       "transcript_full": "",
       "source_tier": 2,
-      "source_name": "Creator"
+      "source_name": "Creator",
+      "sentiment": "neutral",
+      "sentiment_score": 0.0
     },
     {
       "url": "https://www.youtube.com/watch?v=7U7JYn2meYA",
@@ -219029,7 +219063,9 @@
       "captions": [],
       "transcript_full": "",
       "source_tier": 2,
-      "source_name": "Creator"
+      "source_name": "Creator",
+      "sentiment": "neutral",
+      "sentiment_score": 0.0
     },
     {
       "url": "https://www.youtube.com/watch?v=OzFNwK4oVzg",
@@ -219070,7 +219106,9 @@
       "captions": [],
       "transcript_full": "",
       "source_tier": 2,
-      "source_name": "Creator"
+      "source_name": "Creator",
+      "sentiment": "neutral",
+      "sentiment_score": 0.0
     },
     {
       "url": "https://www.youtube.com/watch?v=XxP-QkbWLfY",
@@ -219094,7 +219132,9 @@
       "captions": [],
       "transcript_full": "",
       "source_tier": 2,
-      "source_name": "Creator"
+      "source_name": "Creator",
+      "sentiment": "positive",
+      "sentiment_score": 0.459
     },
     {
       "url": "https://www.youtube.com/watch?v=K_z0EJdb9hU",
@@ -219138,7 +219178,9 @@
       "captions": [],
       "transcript_full": "",
       "source_tier": 2,
-      "source_name": "Creator"
+      "source_name": "Creator",
+      "sentiment": "positive",
+      "sentiment_score": 0.421
     },
     {
       "url": "https://www.youtube.com/watch?v=5XLuSMNL9nY",
@@ -219174,7 +219216,9 @@
       "captions": [],
       "transcript_full": "",
       "source_tier": 2,
-      "source_name": "Creator"
+      "source_name": "Creator",
+      "sentiment": "neutral",
+      "sentiment_score": 0.0
     },
     {
       "url": "https://www.youtube.com/watch?v=aki4ya-PPnU",
@@ -219203,8 +219247,331 @@
       "captions": [],
       "transcript_full": "",
       "source_tier": 2,
+      "source_name": "Creator",
+      "sentiment": "positive",
+      "sentiment_score": 0.66
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=8q25uwFH6jw",
+      "title": "4K  🇲🇻 Malé, Maldives - Istanbul 🇹🇷  Turkish Airlines Airbus A330 [FULL FLIGHT REPORT] Economy Class",
+      "year": 2026,
+      "published_at": "2026-12-04T14:00:40Z",
+      "channel_title": "Razgriz Flight & Spotting",
+      "view_count": 89475,
+      "like_count": 1125,
+      "ife_system": null,
+      "ife_system_inferred": false,
+      "ife_system_guess": "Panasonic eX3",
+      "chapters": [],
+      "media_type": "video",
+      "airlines_mentioned": [
+        {
+          "keyword": "turkish airlines",
+          "mentions": 5
+        },
+        {
+          "keyword": "emirates",
+          "mentions": 1
+        },
+        {
+          "keyword": "ana",
+          "mentions": 1
+        }
+      ],
+      "aircraft_mentioned": [
+        {
+          "keyword": "airbus",
+          "mentions": 4
+        },
+        {
+          "keyword": "a330",
+          "mentions": 2
+        },
+        {
+          "keyword": "a321",
+          "mentions": 2
+        },
+        {
+          "keyword": "a321neo",
+          "mentions": 2
+        }
+      ],
+      "ife_features": {
+        "entertainment_system": true,
+        "content": true,
+        "connectivity": true,
+        "4k_display": true,
+        "seat": true,
+        "usb_power": true,
+        "moving_map": true
+      },
+      "ife_specs": {
+        "wifi_type": "Wi-Fi"
+      },
+      "transcript_available": false,
+      "transcript_excerpt": null,
+      "captions": [],
+      "transcript_full": "",
+      "source_tier": 2,
+      "source_name": "Creator"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=hw-pNH4XRZk",
+      "title": "\"Why Does British Airways Fly a 787 Dreamliner to Madrid!\" What's Going On?",
+      "year": 2026,
+      "published_at": "2026-12-03T14:39:40Z",
+      "channel_title": "Travel With Julian",
+      "view_count": 737,
+      "like_count": 10,
+      "ife_system": null,
+      "ife_system_inferred": false,
+      "ife_system_guess": "Panasonic eX3",
+      "chapters": [],
+      "media_type": "video",
+      "airlines_mentioned": [
+        {
+          "keyword": "british airways",
+          "mentions": 5
+        },
+        {
+          "keyword": "finnair",
+          "mentions": 1
+        },
+        {
+          "keyword": "iberia",
+          "mentions": 1
+        }
+      ],
+      "aircraft_mentioned": [
+        {
+          "keyword": "787",
+          "mentions": 4
+        },
+        {
+          "keyword": "a350",
+          "mentions": 1
+        },
+        {
+          "keyword": "dreamliner",
+          "mentions": 1
+        },
+        {
+          "keyword": "787-9",
+          "mentions": 1
+        }
+      ],
+      "ife_features": {
+        "entertainment_system": true
+      },
+      "ife_specs": {},
+      "transcript_available": false,
+      "transcript_excerpt": null,
+      "captions": [],
+      "transcript_full": "",
+      "source_tier": 2,
+      "source_name": "Creator"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=uECfaZoGZgM",
+      "title": "Qantas Business Class | Melbourne to Jakarta (QF39)",
+      "year": 2026,
+      "published_at": "2026-12-12T01:00:40Z",
+      "channel_title": "Nicolas Soputro",
+      "view_count": 1094,
+      "like_count": 10,
+      "ife_system": null,
+      "ife_system_inferred": false,
+      "ife_system_guess": "Panasonic eX3",
+      "chapters": [],
+      "media_type": "video",
+      "airlines_mentioned": [
+        {
+          "keyword": "qantas",
+          "mentions": 10
+        }
+      ],
+      "aircraft_mentioned": [
+        {
+          "keyword": "a330",
+          "mentions": 3
+        },
+        {
+          "keyword": "airbus",
+          "mentions": 3
+        }
+      ],
+      "ife_features": {
+        "entertainment_system": true,
+        "content": true,
+        "seat": true
+      },
+      "ife_specs": {},
+      "transcript_available": false,
+      "transcript_excerpt": null,
+      "captions": [],
+      "transcript_full": "",
+      "source_tier": 2,
+      "source_name": "Creator"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=8MVNvwqeMjY",
+      "title": "EVA항공 타이베이-싱가포르 BR215 비즈니스 탑승기 Flight Report EVA AIR Taipei-Singapore Business (Royal Laurel) BR215",
+      "year": 2026,
+      "published_at": "2026-12-04T22:00:38Z",
+      "channel_title": "송죽의 길",
+      "view_count": 424,
+      "like_count": 9,
+      "ife_system": null,
+      "ife_system_inferred": false,
+      "ife_system_guess": "Panasonic eX3",
+      "chapters": [
+        {
+          "t": "00:00",
+          "sec": 0,
+          "title": "Taipei Taoyuan Airport (타이베이 타오위안 국제공항)",
+          "ife": false
+        },
+        {
+          "t": "00:47",
+          "sec": 47,
+          "title": "Singapore Airlines Silverkris Lounge (싱가포르항공 실버크리스 라운지)",
+          "ife": false
+        },
+        {
+          "t": "01:43",
+          "sec": 103,
+          "title": "Air Craft (EVA항공 B777항공기)",
+          "ife": false
+        },
+        {
+          "t": "02:05",
+          "sec": 125,
+          "title": "Boarding (탑승)",
+          "ife": false
+        },
+        {
+          "t": "03:18",
+          "sec": 198,
+          "title": "Lavatory (화장실)",
+          "ife": false
+        },
+        {
+          "t": "03:33",
+          "sec": 213,
+          "title": "Seat (좌석)",
+          "ife": false
+        },
+        {
+          "t": "04:25",
+          "sec": 265,
+          "title": "Meal Menu (기내식 메뉴)",
+          "ife": false
+        },
+        {
+          "t": "05:03",
+          "sec": 303,
+          "title": "Welcome Drink (웰컴드링크)",
+          "ife": false
+        },
+        {
+          "t": "05:11",
+          "sec": 311,
+          "title": "Inflight Entertainment (기내 엔터테인먼트)",
+          "ife": true
+        },
+        {
+          "t": "05:54",
+          "sec": 354,
+          "title": "Safety Video (기내안전비디오)",
+          "ife": false
+        },
+        {
+          "t": "06:55",
+          "sec": 415,
+          "title": "Push Back (푸시백)",
+          "ife": false
+        },
+        {
+          "t": "07:53",
+          "sec": 473,
+          "title": "Line Up (활주로로 이동)",
+          "ife": false
+        },
+        {
+          "t": "09:04",
+          "sec": 544,
+          "title": "Take Off (이륙)",
+          "ife": false
+        },
+        {
+          "t": "09:52",
+          "sec": 592,
+          "title": "Flying Over Taipei (타이베이 상공)",
+          "ife": false
+        },
+        {
+          "t": "10:44",
+          "sec": 644,
+          "title": "Meal Service (기내식)",
+          "ife": false
+        },
+        {
+          "t": "11:43",
+          "sec": 703,
+          "title": "In Flight (비행중)",
+          "ife": false
+        },
+        {
+          "t": "13:59",
+          "sec": 839,
+          "title": "Approach into Singapore (싱가포르 접근)",
+          "ife": false
+        },
+        {
+          "t": "15:11",
+          "sec": 911,
+          "title": "Landing (착륙)",
+          "ife": false
+        },
+        {
+          "t": "16:35",
+          "sec": 995,
+          "title": "Singapore Changi Airport (싱가포르 창이 국제공항)",
+          "ife": false
+        }
+      ],
+      "media_type": "video",
+      "airlines_mentioned": [
+        {
+          "keyword": "eva air",
+          "mentions": 3
+        },
+        {
+          "keyword": "singapore airlines",
+          "mentions": 1
+        }
+      ],
+      "aircraft_mentioned": [
+        {
+          "keyword": "777",
+          "mentions": 3
+        },
+        {
+          "keyword": "boeing",
+          "mentions": 2
+        }
+      ],
+      "ife_features": {
+        "seat": true
+      },
+      "ife_specs": {},
+      "transcript_available": false,
+      "transcript_excerpt": null,
+      "captions": [],
+      "transcript_full": "",
+      "source_tier": 2,
       "source_name": "Creator"
     }
   ],
-  "last_updated": "2026-12-11T19:15:18.672527"
+  "last_updated": "2026-12-12T17:58:02.967407"
 }
