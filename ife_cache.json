@@ -221305,7 +221305,9 @@
       "captions": [],
       "transcript_full": "",
       "source_tier": 2,
-      "source_name": "Creator"
+      "source_name": "Creator",
+      "sentiment": "neutral",
+      "sentiment_score": 0.0
     },
     {
       "url": "https://www.youtube.com/watch?v=EbIDJMpCVH4",
@@ -221461,7 +221463,9 @@
       "captions": [],
       "transcript_full": "",
       "source_tier": 2,
-      "source_name": "Creator"
+      "source_name": "Creator",
+      "sentiment": "neutral",
+      "sentiment_score": 0.0
     },
     {
       "url": "https://www.youtube.com/watch?v=Ww9IjvvVqPA",
@@ -221487,7 +221491,9 @@
       "captions": [],
       "transcript_full": "",
       "source_tier": 2,
-      "source_name": "Creator"
+      "source_name": "Creator",
+      "sentiment": "neutral",
+      "sentiment_score": 0.0
     },
     {
       "url": "https://www.youtube.com/watch?v=K2CZL1ZdcpY",
@@ -221531,7 +221537,9 @@
       "captions": [],
       "transcript_full": "",
       "source_tier": 2,
-      "source_name": "Official"
+      "source_name": "Official",
+      "sentiment": "neutral",
+      "sentiment_score": 0.0
     },
     {
       "url": "https://www.youtube.com/watch?v=Vc7GxBrt4qo",
@@ -221656,7 +221664,9 @@
       "captions": [],
       "transcript_full": "",
       "source_tier": 2,
-      "source_name": "Creator"
+      "source_name": "Creator",
+      "sentiment": "positive",
+      "sentiment_score": 0.693
     },
     {
       "url": "https://www.youtube.com/watch?v=cuPd4FitAq8",
@@ -221738,7 +221748,9 @@
       "captions": [],
       "transcript_full": "",
       "source_tier": 2,
-      "source_name": "Creator"
+      "source_name": "Creator",
+      "sentiment": "neutral",
+      "sentiment_score": 0.0
     },
     {
       "url": "https://www.youtube.com/watch?v=tURC2A0Kmj4",
@@ -221781,7 +221793,9 @@
       "captions": [],
       "transcript_full": "",
       "source_tier": 2,
-      "source_name": "Creator"
+      "source_name": "Creator",
+      "sentiment": "positive",
+      "sentiment_score": 0.226
     },
     {
       "url": "https://www.youtube.com/watch?v=4RTt2y1TzX8",
@@ -221809,7 +221823,9 @@
       "captions": [],
       "transcript_full": "",
       "source_tier": 2,
-      "source_name": "Creator"
+      "source_name": "Creator",
+      "sentiment": "neutral",
+      "sentiment_score": 0.0
     },
     {
       "url": "https://www.youtube.com/watch?v=kxLLKRZE7jk",
@@ -221955,7 +221971,9 @@
       "captions": [],
       "transcript_full": "",
       "source_tier": 2,
-      "source_name": "Creator"
+      "source_name": "Creator",
+      "sentiment": "neutral",
+      "sentiment_score": 0.0
     },
     {
       "url": "https://www.youtube.com/watch?v=d5ugqeJ-zzk",
@@ -221989,7 +222007,9 @@
       "captions": [],
       "transcript_full": "",
       "source_tier": 2,
-      "source_name": "Creator"
+      "source_name": "Creator",
+      "sentiment": "neutral",
+      "sentiment_score": 0.0
     },
     {
       "url": "https://www.youtube.com/watch?v=2c1zErYRPmk",
@@ -222015,7 +222035,9 @@
       "captions": [],
       "transcript_full": "",
       "source_tier": 2,
-      "source_name": "Creator"
+      "source_name": "Creator",
+      "sentiment": "neutral",
+      "sentiment_score": 0.0
     },
     {
       "url": "https://www.youtube.com/watch?v=jxQyEaWKL7I",
@@ -222194,7 +222216,9 @@
       "captions": [],
       "transcript_full": "",
       "source_tier": 2,
-      "source_name": "Creator"
+      "source_name": "Creator",
+      "sentiment": "negative",
+      "sentiment_score": -0.368
     },
     {
       "url": "https://www.youtube.com/watch?v=6ou75Iaxx9I",
@@ -222211,54 +222235,36 @@
         {
           "t": "0:00",
           "sec": 0,
-          "title": "Introduction & Flight Route Overview (SYD to SIN)",
+          "title": "Introduction & Flight Overview (SYD to SIN)",
           "ife": false
         },
         {
-          "t": "1:15",
-          "sec": 75,
-          "title": "Check-In, Baggage Allowance & Boarding Process",
+          "t": "0:21",
+          "sec": 21,
+          "title": "Check-In, Baggage Allowance & Security",
           "ife": false
         },
         {
-          "t": "2:30",
-          "sec": 150,
-          "title": "Cabin Tour & Seat Overview (British Airways Premium Economy)",
+          "t": "1:26",
+          "sec": 86,
+          "title": "Walk to Gate, Boarding, Take Off",
           "ife": false
         },
         {
-          "t": "3:45",
-          "sec": 225,
-          "title": "Seat Comfort, Recline, Legroom & Amenities Kit",
+          "t": "2:12",
+          "sec": 132,
+          "title": "On Board - Seat Selection - Pre Departure Drinks, Menu and Amenity Kid",
           "ife": false
         },
         {
-          "t": "5:30",
-          "sec": 330,
-          "title": "In-Flight Entertainment & Wi-Fi",
-          "ife": true
-        },
-        {
-          "t": "6:50",
-          "sec": 410,
+          "t": "7:34",
+          "sec": 454,
           "title": "Meal Service: Food, Drinks & Dining Experience",
           "ife": false
         },
         {
-          "t": "8:40",
-          "sec": 520,
-          "title": "Service Quality & Flight Attendant Interaction",
-          "ife": false
-        },
-        {
-          "t": "10:15",
-          "sec": 615,
-          "title": "Arrival in Singapore & Final Thoughts",
-          "ife": false
-        },
-        {
-          "t": "11:30",
-          "sec": 690,
+          "t": "09:51",
+          "sec": 591,
           "title": "Pros & Cons: Is British Airways Premium Economy Worth It?",
           "ife": false
         }
@@ -222284,8 +222290,462 @@
       "captions": [],
       "transcript_full": "",
       "source_tier": 2,
+      "source_name": "Creator",
+      "sentiment": "positive",
+      "sentiment_score": 0.226
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=9ts2XfivXpA",
+      "title": "What flying AIR TRANSAT Club Class is actually like | London - Toronto",
+      "year": 2026,
+      "published_at": "2026-12-06T12:00:02Z",
+      "channel_title": "Callum Elsdon",
+      "view_count": 1949,
+      "like_count": 21,
+      "ife_system": null,
+      "ife_system_inferred": false,
+      "ife_system_guess": "Panasonic eX3",
+      "chapters": [
+        {
+          "t": "0:00",
+          "sec": 0,
+          "title": "Intro",
+          "ife": false
+        },
+        {
+          "t": "0:30",
+          "sec": 30,
+          "title": "London Gatwick & check-in",
+          "ife": false
+        },
+        {
+          "t": "1:44",
+          "sec": 104,
+          "title": "Who is Air Transat & what is Club Class?",
+          "ife": false
+        },
+        {
+          "t": "3:18",
+          "sec": 198,
+          "title": "Boarding & A321neo cabin tour",
+          "ife": false
+        },
+        {
+          "t": "4:29",
+          "sec": 269,
+          "title": "Inflight entertainment & seat features",
+          "ife": true
+        },
+        {
+          "t": "6:04",
+          "sec": 364,
+          "title": "Amenity kit & first meal service",
+          "ife": false
+        },
+        {
+          "t": "7:41",
+          "sec": 461,
+          "title": "Working onboard (no Wi-Fi) & afternoon tea",
+          "ife": true
+        },
+        {
+          "t": "8:24",
+          "sec": 504,
+          "title": "Final verdict: Is Club Class worth it?",
+          "ife": false
+        }
+      ],
+      "media_type": "video",
+      "airlines_mentioned": [
+        {
+          "keyword": "british airways",
+          "mentions": 1
+        },
+        {
+          "keyword": "ana",
+          "mentions": 1
+        },
+        {
+          "keyword": "air canada",
+          "mentions": 1
+        },
+        {
+          "keyword": "level",
+          "mentions": 1
+        }
+      ],
+      "aircraft_mentioned": [
+        {
+          "keyword": "a321",
+          "mentions": 2
+        },
+        {
+          "keyword": "airbus",
+          "mentions": 1
+        },
+        {
+          "keyword": "a321neo",
+          "mentions": 1
+        }
+      ],
+      "ife_features": {
+        "content": true,
+        "connectivity": true,
+        "seat": true
+      },
+      "ife_specs": {
+        "wifi_type": "Wi-Fi"
+      },
+      "transcript_available": false,
+      "transcript_excerpt": null,
+      "captions": [],
+      "transcript_full": "",
+      "source_tier": 2,
       "source_name": "Creator"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=7n0LBgRh9RA",
+      "title": "IBERIA EXPRESS Business. Por qué EXISTE?",
+      "year": 2026,
+      "published_at": "2026-12-13T16:30:35Z",
+      "channel_title": "JClassTraveller",
+      "view_count": 7534,
+      "like_count": 121,
+      "ife_system": null,
+      "ife_system_inferred": false,
+      "ife_system_guess": "Thales AVANT",
+      "chapters": [],
+      "media_type": "video",
+      "airlines_mentioned": [
+        {
+          "keyword": "iberia",
+          "mentions": 30
+        },
+        {
+          "keyword": "ana",
+          "mentions": 3
+        },
+        {
+          "keyword": "british airways",
+          "mentions": 1
+        },
+        {
+          "keyword": "air france",
+          "mentions": 1
+        }
+      ],
+      "aircraft_mentioned": [
+        {
+          "keyword": "a320",
+          "mentions": 7
+        },
+        {
+          "keyword": "airbus",
+          "mentions": 3
+        },
+        {
+          "keyword": "a321",
+          "mentions": 1
+        },
+        {
+          "keyword": "a321neo",
+          "mentions": 1
+        }
+      ],
+      "ife_features": {
+        "entertainment_system": true,
+        "connectivity": true,
+        "seat": true
+      },
+      "ife_specs": {
+        "wifi_type": "Wi-Fi"
+      },
+      "transcript_available": false,
+      "transcript_excerpt": null,
+      "captions": [],
+      "transcript_full": "",
+      "source_tier": 2,
+      "source_name": "Creator"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=VEJ0TvzITdY",
+      "title": "🇹🇷  Istanbul -  Paris CDG  🇫🇷 Turkish Airlines Airbus A321neo [FULL FLIGHT REPORT] Economy Class",
+      "year": 2026,
+      "published_at": "2026-12-11T15:13:58Z",
+      "channel_title": "Razgriz Flight & Spotting",
+      "view_count": 111057,
+      "like_count": 956,
+      "ife_system": null,
+      "ife_system_inferred": false,
+      "ife_system_guess": "Panasonic eX3",
+      "chapters": [],
+      "media_type": "video",
+      "airlines_mentioned": [
+        {
+          "keyword": "turkish airlines",
+          "mentions": 4
+        }
+      ],
+      "aircraft_mentioned": [
+        {
+          "keyword": "airbus",
+          "mentions": 3
+        },
+        {
+          "keyword": "a321",
+          "mentions": 2
+        },
+        {
+          "keyword": "a330",
+          "mentions": 1
+        },
+        {
+          "keyword": "a321neo",
+          "mentions": 1
+        }
+      ],
+      "ife_features": {
+        "entertainment_system": true,
+        "content": true,
+        "connectivity": true,
+        "4k_display": true,
+        "seat": true,
+        "usb_power": true
+      },
+      "ife_specs": {
+        "wifi_type": "Wi-Fi"
+      },
+      "transcript_available": false,
+      "transcript_excerpt": null,
+      "captions": [],
+      "transcript_full": "",
+      "source_tier": 2,
+      "source_name": "Creator"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=dxamyA8vM48",
+      "title": "Is Flying 1.5-Star Vietjet Actually That Bad?! ($200 AUD Review) ✈️🇻🇳",
+      "year": 2026,
+      "published_at": "2026-12-12T07:00:29Z",
+      "channel_title": "Sarah Priestley (Moore)",
+      "view_count": 70,
+      "like_count": 1,
+      "ife_system": null,
+      "ife_system_inferred": false,
+      "ife_system_guess": null,
+      "chapters": [],
+      "media_type": "video",
+      "airlines_mentioned": [],
+      "aircraft_mentioned": [],
+      "ife_features": {
+        "entertainment_system": true,
+        "content": true,
+        "seat": true
+      },
+      "ife_specs": {
+        "controller": "Tablet"
+      },
+      "transcript_available": false,
+      "transcript_excerpt": null,
+      "captions": [],
+      "transcript_full": "",
+      "source_tier": 2,
+      "source_name": "Creator"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=m7QE9ZoXlyY",
+      "title": "We Flew JetBlue’s NEW First Class",
+      "year": 2026,
+      "published_at": "2026-12-11T20:39:14Z",
+      "channel_title": "The Points Guy | Departures",
+      "view_count": 32037,
+      "like_count": 439,
+      "ife_system": null,
+      "ife_system_inferred": false,
+      "ife_system_guess": null,
+      "chapters": [],
+      "media_type": "video",
+      "airlines_mentioned": [],
+      "aircraft_mentioned": [],
+      "ife_features": {
+        "entertainment_system": true,
+        "seat": true
+      },
+      "ife_specs": {},
+      "transcript_available": false,
+      "transcript_excerpt": null,
+      "captions": [],
+      "transcript_full": "",
+      "source_tier": 2,
+      "source_name": "Creator"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=PL5OkaILKEk",
+      "title": "I Survived 19 Hours On The World's Longest Flight",
+      "year": 2026,
+      "published_at": "2026-12-14T20:26:23Z",
+      "channel_title": "Eric Struk",
+      "view_count": 31350,
+      "like_count": 513,
+      "ife_system": null,
+      "ife_system_inferred": false,
+      "ife_system_guess": "KrisWorld",
+      "chapters": [],
+      "media_type": "video",
+      "airlines_mentioned": [
+        {
+          "keyword": "singapore airlines",
+          "mentions": 1
+        }
+      ],
+      "aircraft_mentioned": [],
+      "ife_features": {},
+      "ife_specs": {},
+      "transcript_available": false,
+      "transcript_excerpt": null,
+      "captions": [],
+      "transcript_full": "",
+      "source_tier": 2,
+      "source_name": "Creator"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=zbehw446h44",
+      "title": "An Ode to Qatar by Hans Zimmer",
+      "year": 2026,
+      "published_at": "2026-12-15T13:01:30Z",
+      "channel_title": "Qatar Airways",
+      "view_count": 6858,
+      "like_count": 149,
+      "ife_system": null,
+      "ife_system_inferred": false,
+      "ife_system_guess": "Oryx One",
+      "chapters": [],
+      "media_type": "video",
+      "airlines_mentioned": [
+        {
+          "keyword": "qatar airways",
+          "mentions": 2
+        }
+      ],
+      "aircraft_mentioned": [],
+      "ife_features": {},
+      "ife_specs": {},
+      "transcript_available": false,
+      "transcript_excerpt": null,
+      "captions": [],
+      "transcript_full": "",
+      "source_tier": 2,
+      "source_name": "Official"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=Z7JDt5OaliI",
+      "title": "Hikari Journeys | ​Episode 2: Paris By Chance​",
+      "year": 2026,
+      "published_at": "2026-12-12T13:13:30Z",
+      "channel_title": "Qatar Airways",
+      "view_count": 206263,
+      "like_count": 506,
+      "ife_system": null,
+      "ife_system_inferred": false,
+      "ife_system_guess": "Oryx One",
+      "chapters": [],
+      "media_type": "video",
+      "airlines_mentioned": [
+        {
+          "keyword": "qatar airways",
+          "mentions": 2
+        }
+      ],
+      "aircraft_mentioned": [],
+      "ife_features": {},
+      "ife_specs": {},
+      "transcript_available": false,
+      "transcript_excerpt": null,
+      "captions": [],
+      "transcript_full": "",
+      "source_tier": 2,
+      "source_name": "Official"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=f6Wl8G7xNAY",
+      "title": "Beautiful Landing in Bogotá, Colombia (4K)",
+      "year": 2026,
+      "published_at": "2026-12-08T15:00:36Z",
+      "channel_title": "Qatar Airways",
+      "view_count": 447002,
+      "like_count": 916,
+      "ife_system": null,
+      "ife_system_inferred": false,
+      "ife_system_guess": "Oryx One",
+      "chapters": [],
+      "media_type": "video",
+      "airlines_mentioned": [
+        {
+          "keyword": "qatar airways",
+          "mentions": 2
+        }
+      ],
+      "aircraft_mentioned": [
+        {
+          "keyword": "777",
+          "mentions": 1
+        },
+        {
+          "keyword": "boeing",
+          "mentions": 1
+        }
+      ],
+      "ife_features": {
+        "4k_display": true
+      },
+      "ife_specs": {},
+      "transcript_available": false,
+      "transcript_excerpt": null,
+      "captions": [],
+      "transcript_full": "",
+      "source_tier": 2,
+      "source_name": "Official"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=RKk6z9XD9qM",
+      "title": "Beautiful Landing in Caracas, Venezuela (4K)",
+      "year": 2026,
+      "published_at": "2026-12-08T10:53:42Z",
+      "channel_title": "Qatar Airways",
+      "view_count": 450597,
+      "like_count": 1655,
+      "ife_system": null,
+      "ife_system_inferred": false,
+      "ife_system_guess": "Oryx One",
+      "chapters": [],
+      "media_type": "video",
+      "airlines_mentioned": [
+        {
+          "keyword": "qatar airways",
+          "mentions": 2
+        }
+      ],
+      "aircraft_mentioned": [
+        {
+          "keyword": "777",
+          "mentions": 1
+        },
+        {
+          "keyword": "boeing",
+          "mentions": 1
+        }
+      ],
+      "ife_features": {
+        "4k_display": true
+      },
+      "ife_specs": {},
+      "transcript_available": false,
+      "transcript_excerpt": null,
+      "captions": [],
+      "transcript_full": "",
+      "source_tier": 2,
+      "source_name": "Official"
     }
   ],
-  "last_updated": "2026-12-14T18:52:16.255880"
+  "last_updated": "2026-12-15T22:52:39.523861"
 }
