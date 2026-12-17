@@ -222817,7 +222817,9 @@
       "captions": [],
       "transcript_full": "",
       "source_tier": 2,
-      "source_name": "Creator"
+      "source_name": "Creator",
+      "sentiment": "neutral",
+      "sentiment_score": 0.0
     },
     {
       "url": "https://www.youtube.com/watch?v=4cmdjZPQgx0",
@@ -222849,7 +222851,9 @@
       "captions": [],
       "transcript_full": "",
       "source_tier": 2,
-      "source_name": "Creator"
+      "source_name": "Creator",
+      "sentiment": "neutral",
+      "sentiment_score": 0.0
     },
     {
       "url": "https://www.youtube.com/watch?v=2zbFpIkkUPo",
@@ -222894,7 +222898,9 @@
       "captions": [],
       "transcript_full": "",
       "source_tier": 2,
-      "source_name": "Creator"
+      "source_name": "Creator",
+      "sentiment": "neutral",
+      "sentiment_score": 0.0
     },
     {
       "url": "https://www.youtube.com/watch?v=ElaoRFOmF6I",
@@ -222932,7 +222938,9 @@
       "captions": [],
       "transcript_full": "",
       "source_tier": 2,
-      "source_name": "Creator"
+      "source_name": "Creator",
+      "sentiment": "neutral",
+      "sentiment_score": 0.0
     },
     {
       "url": "https://www.youtube.com/watch?v=L0-GJ6KAq-4",
@@ -222972,7 +222980,9 @@
       "captions": [],
       "transcript_full": "",
       "source_tier": 2,
-      "source_name": "Creator"
+      "source_name": "Creator",
+      "sentiment": "positive",
+      "sentiment_score": 0.421
     },
     {
       "url": "https://www.youtube.com/watch?v=s6yV1zKjyac",
@@ -223017,7 +223027,9 @@
       "captions": [],
       "transcript_full": "",
       "source_tier": 2,
-      "source_name": "Creator"
+      "source_name": "Creator",
+      "sentiment": "neutral",
+      "sentiment_score": 0.0
     },
     {
       "url": "https://www.youtube.com/watch?v=pyOaLr5wmew",
@@ -223053,7 +223065,9 @@
       "captions": [],
       "transcript_full": "",
       "source_tier": 2,
-      "source_name": "Creator"
+      "source_name": "Creator",
+      "sentiment": "neutral",
+      "sentiment_score": 0.0
     },
     {
       "url": "https://www.youtube.com/watch?v=RnpZ0t6NCos",
@@ -223090,7 +223104,9 @@
       "captions": [],
       "transcript_full": "",
       "source_tier": 2,
-      "source_name": "Creator"
+      "source_name": "Creator",
+      "sentiment": "neutral",
+      "sentiment_score": 0.0
     },
     {
       "url": "https://www.youtube.com/watch?v=nWuukVyieRo",
@@ -223132,8 +223148,771 @@
       "captions": [],
       "transcript_full": "",
       "source_tier": 2,
+      "source_name": "Creator",
+      "sentiment": "negative",
+      "sentiment_score": -0.465
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=zC9X162O1pY",
+      "title": "Singapore Airlines – Paisa Vasool Ya Overrated?",
+      "year": 2026,
+      "published_at": "2026-12-15T11:57:35Z",
+      "channel_title": "Wacky Souls",
+      "view_count": 245,
+      "like_count": 9,
+      "ife_system": null,
+      "ife_system_inferred": false,
+      "ife_system_guess": "KrisWorld",
+      "chapters": [],
+      "media_type": "video",
+      "airlines_mentioned": [
+        {
+          "keyword": "singapore airlines",
+          "mentions": 5
+        }
+      ],
+      "aircraft_mentioned": [],
+      "ife_features": {
+        "entertainment_system": true,
+        "seat": true
+      },
+      "ife_specs": {},
+      "transcript_available": false,
+      "transcript_excerpt": null,
+      "captions": [],
+      "transcript_full": "",
+      "source_tier": 2,
       "source_name": "Creator"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=9RVPdgqEWRw",
+      "title": "American Airlines A321XLR BUSINESS CLASS (JFK-LAX)",
+      "year": 2026,
+      "published_at": "2026-12-17T04:06:11Z",
+      "channel_title": "Jayden Wong",
+      "view_count": 2750,
+      "like_count": 159,
+      "ife_system": null,
+      "ife_system_inferred": false,
+      "ife_system_guess": "Panasonic eX3",
+      "chapters": [
+        {
+          "t": "00:00",
+          "sec": 0,
+          "title": "Intro & check-in",
+          "ife": false
+        },
+        {
+          "t": "01:10",
+          "sec": 70,
+          "title": "Soho Lounge",
+          "ife": false
+        },
+        {
+          "t": "02:40",
+          "sec": 160,
+          "title": "Boarding flight AA171",
+          "ife": false
+        },
+        {
+          "t": "04:06",
+          "sec": 246,
+          "title": "Seat 8A & features",
+          "ife": false
+        },
+        {
+          "t": "06:40",
+          "sec": 400,
+          "title": "Passenger announcement (PA)",
+          "ife": false
+        },
+        {
+          "t": "09:02",
+          "sec": 542,
+          "title": "Takeoff",
+          "ife": false
+        },
+        {
+          "t": "10:19",
+          "sec": 619,
+          "title": "Inflight entertainment",
+          "ife": true
+        },
+        {
+          "t": "11:13",
+          "sec": 673,
+          "title": "Inflight service",
+          "ife": false
+        },
+        {
+          "t": "12:29",
+          "sec": 749,
+          "title": "Bed mode",
+          "ife": false
+        },
+        {
+          "t": "13:45",
+          "sec": 825,
+          "title": "Cookies!!",
+          "ife": false
+        },
+        {
+          "t": "14:25",
+          "sec": 865,
+          "title": "PA",
+          "ife": false
+        },
+        {
+          "t": "14:52",
+          "sec": 892,
+          "title": "Conclusion",
+          "ife": false
+        },
+        {
+          "t": "16:15",
+          "sec": 975,
+          "title": "Landing",
+          "ife": false
+        }
+      ],
+      "media_type": "video",
+      "airlines_mentioned": [
+        {
+          "keyword": "ana",
+          "mentions": 2
+        },
+        {
+          "keyword": "american airlines",
+          "mentions": 2
+        },
+        {
+          "keyword": "qantas",
+          "mentions": 2
+        },
+        {
+          "keyword": "emirates",
+          "mentions": 1
+        },
+        {
+          "keyword": "qatar airways",
+          "mentions": 1
+        }
+      ],
+      "aircraft_mentioned": [
+        {
+          "keyword": "a380",
+          "mentions": 3
+        },
+        {
+          "keyword": "a321",
+          "mentions": 2
+        },
+        {
+          "keyword": "737",
+          "mentions": 1
+        },
+        {
+          "keyword": "a350",
+          "mentions": 1
+        },
+        {
+          "keyword": "a330",
+          "mentions": 1
+        }
+      ],
+      "ife_features": {
+        "content": true,
+        "connectivity": true,
+        "seat": true,
+        "bluetooth_audio": true
+      },
+      "ife_specs": {},
+      "transcript_available": false,
+      "transcript_excerpt": null,
+      "captions": [],
+      "transcript_full": "",
+      "source_tier": 2,
+      "source_name": "Creator"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=LXxkNmfKDH8",
+      "title": "GULF AIR -  AMAZING FARE & GREAT SERVICE - The new way to travel from New York to Bahrain & beyond!👍",
+      "year": 2026,
+      "published_at": "2026-12-06T00:15:20Z",
+      "channel_title": "M Paul",
+      "view_count": 1022,
+      "like_count": 6,
+      "ife_system": null,
+      "ife_system_inferred": false,
+      "ife_system_guess": "Panasonic eX3",
+      "chapters": [
+        {
+          "t": "00:00",
+          "sec": 0,
+          "title": "Arrival into New York",
+          "ife": false
+        },
+        {
+          "t": "04:05",
+          "sec": 245,
+          "title": "Transferring from LaGuardia to JFK",
+          "ife": false
+        },
+        {
+          "t": "6:05",
+          "sec": 365,
+          "title": "Gulf Air GF 90 to Bahrain",
+          "ife": false
+        },
+        {
+          "t": "7:24",
+          "sec": 444,
+          "title": "Route to Bahrain and take off from Rwy 31L",
+          "ife": false
+        },
+        {
+          "t": "13:02",
+          "sec": 782,
+          "title": "Inflight entertainment",
+          "ife": true
+        },
+        {
+          "t": "14:20",
+          "sec": 860,
+          "title": "Fully able to control Dreamliner windows when dimmed",
+          "ife": false
+        },
+        {
+          "t": "14:49",
+          "sec": 889,
+          "title": "Lunch is served",
+          "ife": false
+        },
+        {
+          "t": "18:27",
+          "sec": 1107,
+          "title": "Third meal Breakfast",
+          "ife": false
+        },
+        {
+          "t": "19:25",
+          "sec": 1165,
+          "title": "Starlink has arrived at Gulf Air",
+          "ife": false
+        },
+        {
+          "t": "20:28",
+          "sec": 1228,
+          "title": "Arrival in Bahrain and landing on Rwy 12L",
+          "ife": false
+        },
+        {
+          "t": "23:04",
+          "sec": 1384,
+          "title": "Previous flight on A9C-FH in Falcon Gold Business Class",
+          "ife": false
+        },
+        {
+          "t": "23:55",
+          "sec": 1435,
+          "title": "Gemini jets 1:200 Gulf Air Boeing 787-9 Dreamliner",
+          "ife": false
+        }
+      ],
+      "media_type": "video",
+      "airlines_mentioned": [
+        {
+          "keyword": "ana",
+          "mentions": 1
+        }
+      ],
+      "aircraft_mentioned": [
+        {
+          "keyword": "dreamliner",
+          "mentions": 2
+        },
+        {
+          "keyword": "787",
+          "mentions": 1
+        },
+        {
+          "keyword": "boeing",
+          "mentions": 1
+        },
+        {
+          "keyword": "787-9",
+          "mentions": 1
+        }
+      ],
+      "ife_features": {
+        "connectivity": true
+      },
+      "ife_specs": {
+        "wifi_type": "Starlink"
+      },
+      "transcript_available": false,
+      "transcript_excerpt": null,
+      "captions": [],
+      "transcript_full": "",
+      "source_tier": 2,
+      "source_name": "Creator"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=H3l0huHhEb0",
+      "title": "TRIP REPORT | JetBlue Mint A321-200 LAX (Los Angeles) to BOS (Boston)",
+      "year": 2026,
+      "published_at": "2026-12-10T13:30:08Z",
+      "channel_title": "SkyLife",
+      "view_count": 685,
+      "like_count": 14,
+      "ife_system": null,
+      "ife_system_inferred": false,
+      "ife_system_guess": "Viasat (streaming)",
+      "chapters": [
+        {
+          "t": "0:00",
+          "sec": 0,
+          "title": "Trip Report Begins",
+          "ife": false
+        },
+        {
+          "t": "0:52",
+          "sec": 52,
+          "title": "Check in",
+          "ife": false
+        },
+        {
+          "t": "2:08",
+          "sec": 128,
+          "title": "Boarding",
+          "ife": false
+        },
+        {
+          "t": "2:45",
+          "sec": 165,
+          "title": "Seat/Interior Details",
+          "ife": false
+        },
+        {
+          "t": "6:27",
+          "sec": 387,
+          "title": "Pushback/Startup",
+          "ife": false
+        },
+        {
+          "t": "7:03",
+          "sec": 423,
+          "title": "Takeoff",
+          "ife": false
+        },
+        {
+          "t": "9:22",
+          "sec": 562,
+          "title": "Inflight Entertainment",
+          "ife": true
+        },
+        {
+          "t": "10:44",
+          "sec": 644,
+          "title": "Breakfast",
+          "ife": false
+        },
+        {
+          "t": "13:26",
+          "sec": 806,
+          "title": "Amenity Kit/Bedding",
+          "ife": false
+        },
+        {
+          "t": "15:26",
+          "sec": 926,
+          "title": "Lavatory/Pantry",
+          "ife": false
+        },
+        {
+          "t": "16:15",
+          "sec": 975,
+          "title": "Decent",
+          "ife": false
+        },
+        {
+          "t": "17:35",
+          "sec": 1055,
+          "title": "Landing",
+          "ife": false
+        },
+        {
+          "t": "18:50",
+          "sec": 1130,
+          "title": "Taxi Into Gate",
+          "ife": false
+        }
+      ],
+      "media_type": "video",
+      "airlines_mentioned": [],
+      "aircraft_mentioned": [
+        {
+          "keyword": "a321",
+          "mentions": 2
+        },
+        {
+          "keyword": "737",
+          "mentions": 1
+        },
+        {
+          "keyword": "airbus",
+          "mentions": 1
+        }
+      ],
+      "ife_features": {
+        "entertainment_system": true,
+        "content": true,
+        "seat": true
+      },
+      "ife_specs": {},
+      "transcript_available": false,
+      "transcript_excerpt": null,
+      "captions": [],
+      "transcript_full": "",
+      "source_tier": 2,
+      "source_name": "Creator"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=vS8XQ7bjbi0",
+      "title": "The FAILED State of European Short Haul Flying | Swiss A320 Zurich to Stockholm Economy | Review",
+      "year": 2026,
+      "published_at": "2026-12-14T15:00:10Z",
+      "channel_title": "Legitimate Aviation",
+      "view_count": 409,
+      "like_count": 7,
+      "ife_system": null,
+      "ife_system_inferred": false,
+      "ife_system_guess": "Thales AVANT",
+      "chapters": [],
+      "media_type": "video",
+      "airlines_mentioned": [
+        {
+          "keyword": "swiss",
+          "mentions": 2
+        }
+      ],
+      "aircraft_mentioned": [
+        {
+          "keyword": "a320",
+          "mentions": 2
+        }
+      ],
+      "ife_features": {
+        "entertainment_system": true,
+        "connectivity": true,
+        "seat": true
+      },
+      "ife_specs": {
+        "wifi_type": "Streaming"
+      },
+      "transcript_available": false,
+      "transcript_excerpt": null,
+      "captions": [],
+      "transcript_full": "",
+      "source_tier": 2,
+      "source_name": "Creator"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=nYBjIONbXvQ",
+      "title": "AMERICAN AIRLINES en CLASE TURISTA rumbo a SUDAMÉRICA | Boeing 737",
+      "year": 2026,
+      "published_at": "2026-12-05T20:00:53Z",
+      "channel_title": "Adrian y Vanja",
+      "view_count": 8301,
+      "like_count": 87,
+      "ife_system": null,
+      "ife_system_inferred": false,
+      "ife_system_guess": "Panasonic eX3",
+      "chapters": [
+        {
+          "t": "00:00",
+          "sec": 0,
+          "title": "Intro",
+          "ife": false
+        },
+        {
+          "t": "00:22",
+          "sec": 22,
+          "title": "Aeropuerto de Miami",
+          "ife": false
+        },
+        {
+          "t": "00:41",
+          "sec": 41,
+          "title": "Check-In",
+          "ife": false
+        },
+        {
+          "t": "01:16",
+          "sec": 76,
+          "title": "Catering y el atraso",
+          "ife": false
+        },
+        {
+          "t": "01:53",
+          "sec": 113,
+          "title": "El vuelo esta lleno",
+          "ife": false
+        },
+        {
+          "t": "02:19",
+          "sec": 139,
+          "title": "Nuestra propia fila",
+          "ife": false
+        },
+        {
+          "t": "02:39",
+          "sec": 159,
+          "title": "Caracteristicas de los asientos",
+          "ife": false
+        },
+        {
+          "t": "03:59",
+          "sec": 239,
+          "title": "Despegue",
+          "ife": false
+        },
+        {
+          "t": "05:00",
+          "sec": 300,
+          "title": "El reclinado",
+          "ife": false
+        },
+        {
+          "t": "05:28",
+          "sec": 328,
+          "title": "Wifi gratis",
+          "ife": true
+        },
+        {
+          "t": "05:49",
+          "sec": 349,
+          "title": "Entretenimiento a bordo",
+          "ife": false
+        },
+        {
+          "t": "06:33",
+          "sec": 393,
+          "title": "Indicaciones del servicio",
+          "ife": false
+        },
+        {
+          "t": "06:52",
+          "sec": 412,
+          "title": "Servicio a bordo",
+          "ife": false
+        },
+        {
+          "t": "07:53",
+          "sec": 473,
+          "title": "Ventas a bordo?",
+          "ife": false
+        },
+        {
+          "t": "09:26",
+          "sec": 566,
+          "title": "Hora de refrescarse",
+          "ife": false
+        },
+        {
+          "t": "10:15",
+          "sec": 615,
+          "title": "Extra snacks",
+          "ife": false
+        },
+        {
+          "t": "10:39",
+          "sec": 639,
+          "title": "Aterrizaje",
+          "ife": false
+        },
+        {
+          "t": "11:27",
+          "sec": 687,
+          "title": "Su opinion",
+          "ife": false
+        },
+        {
+          "t": "11:51",
+          "sec": 711,
+          "title": "Outro",
+          "ife": false
+        }
+      ],
+      "media_type": "video",
+      "airlines_mentioned": [
+        {
+          "keyword": "american airlines",
+          "mentions": 2
+        }
+      ],
+      "aircraft_mentioned": [
+        {
+          "keyword": "737",
+          "mentions": 1
+        },
+        {
+          "keyword": "boeing",
+          "mentions": 1
+        }
+      ],
+      "ife_features": {
+        "connectivity": true
+      },
+      "ife_specs": {
+        "wifi_type": "Wi-Fi"
+      },
+      "transcript_available": false,
+      "transcript_excerpt": null,
+      "captions": [],
+      "transcript_full": "",
+      "source_tier": 2,
+      "source_name": "Creator"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=DAFJJn2ZEX4",
+      "title": "Japan Airlines 777 Sky Suites Business Class (Bangkok → Tokyo)",
+      "year": 2026,
+      "published_at": "2026-12-15T17:56:09Z",
+      "channel_title": "DKT Travels",
+      "view_count": 171,
+      "like_count": 7,
+      "ife_system": null,
+      "ife_system_inferred": false,
+      "ife_system_guess": "Panasonic eX3",
+      "chapters": [
+        {
+          "t": "0:00",
+          "sec": 0,
+          "title": "Intro",
+          "ife": false
+        },
+        {
+          "t": "0:43",
+          "sec": 43,
+          "title": "Checking In",
+          "ife": false
+        },
+        {
+          "t": "1:15",
+          "sec": 75,
+          "title": "Lounge",
+          "ife": false
+        },
+        {
+          "t": "2:36",
+          "sec": 156,
+          "title": "Boarding",
+          "ife": false
+        },
+        {
+          "t": "3:45",
+          "sec": 225,
+          "title": "Cabin Impressions & Seat Tour",
+          "ife": false
+        },
+        {
+          "t": "5:12",
+          "sec": 312,
+          "title": "Take-off",
+          "ife": false
+        },
+        {
+          "t": "6:59",
+          "sec": 419,
+          "title": "Late night snack",
+          "ife": false
+        },
+        {
+          "t": "7:31",
+          "sec": 451,
+          "title": "IFE",
+          "ife": true
+        },
+        {
+          "t": "8:14",
+          "sec": 494,
+          "title": "Ready for bed",
+          "ife": false
+        },
+        {
+          "t": "9:03",
+          "sec": 543,
+          "title": "Menu & Meal Service",
+          "ife": false
+        },
+        {
+          "t": "10:30",
+          "sec": 630,
+          "title": "Final thoughts & Arrival",
+          "ife": false
+        }
+      ],
+      "media_type": "video",
+      "airlines_mentioned": [
+        {
+          "keyword": "japan airlines",
+          "mentions": 2
+        },
+        {
+          "keyword": "ana",
+          "mentions": 1
+        }
+      ],
+      "aircraft_mentioned": [
+        {
+          "keyword": "777",
+          "mentions": 3
+        },
+        {
+          "keyword": "boeing",
+          "mentions": 3
+        }
+      ],
+      "ife_features": {
+        "entertainment_system": true,
+        "seat": true
+      },
+      "ife_specs": {},
+      "transcript_available": false,
+      "transcript_excerpt": null,
+      "captions": [],
+      "transcript_full": "",
+      "source_tier": 2,
+      "source_name": "Creator"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=3jLtpLdMahA",
+      "title": "Kickstart the December holidays with exciting box office hits and must-watch TV shows on KrisWorld",
+      "year": 2026,
+      "published_at": "2026-12-04T08:00:27Z",
+      "channel_title": "Singapore Airlines",
+      "view_count": 1076,
+      "like_count": 32,
+      "ife_system": "KrisWorld",
+      "ife_system_inferred": false,
+      "ife_system_guess": null,
+      "chapters": [],
+      "media_type": "video",
+      "airlines_mentioned": [],
+      "aircraft_mentioned": [],
+      "ife_features": {
+        "entertainment_system": true,
+        "content": true
+      },
+      "ife_specs": {},
+      "transcript_available": false,
+      "transcript_excerpt": null,
+      "captions": [],
+      "transcript_full": "",
+      "source_tier": 2,
+      "source_name": "Official"
     }
   ],
-  "last_updated": "2026-12-16T14:08:19.043001"
+  "last_updated": "2026-12-17T09:30:51.415971"
 }
