@@ -226928,7 +226928,9 @@
       "captions": [],
       "transcript_full": "",
       "source_tier": 2,
-      "source_name": "Creator"
+      "source_name": "Creator",
+      "sentiment": "neutral",
+      "sentiment_score": 0.0
     },
     {
       "url": "https://www.youtube.com/watch?v=ZUUkz6cZnEI",
@@ -226981,7 +226983,9 @@
       "captions": [],
       "transcript_full": "",
       "source_tier": 2,
-      "source_name": "Creator"
+      "source_name": "Creator",
+      "sentiment": "neutral",
+      "sentiment_score": 0.0
     },
     {
       "url": "https://www.youtube.com/watch?v=4B9E_HS0KNA",
@@ -227026,8 +227030,1001 @@
       "captions": [],
       "transcript_full": "",
       "source_tier": 2,
+      "source_name": "Creator",
+      "sentiment": "negative",
+      "sentiment_score": -0.402
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=1yzDQStNFxg",
+      "title": "Emirates vs Qatar Airways Economy Class Review: Which Airline Is Better?",
+      "year": 2026,
+      "published_at": "2026-12-15T18:30:31Z",
+      "channel_title": "Abdirisaq Aviation",
+      "view_count": 332,
+      "like_count": 10,
+      "ife_system": null,
+      "ife_system_inferred": false,
+      "ife_system_guess": "Emirates ICE",
+      "chapters": [
+        {
+          "t": "0:00",
+          "sec": 0,
+          "title": "Intro",
+          "ife": false
+        },
+        {
+          "t": "0:12",
+          "sec": 12,
+          "title": "Categories",
+          "ife": false
+        },
+        {
+          "t": "0:20",
+          "sec": 20,
+          "title": "Seat Comfort (A380)",
+          "ife": false
+        },
+        {
+          "t": "0:50",
+          "sec": 50,
+          "title": "Seat Comfort (B777)",
+          "ife": false
+        },
+        {
+          "t": "1:04",
+          "sec": 64,
+          "title": "Seat Comfort (A350)",
+          "ife": false
+        },
+        {
+          "t": "1:30",
+          "sec": 90,
+          "title": "In-Flight Catering",
+          "ife": false
+        },
+        {
+          "t": "2:02",
+          "sec": 122,
+          "title": "Entertainment + Wi-Fi",
+          "ife": true
+        },
+        {
+          "t": "2:49",
+          "sec": 169,
+          "title": "Cabin Crew + Amenities",
+          "ife": false
+        },
+        {
+          "t": "4:04",
+          "sec": 244,
+          "title": "Home Airport (Dubai vs Doha)",
+          "ife": false
+        },
+        {
+          "t": "4:30",
+          "sec": 270,
+          "title": "Price",
+          "ife": false
+        }
+      ],
+      "media_type": "video",
+      "airlines_mentioned": [
+        {
+          "keyword": "emirates",
+          "mentions": 6
+        },
+        {
+          "keyword": "qatar airways",
+          "mentions": 4
+        }
+      ],
+      "aircraft_mentioned": [
+        {
+          "keyword": "a380",
+          "mentions": 4
+        },
+        {
+          "keyword": "777",
+          "mentions": 2
+        },
+        {
+          "keyword": "a350",
+          "mentions": 2
+        },
+        {
+          "keyword": "airbus",
+          "mentions": 2
+        },
+        {
+          "keyword": "boeing",
+          "mentions": 1
+        }
+      ],
+      "ife_features": {
+        "connectivity": true,
+        "seat": true
+      },
+      "ife_specs": {
+        "wifi_type": "Wi-Fi"
+      },
+      "transcript_available": false,
+      "transcript_excerpt": null,
+      "captions": [],
+      "transcript_full": "",
+      "source_tier": 2,
+      "source_name": "Creator"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=KWhnp7bJUGQ",
+      "title": "Singapore Airlines B787-10 Business Class - Bali to Singapore - Worth the Upgrade? #300",
+      "year": 2026,
+      "published_at": "2026-12-19T09:00:01Z",
+      "channel_title": "Zacc Travels",
+      "view_count": 410,
+      "like_count": 4,
+      "ife_system": "KrisWorld",
+      "ife_system_inferred": false,
+      "ife_system_guess": null,
+      "chapters": [],
+      "media_type": "video",
+      "airlines_mentioned": [
+        {
+          "keyword": "singapore airlines",
+          "mentions": 7
+        }
+      ],
+      "aircraft_mentioned": [
+        {
+          "keyword": "787",
+          "mentions": 5
+        },
+        {
+          "keyword": "boeing",
+          "mentions": 4
+        },
+        {
+          "keyword": "787-10",
+          "mentions": 4
+        },
+        {
+          "keyword": "dreamliner",
+          "mentions": 2
+        }
+      ],
+      "ife_features": {
+        "entertainment_system": true,
+        "connectivity": true,
+        "seat": true
+      },
+      "ife_specs": {
+        "wifi_type": "Wi-Fi"
+      },
+      "transcript_available": false,
+      "transcript_excerpt": null,
+      "captions": [],
+      "transcript_full": "",
+      "source_tier": 2,
+      "source_name": "Creator"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=Xj2eqt92zjI",
+      "title": "Flying Qatar Airways from Lagos to Doha | Boeing 787-9 Dreamliner Economy Review",
+      "year": 2026,
+      "published_at": "2026-12-19T23:44:31Z",
+      "channel_title": "Call her NAJ",
+      "view_count": 7,
+      "like_count": 1,
+      "ife_system": null,
+      "ife_system_inferred": false,
+      "ife_system_guess": "Oryx One",
+      "chapters": [
+        {
+          "t": "00:00",
+          "sec": 0,
+          "title": "Flying Qatar Airways from Lagos to Doha",
+          "ife": false
+        },
+        {
+          "t": "00:21",
+          "sec": 21,
+          "title": "A rainy birthday trip to the airport",
+          "ife": false
+        },
+        {
+          "t": "00:53",
+          "sec": 53,
+          "title": "At the gate in Lagos",
+          "ife": false
+        },
+        {
+          "t": "01:07",
+          "sec": 67,
+          "title": "Waiting for the shuttle bus",
+          "ife": false
+        },
+        {
+          "t": "01:32",
+          "sec": 92,
+          "title": "Boarding the Dreamliner",
+          "ife": false
+        },
+        {
+          "t": "01:53",
+          "sec": 113,
+          "title": "Economy cabin and seatback screen",
+          "ife": true
+        },
+        {
+          "t": "03:07",
+          "sec": 187,
+          "title": "Safety video and taxiing",
+          "ife": false
+        },
+        {
+          "t": "04:51",
+          "sec": 291,
+          "title": "Takeoff from Lagos",
+          "ife": false
+        },
+        {
+          "t": "05:28",
+          "sec": 328,
+          "title": "Getting comfortable on board",
+          "ife": false
+        },
+        {
+          "t": "06:00",
+          "sec": 360,
+          "title": "Legroom and the empty seat",
+          "ife": false
+        },
+        {
+          "t": "06:13",
+          "sec": 373,
+          "title": "Breakfast in economy",
+          "ife": false
+        },
+        {
+          "t": "06:38",
+          "sec": 398,
+          "title": "Movies and TV shows",
+          "ife": true
+        },
+        {
+          "t": "07:00",
+          "sec": 420,
+          "title": "The vegan sandwich",
+          "ife": false
+        },
+        {
+          "t": "07:15",
+          "sec": 435,
+          "title": "Onboard Wi-Fi",
+          "ife": true
+        },
+        {
+          "t": "07:36",
+          "sec": 456,
+          "title": "Getting ready to land",
+          "ife": false
+        },
+        {
+          "t": "07:48",
+          "sec": 468,
+          "title": "On the ground in Doha",
+          "ife": false
+        },
+        {
+          "t": "08:12",
+          "sec": 492,
+          "title": "My verdict and arriving at Hamad",
+          "ife": false
+        }
+      ],
+      "media_type": "video",
+      "airlines_mentioned": [
+        {
+          "keyword": "qatar airways",
+          "mentions": 5
+        }
+      ],
+      "aircraft_mentioned": [
+        {
+          "keyword": "dreamliner",
+          "mentions": 4
+        },
+        {
+          "keyword": "787",
+          "mentions": 3
+        },
+        {
+          "keyword": "boeing",
+          "mentions": 3
+        },
+        {
+          "keyword": "787-9",
+          "mentions": 3
+        }
+      ],
+      "ife_features": {
+        "entertainment_system": true,
+        "content": true,
+        "connectivity": true,
+        "seat": true
+      },
+      "ife_specs": {
+        "content_count": "38+",
+        "wifi_type": "Wi-Fi"
+      },
+      "transcript_available": false,
+      "transcript_excerpt": null,
+      "captions": [],
+      "transcript_full": "",
+      "source_tier": 2,
+      "source_name": "Creator"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=0Zv3gy3U1s4",
+      "title": "WATCH BEFORE FLYING SINGAPORE AIRLINES A350 PREMIUM ECONOMY",
+      "year": 2026,
+      "published_at": "2026-12-20T05:30:10Z",
+      "channel_title": "Aidan Unfiltered",
+      "view_count": 646,
+      "like_count": 76,
+      "ife_system": null,
+      "ife_system_inferred": false,
+      "ife_system_guess": "KrisWorld",
+      "chapters": [
+        {
+          "t": "00:00",
+          "sec": 0,
+          "title": "Intro",
+          "ife": false
+        },
+        {
+          "t": "00:37",
+          "sec": 37,
+          "title": "Check in",
+          "ife": false
+        },
+        {
+          "t": "01:34",
+          "sec": 94,
+          "title": "ITA Airways Lounge",
+          "ife": false
+        },
+        {
+          "t": "03:15",
+          "sec": 195,
+          "title": "My Aircraft",
+          "ife": false
+        },
+        {
+          "t": "03:49",
+          "sec": 229,
+          "title": "Boarding",
+          "ife": false
+        },
+        {
+          "t": "04:42",
+          "sec": 282,
+          "title": "Seat Features",
+          "ife": false
+        },
+        {
+          "t": "06:06",
+          "sec": 366,
+          "title": "Pushback / Taxi",
+          "ife": false
+        },
+        {
+          "t": "07:02",
+          "sec": 422,
+          "title": "Takeoff",
+          "ife": false
+        },
+        {
+          "t": "08:23",
+          "sec": 503,
+          "title": "IFE",
+          "ife": true
+        },
+        {
+          "t": "10:03",
+          "sec": 603,
+          "title": "Lunch",
+          "ife": false
+        },
+        {
+          "t": "13:26",
+          "sec": 806,
+          "title": "Loo Review",
+          "ife": false
+        },
+        {
+          "t": "14:39",
+          "sec": 879,
+          "title": "Overnight",
+          "ife": false
+        },
+        {
+          "t": "18:10",
+          "sec": 1090,
+          "title": "Breakfast",
+          "ife": false
+        },
+        {
+          "t": "19:13",
+          "sec": 1153,
+          "title": "Conclusion",
+          "ife": false
+        },
+        {
+          "t": "23:51",
+          "sec": 1431,
+          "title": "Landing into Singapore",
+          "ife": false
+        },
+        {
+          "t": "32:25",
+          "sec": 1945,
+          "title": "Deboarding / Final Thoughts",
+          "ife": false
+        }
+      ],
+      "media_type": "video",
+      "airlines_mentioned": [
+        {
+          "keyword": "singapore airlines",
+          "mentions": 1
+        }
+      ],
+      "aircraft_mentioned": [
+        {
+          "keyword": "a350",
+          "mentions": 1
+        }
+      ],
+      "ife_features": {
+        "entertainment_system": true,
+        "seat": true
+      },
+      "ife_specs": {},
+      "transcript_available": false,
+      "transcript_excerpt": null,
+      "captions": [],
+      "transcript_full": "",
+      "source_tier": 2,
+      "source_name": "Creator"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=S5E1y6SyH7Q",
+      "title": "Flying Singapore Airlines A350 Business Class: Is This Asia's Best Flight Route?",
+      "year": 2026,
+      "published_at": "2026-12-18T18:00:13Z",
+      "channel_title": "Grounded Life Travel",
+      "view_count": 3318,
+      "like_count": 92,
+      "ife_system": null,
+      "ife_system_inferred": false,
+      "ife_system_guess": "KrisWorld",
+      "chapters": [],
+      "media_type": "video",
+      "airlines_mentioned": [
+        {
+          "keyword": "singapore airlines",
+          "mentions": 1
+        }
+      ],
+      "aircraft_mentioned": [
+        {
+          "keyword": "a350",
+          "mentions": 6
+        },
+        {
+          "keyword": "airbus",
+          "mentions": 2
+        }
+      ],
+      "ife_features": {
+        "entertainment_system": true,
+        "seat": true
+      },
+      "ife_specs": {},
+      "transcript_available": false,
+      "transcript_excerpt": null,
+      "captions": [],
+      "transcript_full": "",
+      "source_tier": 2,
+      "source_name": "Creator"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=bxWGqV2K2To",
+      "title": "Cathay Pacific A350 Economy – 6 மணி நேரம் Economy-ல… எப்படி இருந்துச்சு? | Hong Kong to Bengaluru",
+      "year": 2026,
+      "published_at": "2026-12-20T03:30:17Z",
+      "channel_title": "Snows Tamil Podcast",
+      "view_count": 204,
+      "like_count": 8,
+      "ife_system": null,
+      "ife_system_inferred": false,
+      "ife_system_guess": "StudioCX",
+      "chapters": [
+        {
+          "t": "00:00",
+          "sec": 0,
+          "title": "Cathay Pacific A350 Economy Class Intro (HKG to BLR)",
+          "ife": false
+        },
+        {
+          "t": "00:11",
+          "sec": 11,
+          "title": "Hong Kong Airport Transit & Extra Security Check Tip",
+          "ife": false
+        },
+        {
+          "t": "00:32",
+          "sec": 32,
+          "title": "Kyra Lounge Hong Kong Airport Review (Priority Pass & Food)",
+          "ife": false
+        },
+        {
+          "t": "01:40",
+          "sec": 100,
+          "title": "Hong Kong Airport (Gate 48) vs Singapore Changi Airport",
+          "ife": false
+        },
+        {
+          "t": "02:14",
+          "sec": 134,
+          "title": "Cathay Pacific Airbus A350 Cabin Tour (Business, Premium Economy vs Economy)",
+          "ife": false
+        },
+        {
+          "t": "02:47",
+          "sec": 167,
+          "title": "Economy Class Amenities (Pillow, Blanket, Water & Headphones)",
+          "ife": false
+        },
+        {
+          "t": "03:22",
+          "sec": 202,
+          "title": "In-Flight Menu Options & Cabin Crew Experience",
+          "ife": false
+        },
+        {
+          "t": "04:08",
+          "sec": 248,
+          "title": "Night Takeoff Over Hong Kong City Lights",
+          "ife": false
+        },
+        {
+          "t": "04:48",
+          "sec": 288,
+          "title": "Cathay Pacific Economy Class Meal Review (Tandoori Roti, Palak Chicken & Ice Cream)",
+          "ife": false
+        },
+        {
+          "t": "06:16",
+          "sec": 376,
+          "title": "In-Flight Entertainment, Tamil Movies & Live Tail Camera",
+          "ife": true
+        },
+        {
+          "t": "06:54",
+          "sec": 414,
+          "title": "Bengaluru Airport Landing, Immigration & Final Verdict (vs Singapore Airlines)",
+          "ife": false
+        }
+      ],
+      "media_type": "video",
+      "airlines_mentioned": [
+        {
+          "keyword": "cathay pacific",
+          "mentions": 10
+        },
+        {
+          "keyword": "singapore airlines",
+          "mentions": 3
+        }
+      ],
+      "aircraft_mentioned": [
+        {
+          "keyword": "a350",
+          "mentions": 7
+        },
+        {
+          "keyword": "airbus",
+          "mentions": 3
+        }
+      ],
+      "ife_features": {
+        "entertainment_system": true,
+        "content": true,
+        "seat": true,
+        "tail_camera": true
+      },
+      "ife_specs": {},
+      "transcript_available": false,
+      "transcript_excerpt": null,
+      "captions": [],
+      "transcript_full": "",
+      "source_tier": 2,
+      "source_name": "Creator"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=FzBYZvxhYNE",
+      "title": "TRIP REPORT | Air Canada A330 London Heathrow to Toronto Pearson",
+      "year": 2026,
+      "published_at": "2026-12-19T07:00:09Z",
+      "channel_title": "ALSkychannel",
+      "view_count": 302,
+      "like_count": 4,
+      "ife_system": null,
+      "ife_system_inferred": false,
+      "ife_system_guess": "Panasonic eX3",
+      "chapters": [],
+      "media_type": "video",
+      "airlines_mentioned": [
+        {
+          "keyword": "ana",
+          "mentions": 13
+        },
+        {
+          "keyword": "air canada",
+          "mentions": 7
+        }
+      ],
+      "aircraft_mentioned": [
+        {
+          "keyword": "a330",
+          "mentions": 6
+        },
+        {
+          "keyword": "787",
+          "mentions": 1
+        },
+        {
+          "keyword": "777",
+          "mentions": 1
+        },
+        {
+          "keyword": "737",
+          "mentions": 1
+        },
+        {
+          "keyword": "a380",
+          "mentions": 1
+        }
+      ],
+      "ife_features": {
+        "entertainment_system": true,
+        "content": true,
+        "connectivity": true,
+        "quality": true,
+        "seat": true,
+        "usb_power": true
+      },
+      "ife_specs": {},
+      "transcript_available": false,
+      "transcript_excerpt": null,
+      "captions": [],
+      "transcript_full": "",
+      "source_tier": 2,
+      "source_name": "Creator"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=_4dSAWfr55U",
+      "title": "Shenzhen Airlines Airbus A330-300 (Economy Class) | Singapore - Shenzhen | Trip Review",
+      "year": 2026,
+      "published_at": "2026-12-18T13:00:14Z",
+      "channel_title": "Turboprop Plane-Spotter",
+      "view_count": 2050,
+      "like_count": 16,
+      "ife_system": null,
+      "ife_system_inferred": false,
+      "ife_system_guess": "Panasonic eX3",
+      "chapters": [
+        {
+          "t": "0:00",
+          "sec": 0,
+          "title": "Introduction",
+          "ife": false
+        },
+        {
+          "t": "0:31",
+          "sec": 31,
+          "title": "Singapore Changi Airport Terminal 1",
+          "ife": false
+        },
+        {
+          "t": "2:22",
+          "sec": 142,
+          "title": "Planespotting",
+          "ife": false
+        },
+        {
+          "t": "5:00",
+          "sec": 300,
+          "title": "Boarding",
+          "ife": false
+        },
+        {
+          "t": "5:53",
+          "sec": 353,
+          "title": "Cabin and Seat",
+          "ife": false
+        },
+        {
+          "t": "8:02",
+          "sec": 482,
+          "title": "Pushback",
+          "ife": false
+        },
+        {
+          "t": "8:13",
+          "sec": 493,
+          "title": "Taxi and Takeoff",
+          "ife": false
+        },
+        {
+          "t": "10:29",
+          "sec": 629,
+          "title": "Inflight Entertainment",
+          "ife": true
+        },
+        {
+          "t": "15:26",
+          "sec": 926,
+          "title": "Dinner service",
+          "ife": false
+        },
+        {
+          "t": "16:51",
+          "sec": 1011,
+          "title": "Lavatory",
+          "ife": false
+        },
+        {
+          "t": "17:57",
+          "sec": 1077,
+          "title": "Inflight",
+          "ife": false
+        },
+        {
+          "t": "18:07",
+          "sec": 1087,
+          "title": "Approach and Landing",
+          "ife": false
+        },
+        {
+          "t": "20:05",
+          "sec": 1205,
+          "title": "Deboarding",
+          "ife": false
+        },
+        {
+          "t": "21:41",
+          "sec": 1301,
+          "title": "Shenzhen Bao’an International Airport Terminal 3",
+          "ife": false
+        },
+        {
+          "t": "22:00",
+          "sec": 1320,
+          "title": "Endscreen",
+          "ife": true
+        }
+      ],
+      "media_type": "video",
+      "airlines_mentioned": [],
+      "aircraft_mentioned": [
+        {
+          "keyword": "a330",
+          "mentions": 3
+        },
+        {
+          "keyword": "airbus",
+          "mentions": 3
+        }
+      ],
+      "ife_features": {
+        "seat": true
+      },
+      "ife_specs": {},
+      "transcript_available": false,
+      "transcript_excerpt": null,
+      "captions": [],
+      "transcript_full": "",
+      "source_tier": 2,
+      "source_name": "Creator"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=9uPI9gcHkko",
+      "title": "Cathay Pacific A330 Business Class | Hong Kong to Kuala Lumpur Malaysia Full Flight Review",
+      "year": 2026,
+      "published_at": "2026-12-19T02:16:26Z",
+      "channel_title": "Pipo Travelgeek",
+      "view_count": 142,
+      "like_count": 6,
+      "ife_system": null,
+      "ife_system_inferred": false,
+      "ife_system_guess": "StudioCX",
+      "chapters": [],
+      "media_type": "video",
+      "airlines_mentioned": [
+        {
+          "keyword": "cathay pacific",
+          "mentions": 7
+        }
+      ],
+      "aircraft_mentioned": [
+        {
+          "keyword": "a330",
+          "mentions": 5
+        },
+        {
+          "keyword": "airbus",
+          "mentions": 2
+        }
+      ],
+      "ife_features": {
+        "seat": true
+      },
+      "ife_specs": {},
+      "transcript_available": false,
+      "transcript_excerpt": null,
+      "captions": [],
+      "transcript_full": "",
+      "source_tier": 2,
+      "source_name": "Creator"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=DargycNXivE",
+      "title": "China Eastern A350 Premium Economy Flight Review: Milan (MXP) to Shanghai (PVG)",
+      "year": 2026,
+      "published_at": "2026-12-19T14:10:21Z",
+      "channel_title": "Aviation jet frame",
+      "view_count": 24,
+      "like_count": 1,
+      "ife_system": null,
+      "ife_system_inferred": false,
+      "ife_system_guess": "Thales AVANT",
+      "chapters": [
+        {
+          "t": "00:00",
+          "sec": 0,
+          "title": "Intro & Departure (MXP)",
+          "ife": false
+        },
+        {
+          "t": "01:15",
+          "sec": 75,
+          "title": "Airbus A350 Cabin & Seat Tour",
+          "ife": false
+        },
+        {
+          "t": "03:40",
+          "sec": 220,
+          "title": "In-Flight Meals & Service",
+          "ife": false
+        },
+        {
+          "t": "06:10",
+          "sec": 370,
+          "title": "Entertainment & Long-Haul Comfort",
+          "ife": true
+        },
+        {
+          "t": "08:30",
+          "sec": 510,
+          "title": "Arrival in Shanghai (PVG) & Verdict",
+          "ife": false
+        }
+      ],
+      "media_type": "video",
+      "airlines_mentioned": [
+        {
+          "keyword": "china eastern",
+          "mentions": 2
+        }
+      ],
+      "aircraft_mentioned": [
+        {
+          "keyword": "a350",
+          "mentions": 3
+        },
+        {
+          "keyword": "airbus",
+          "mentions": 2
+        }
+      ],
+      "ife_features": {
+        "entertainment_system": true,
+        "seat": true
+      },
+      "ife_specs": {},
+      "transcript_available": false,
+      "transcript_excerpt": null,
+      "captions": [],
+      "transcript_full": "",
+      "source_tier": 2,
+      "source_name": "Creator"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=SNJCf4W4xIc",
+      "title": "Inside Riyadh Air ✈️ | Is Saudi Arabia’s New Airline Worth the Hype? | 4K",
+      "year": 2026,
+      "published_at": "2026-12-18T10:30:30Z",
+      "channel_title": "Exploring World with Farooq ",
+      "view_count": 943,
+      "like_count": 14,
+      "ife_system": null,
+      "ife_system_inferred": false,
+      "ife_system_guess": "Panasonic eX3",
+      "chapters": [],
+      "media_type": "video",
+      "airlines_mentioned": [],
+      "aircraft_mentioned": [
+        {
+          "keyword": "787",
+          "mentions": 1
+        },
+        {
+          "keyword": "boeing",
+          "mentions": 1
+        }
+      ],
+      "ife_features": {
+        "entertainment_system": true,
+        "connectivity": true,
+        "4k_display": true,
+        "bluetooth_audio": true
+      },
+      "ife_specs": {},
+      "transcript_available": false,
+      "transcript_excerpt": null,
+      "captions": [],
+      "transcript_full": "",
+      "source_tier": 2,
+      "source_name": "Creator"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=g1NUwc84eh4",
+      "title": "Jetblue NEW BlueFirst A320 Trip Report",
+      "year": 2026,
+      "published_at": "2026-12-19T19:53:05Z",
+      "channel_title": "iTripReport",
+      "view_count": 3737,
+      "like_count": 138,
+      "ife_system": null,
+      "ife_system_inferred": false,
+      "ife_system_guess": "Viasat (streaming)",
+      "chapters": [],
+      "media_type": "video",
+      "airlines_mentioned": [],
+      "aircraft_mentioned": [
+        {
+          "keyword": "a320",
+          "mentions": 3
+        },
+        {
+          "keyword": "airbus",
+          "mentions": 1
+        }
+      ],
+      "ife_features": {
+        "content": true,
+        "seat": true
+      },
+      "ife_specs": {},
+      "transcript_available": false,
+      "transcript_excerpt": null,
+      "captions": [],
+      "transcript_full": "",
+      "source_tier": 2,
       "source_name": "Creator"
     }
   ],
-  "last_updated": "2026-12-19T09:01:10.276497"
+  "last_updated": "2026-12-20T09:11:54.968341"
 }
