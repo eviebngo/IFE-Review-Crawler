@@ -230373,63 +230373,69 @@
       "ife_system_guess": "StudioCX",
       "chapters": [
         {
-          "t": "0:00",
+          "t": "00:00",
           "sec": 0,
-          "title": "Intro & Chennai Airport Gate 116",
+          "title": "Chennai Airport Gate 116",
           "ife": false
         },
         {
-          "t": "0:22",
+          "t": "00:22",
           "sec": 22,
-          "title": "3-Hour Delay, Tarmac Bus & Aircraft Spotting",
+          "title": "3-Hour Delay, Tarmac Bus & Plane Spotting",
           "ife": false
         },
         {
-          "t": "1:35",
+          "t": "01:35",
           "sec": 95,
-          "title": "Boarding Cathay Pacific CX632 & Economy Cabin",
+          "title": "Cathay Pacific CX632 Economy Cabin",
           "ife": false
         },
         {
-          "t": "2:25",
+          "t": "02:25",
           "sec": 145,
-          "title": "Night Takeoff from Chennai Airport",
+          "title": "Night Takeoff from Chennai",
           "ife": false
         },
         {
-          "t": "3:06",
+          "t": "03:06",
           "sec": 186,
-          "title": "In-Flight Experience, Entertainment & Meal",
+          "title": "In-Flight Entertainment & Meal",
           "ife": true
         },
         {
-          "t": "3:40",
+          "t": "03:40",
           "sec": 220,
-          "title": "Approaching & Landing in Hong Kong",
+          "title": "Hong Kong Approach & Landing",
           "ife": false
         },
         {
-          "t": "5:33",
+          "t": "05:33",
           "sec": 333,
-          "title": "Hong Kong Airport, People Mover & PAR Tips",
+          "title": "Hong Kong Airport People Mover & PAR Tips",
           "ife": false
         },
         {
-          "t": "6:44",
+          "t": "06:44",
           "sec": 404,
           "title": "Arrivals Hall & Giant Sleeping Cat",
           "ife": false
         },
         {
-          "t": "7:13",
+          "t": "07:13",
           "sec": 433,
-          "title": "Return Journey: Hong Kong Terminal 1 & Gate 43",
+          "title": "Hong Kong Terminal 1 & Gate 43",
           "ife": false
         },
         {
-          "t": "8:39",
+          "t": "08:39",
           "sec": 519,
-          "title": "Boarding CX641, Night Takeoff & Chennai Landing",
+          "title": "CX641 Takeoff & Chennai Landing",
+          "ife": false
+        },
+        {
+          "t": "09:45",
+          "sec": 585,
+          "title": "Final Verdict: Worth ₹35,000? (Fare, Delay & PAR Recap)",
           "ife": false
         }
       ],
