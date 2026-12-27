@@ -116246,6 +116246,12 @@
           "ife": false
         },
         {
+          "t": "0:53",
+          "sec": 53,
+          "title": "Lounge at PER",
+          "ife": false
+        },
+        {
           "t": "2:30",
           "sec": 150,
           "title": "Aircraft",
@@ -210770,31 +210776,31 @@
         {
           "t": "00:00",
           "sec": 0,
-          "title": "Intro & San Francisco Airport (SFO)",
+          "title": "Giriş & San Francisco Havalimanı (SFO)",
           "ife": false
         },
         {
           "t": "00:25",
           "sec": 25,
-          "title": "Boarding & Cabin Tour",
+          "title": "Uçağa Biniş & Kabin Turu",
           "ife": false
         },
         {
           "t": "00:45",
           "sec": 45,
-          "title": "Taxi & Takeoff from SFO",
+          "title": "Taksi & SFO'dan Kalkış",
           "ife": false
         },
         {
           "t": "07:15",
           "sec": 435,
-          "title": "Seat Comfort, IFE Screen",
-          "ife": true
+          "title": "Koltuk Konforu & Eğlence Ekranı",
+          "ife": false
         },
         {
           "t": "07:30",
           "sec": 450,
-          "title": "Approach & Landing in Istanbul (IST-Ataturk)",
+          "title": "Alçalma & İstanbul Atatürk Havalimanı'na İniş",
           "ife": false
         }
       ],
@@ -234535,7 +234541,9 @@
       "captions": [],
       "transcript_full": "",
       "source_tier": 2,
-      "source_name": "Creator"
+      "source_name": "Creator",
+      "sentiment": "neutral",
+      "sentiment_score": 0.0
     },
     {
       "url": "https://www.youtube.com/watch?v=JspO60p-NVI",
@@ -234576,7 +234584,9 @@
       "captions": [],
       "transcript_full": "",
       "source_tier": 2,
-      "source_name": "Creator"
+      "source_name": "Creator",
+      "sentiment": "neutral",
+      "sentiment_score": 0.0
     },
     {
       "url": "https://www.youtube.com/watch?v=0_TQSRaPurc",
@@ -234687,7 +234697,9 @@
       "captions": [],
       "transcript_full": "",
       "source_tier": 2,
-      "source_name": "Creator"
+      "source_name": "Creator",
+      "sentiment": "neutral",
+      "sentiment_score": 0.0
     },
     {
       "url": "https://www.youtube.com/watch?v=56cpUx2khao",
@@ -234882,7 +234894,9 @@
       "captions": [],
       "transcript_full": "",
       "source_tier": 2,
-      "source_name": "Creator"
+      "source_name": "Creator",
+      "sentiment": "neutral",
+      "sentiment_score": 0.0
     },
     {
       "url": "https://www.youtube.com/watch?v=7oygbGHlf80",
@@ -235091,7 +235105,9 @@
       "captions": [],
       "transcript_full": "",
       "source_tier": 2,
-      "source_name": "Creator"
+      "source_name": "Creator",
+      "sentiment": "positive",
+      "sentiment_score": 0.294
     },
     {
       "url": "https://www.youtube.com/watch?v=XQl5quu41X0",
@@ -235137,7 +235153,9 @@
       "captions": [],
       "transcript_full": "",
       "source_tier": 2,
-      "source_name": "Creator"
+      "source_name": "Creator",
+      "sentiment": "neutral",
+      "sentiment_score": 0.0
     },
     {
       "url": "https://www.youtube.com/watch?v=EYsJmTMgjXw",
@@ -235307,7 +235325,9 @@
       "captions": [],
       "transcript_full": "",
       "source_tier": 2,
-      "source_name": "Creator"
+      "source_name": "Creator",
+      "sentiment": "neutral",
+      "sentiment_score": 0.0
     },
     {
       "url": "https://www.youtube.com/watch?v=P9e2Ke06eec",
@@ -235472,7 +235492,9 @@
       "captions": [],
       "transcript_full": "",
       "source_tier": 2,
-      "source_name": "Creator"
+      "source_name": "Creator",
+      "sentiment": "neutral",
+      "sentiment_score": 0.0
     },
     {
       "url": "https://www.youtube.com/watch?v=wHAb69KqALE",
@@ -235515,7 +235537,9 @@
       "captions": [],
       "transcript_full": "",
       "source_tier": 2,
-      "source_name": "Creator"
+      "source_name": "Creator",
+      "sentiment": "neutral",
+      "sentiment_score": 0.0
     },
     {
       "url": "https://www.youtube.com/watch?v=VDZvXsYHyM4",
@@ -235558,7 +235582,9 @@
       "captions": [],
       "transcript_full": "",
       "source_tier": 2,
-      "source_name": "Creator"
+      "source_name": "Creator",
+      "sentiment": "neutral",
+      "sentiment_score": 0.0
     },
     {
       "url": "https://www.youtube.com/watch?v=R1noE20_yBY",
@@ -235593,7 +235619,9 @@
       "captions": [],
       "transcript_full": "",
       "source_tier": 2,
-      "source_name": "Creator"
+      "source_name": "Creator",
+      "sentiment": "neutral",
+      "sentiment_score": 0.0
     },
     {
       "url": "https://www.youtube.com/watch?v=t2rARwrvvLo",
@@ -235733,8 +235761,1208 @@
       "captions": [],
       "transcript_full": "",
       "source_tier": 2,
+      "source_name": "Creator",
+      "sentiment": "positive",
+      "sentiment_score": 0.737
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=9RK0ht7Du90",
+      "title": "My First Qatar Airways Long haul. My First on the Qatari Airbus A350-1000!  No music, Ambient sound",
+      "year": 2026,
+      "published_at": "2026-12-26T13:45:34Z",
+      "channel_title": "M Paul",
+      "view_count": 68,
+      "like_count": 0,
+      "ife_system": "Oryx One",
+      "ife_system_inferred": false,
+      "ife_system_guess": null,
+      "chapters": [
+        {
+          "t": "00:00",
+          "sec": 0,
+          "title": "Intro",
+          "ife": false
+        },
+        {
+          "t": "00:28",
+          "sec": 28,
+          "title": "The Yellow bear",
+          "ife": false
+        },
+        {
+          "t": "01:47",
+          "sec": 107,
+          "title": "Insanely overpriced meals",
+          "ife": false
+        },
+        {
+          "t": "02:24",
+          "sec": 144,
+          "title": "QR 942 to Singapore",
+          "ife": false
+        },
+        {
+          "t": "03:32",
+          "sec": 212,
+          "title": "Announcement from the flight deck",
+          "ife": false
+        },
+        {
+          "t": "05:58",
+          "sec": 358,
+          "title": "Kevin Hart on Qatar Airways",
+          "ife": false
+        },
+        {
+          "t": "06:42",
+          "sec": 402,
+          "title": "Qatar Airways ORYX ONE Inflight Entertainment",
+          "ife": true
+        },
+        {
+          "t": "07:42",
+          "sec": 462,
+          "title": "Pushback and taxi to the active runway",
+          "ife": false
+        },
+        {
+          "t": "09:18",
+          "sec": 558,
+          "title": "Delay in departures due to congested UAE airspace",
+          "ife": false
+        },
+        {
+          "t": "12:24",
+          "sec": 744,
+          "title": "Line up and wait Qatari 942. Further delays",
+          "ife": false
+        },
+        {
+          "t": "14:34",
+          "sec": 874,
+          "title": "Finally we take off",
+          "ife": false
+        },
+        {
+          "t": "16:23",
+          "sec": 983,
+          "title": "Flying over the UAE. Dubai in the distance",
+          "ife": false
+        },
+        {
+          "t": "17:02",
+          "sec": 1022,
+          "title": "Flying over a UAE city. Al-Ain?",
+          "ife": false
+        },
+        {
+          "t": "18:25",
+          "sec": 1105,
+          "title": "Dinner is served",
+          "ife": false
+        },
+        {
+          "t": "19:20",
+          "sec": 1160,
+          "title": "Heading towards the Indian coastline",
+          "ife": false
+        },
+        {
+          "t": "19:35",
+          "sec": 1175,
+          "title": "Crossed over India",
+          "ife": false
+        },
+        {
+          "t": "19:57",
+          "sec": 1197,
+          "title": "Pre-landing meal",
+          "ife": false
+        },
+        {
+          "t": "20:21",
+          "sec": 1221,
+          "title": "Transitioning from dusk to dawn at 34,000ft",
+          "ife": false
+        },
+        {
+          "t": "21:17",
+          "sec": 1277,
+          "title": "Announcement from the flight deck",
+          "ife": false
+        },
+        {
+          "t": "22:26",
+          "sec": 1346,
+          "title": "Long landing into Singapore Changi",
+          "ife": false
+        },
+        {
+          "t": "25:42",
+          "sec": 1542,
+          "title": "Seconds to touchdown",
+          "ife": false
+        },
+        {
+          "t": "28:48",
+          "sec": 1728,
+          "title": "Thanks for watching",
+          "ife": false
+        }
+      ],
+      "media_type": "video",
+      "airlines_mentioned": [
+        {
+          "keyword": "qatar airways",
+          "mentions": 4
+        },
+        {
+          "keyword": "emirates",
+          "mentions": 2
+        },
+        {
+          "keyword": "etihad",
+          "mentions": 1
+        }
+      ],
+      "aircraft_mentioned": [
+        {
+          "keyword": "a350",
+          "mentions": 1
+        },
+        {
+          "keyword": "airbus",
+          "mentions": 1
+        },
+        {
+          "keyword": "a350-1000",
+          "mentions": 1
+        }
+      ],
+      "ife_features": {
+        "content": true
+      },
+      "ife_specs": {},
+      "transcript_available": false,
+      "transcript_excerpt": null,
+      "captions": [],
+      "transcript_full": "",
+      "source_tier": 2,
+      "source_name": "Creator"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=EW__gjiOBIY",
+      "title": "Emirates’ New A350 & New First Class Lounge",
+      "year": 2026,
+      "published_at": "2026-12-26T14:48:19Z",
+      "channel_title": "TravelKamel",
+      "view_count": 5029,
+      "like_count": 25,
+      "ife_system": null,
+      "ife_system_inferred": false,
+      "ife_system_guess": "Emirates ICE",
+      "chapters": [
+        {
+          "t": "00:00",
+          "sec": 0,
+          "title": "Emirates A350 Preview",
+          "ife": false
+        },
+        {
+          "t": "00:20",
+          "sec": 20,
+          "title": "Dubai International Airport",
+          "ife": false
+        },
+        {
+          "t": "01:25",
+          "sec": 85,
+          "title": "Emirates First Class Lounge",
+          "ife": false
+        },
+        {
+          "t": "02:05",
+          "sec": 125,
+          "title": "Airbus A350 & Boarding",
+          "ife": false
+        },
+        {
+          "t": "02:24",
+          "sec": 144,
+          "title": "New Business Class Seat & Cabin Tour",
+          "ife": false
+        },
+        {
+          "t": "04:56",
+          "sec": 296,
+          "title": "Pushback & Taxi",
+          "ife": false
+        },
+        {
+          "t": "07:42",
+          "sec": 462,
+          "title": "Takeoff from Dubai",
+          "ife": false
+        },
+        {
+          "t": "09:18",
+          "sec": 558,
+          "title": "Inflight Entertainment",
+          "ife": true
+        },
+        {
+          "t": "10:36",
+          "sec": 636,
+          "title": "Business Class Dining",
+          "ife": false
+        },
+        {
+          "t": "12:38",
+          "sec": 758,
+          "title": "Onboard Lavatory",
+          "ife": false
+        },
+        {
+          "t": "13:39",
+          "sec": 819,
+          "title": "Inflight Experience",
+          "ife": false
+        },
+        {
+          "t": "16:51",
+          "sec": 1011,
+          "title": "Arrival in Beirut",
+          "ife": false
+        }
+      ],
+      "media_type": "video",
+      "airlines_mentioned": [
+        {
+          "keyword": "emirates",
+          "mentions": 6
+        }
+      ],
+      "aircraft_mentioned": [
+        {
+          "keyword": "a350",
+          "mentions": 5
+        },
+        {
+          "keyword": "airbus",
+          "mentions": 3
+        },
+        {
+          "keyword": "a350-900",
+          "mentions": 1
+        }
+      ],
+      "ife_features": {
+        "seat": true
+      },
+      "ife_specs": {},
+      "transcript_available": false,
+      "transcript_excerpt": null,
+      "captions": [],
+      "transcript_full": "",
+      "source_tier": 2,
+      "source_name": "Creator"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=BjkucVEl6qU",
+      "title": "SINGAPORE AIRLINES Economy Class: The Best In The World?",
+      "year": 2026,
+      "published_at": "2026-12-27T05:30:17Z",
+      "channel_title": "Aidan Unfiltered",
+      "view_count": 1404,
+      "like_count": 66,
+      "ife_system": null,
+      "ife_system_inferred": false,
+      "ife_system_guess": "KrisWorld",
+      "chapters": [
+        {
+          "t": "00:00",
+          "sec": 0,
+          "title": "Intro",
+          "ife": false
+        },
+        {
+          "t": "01:00",
+          "sec": 60,
+          "title": "Singapore Airlines KrisFlyer Gold Lounge",
+          "ife": false
+        },
+        {
+          "t": "04:21",
+          "sec": 261,
+          "title": "My Aircraft",
+          "ife": false
+        },
+        {
+          "t": "05:06",
+          "sec": 306,
+          "title": "Boarding",
+          "ife": false
+        },
+        {
+          "t": "05:58",
+          "sec": 358,
+          "title": "Seat Features",
+          "ife": false
+        },
+        {
+          "t": "07:30",
+          "sec": 450,
+          "title": "Pushback / Taxi",
+          "ife": false
+        },
+        {
+          "t": "08:33",
+          "sec": 513,
+          "title": "Takeoff",
+          "ife": false
+        },
+        {
+          "t": "10:51",
+          "sec": 651,
+          "title": "Post Departure",
+          "ife": false
+        },
+        {
+          "t": "11:24",
+          "sec": 684,
+          "title": "IFE",
+          "ife": true
+        },
+        {
+          "t": "12:51",
+          "sec": 771,
+          "title": "Snack Service",
+          "ife": false
+        },
+        {
+          "t": "13:39",
+          "sec": 819,
+          "title": "Lunch",
+          "ife": false
+        },
+        {
+          "t": "14:40",
+          "sec": 880,
+          "title": "Inflight",
+          "ife": false
+        },
+        {
+          "t": "15:34",
+          "sec": 934,
+          "title": "Loo Review",
+          "ife": false
+        },
+        {
+          "t": "17:41",
+          "sec": 1061,
+          "title": "Conclusion",
+          "ife": false
+        },
+        {
+          "t": "20:20",
+          "sec": 1220,
+          "title": "Landing into Adelaide",
+          "ife": false
+        },
+        {
+          "t": "31:41",
+          "sec": 1901,
+          "title": "Deboarding / Final Thoughts",
+          "ife": false
+        }
+      ],
+      "media_type": "video",
+      "airlines_mentioned": [
+        {
+          "keyword": "singapore airlines",
+          "mentions": 2
+        }
+      ],
+      "aircraft_mentioned": [],
+      "ife_features": {
+        "entertainment_system": true,
+        "seat": true
+      },
+      "ife_specs": {},
+      "transcript_available": false,
+      "transcript_excerpt": null,
+      "captions": [],
+      "transcript_full": "",
+      "source_tier": 2,
+      "source_name": "Creator"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=RkJzCG_AyQs",
+      "title": "TRIPREPORT | ANA Premium Class Seat | Boeing 787-10 | Osaka ITM to Tokyo HND",
+      "year": 2026,
+      "published_at": "2026-12-27T03:30:06Z",
+      "channel_title": "Jer2Travel",
+      "view_count": 15,
+      "like_count": 3,
+      "ife_system": null,
+      "ife_system_inferred": false,
+      "ife_system_guess": "Panasonic eX3",
+      "chapters": [
+        {
+          "t": "00:00",
+          "sec": 0,
+          "title": "Osaka Itami Airport (ITM) & Check-In",
+          "ife": false
+        },
+        {
+          "t": "00:48",
+          "sec": 48,
+          "title": "ANA Lounge Tour (Itami Airport)",
+          "ife": false
+        },
+        {
+          "t": "02:10",
+          "sec": 130,
+          "title": "Gate Area & Boeing 787-10",
+          "ife": false
+        },
+        {
+          "t": "02:52",
+          "sec": 172,
+          "title": "Boarding Flight NH 40",
+          "ife": false
+        },
+        {
+          "t": "03:48",
+          "sec": 228,
+          "title": "ANA Premium Class Seat Tour",
+          "ife": false
+        },
+        {
+          "t": "05:28",
+          "sec": 328,
+          "title": "Pushback & Takeoff from Osaka",
+          "ife": false
+        },
+        {
+          "t": "06:05",
+          "sec": 365,
+          "title": "In-Flight Entertainment, Recline & Comfort",
+          "ife": true
+        },
+        {
+          "t": "06:54",
+          "sec": 414,
+          "title": "Meal Service (Bento Box & Drinks)",
+          "ife": false
+        },
+        {
+          "t": "07:41",
+          "sec": 461,
+          "title": "Complimentary Gifts & Souvenirs",
+          "ife": false
+        },
+        {
+          "t": "08:02",
+          "sec": 482,
+          "title": "Approach & Landing at Tokyo Haneda (HND)",
+          "ife": false
+        },
+        {
+          "t": "08:57",
+          "sec": 537,
+          "title": "Final Verdict & Is It Worth It?",
+          "ife": false
+        },
+        {
+          "t": "09:24",
+          "sec": 564,
+          "title": "Arrival & Baggage Claim",
+          "ife": false
+        }
+      ],
+      "media_type": "video",
+      "airlines_mentioned": [
+        {
+          "keyword": "ana",
+          "mentions": 10
+        }
+      ],
+      "aircraft_mentioned": [
+        {
+          "keyword": "787",
+          "mentions": 6
+        },
+        {
+          "keyword": "787-10",
+          "mentions": 6
+        },
+        {
+          "keyword": "boeing",
+          "mentions": 4
+        },
+        {
+          "keyword": "dreamliner",
+          "mentions": 1
+        }
+      ],
+      "ife_features": {
+        "entertainment_system": true,
+        "content": true,
+        "connectivity": true,
+        "quality": true,
+        "seat": true,
+        "usb_power": true
+      },
+      "ife_specs": {
+        "screen_size": "16\"",
+        "wifi_type": "Wi-Fi",
+        "controller": "Touchscreen"
+      },
+      "transcript_available": false,
+      "transcript_excerpt": null,
+      "captions": [],
+      "transcript_full": "",
+      "source_tier": 2,
+      "source_name": "Creator"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=7yfkEkQO0K4",
+      "title": "(FRITS #84) All Nippon Airways Economy Class Flight Experience: NH843 Tokyo HND to Singapore SIN",
+      "year": 2026,
+      "published_at": "2026-12-24T11:14:51Z",
+      "channel_title": "Lone Star Flight Reviews (fka. Boria Travels)",
+      "view_count": 0,
+      "like_count": 2,
+      "ife_system": null,
+      "ife_system_inferred": false,
+      "ife_system_guess": "Panasonic eX3",
+      "chapters": [],
+      "media_type": "video",
+      "airlines_mentioned": [
+        {
+          "keyword": "ana",
+          "mentions": 3
+        }
+      ],
+      "aircraft_mentioned": [
+        {
+          "keyword": "787",
+          "mentions": 4
+        },
+        {
+          "keyword": "boeing",
+          "mentions": 4
+        },
+        {
+          "keyword": "787-9",
+          "mentions": 2
+        },
+        {
+          "keyword": "787-10",
+          "mentions": 2
+        }
+      ],
+      "ife_features": {
+        "entertainment_system": true,
+        "content": true,
+        "seat": true
+      },
+      "ife_specs": {},
+      "transcript_available": false,
+      "transcript_excerpt": null,
+      "captions": [],
+      "transcript_full": "",
+      "source_tier": 2,
+      "source_name": "Creator"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=u2F5X3Jy8Ng",
+      "title": "Japan Airlines Airbus A350 Trip Report | Okinawa to Tokyo 🇯🇵",
+      "year": 2026,
+      "published_at": "2026-12-26T10:00:06Z",
+      "channel_title": "Flying Asia",
+      "view_count": 1290,
+      "like_count": 17,
+      "ife_system": null,
+      "ife_system_inferred": false,
+      "ife_system_guess": "Panasonic eX3",
+      "chapters": [],
+      "media_type": "video",
+      "airlines_mentioned": [
+        {
+          "keyword": "japan airlines",
+          "mentions": 3
+        },
+        {
+          "keyword": "ana",
+          "mentions": 2
+        },
+        {
+          "keyword": "jal",
+          "mentions": 1
+        }
+      ],
+      "aircraft_mentioned": [
+        {
+          "keyword": "a350",
+          "mentions": 5
+        },
+        {
+          "keyword": "airbus",
+          "mentions": 4
+        },
+        {
+          "keyword": "a350-900",
+          "mentions": 1
+        }
+      ],
+      "ife_features": {
+        "entertainment_system": true,
+        "seat": true
+      },
+      "ife_specs": {},
+      "transcript_available": false,
+      "transcript_excerpt": null,
+      "captions": [],
+      "transcript_full": "",
+      "source_tier": 2,
+      "source_name": "Creator"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=VAtwgbRzMmE",
+      "title": "Love Airlines",
+      "year": 2026,
+      "published_at": "2026-12-26T06:18:00Z",
+      "channel_title": "Sliversghost AI Jukebox",
+      "view_count": 31,
+      "like_count": 5,
+      "ife_system": null,
+      "ife_system_inferred": false,
+      "ife_system_guess": null,
+      "chapters": [],
+      "media_type": "video",
+      "airlines_mentioned": [],
+      "aircraft_mentioned": [],
+      "ife_features": {
+        "entertainment_system": true,
+        "seat": true
+      },
+      "ife_specs": {},
+      "transcript_available": false,
+      "transcript_excerpt": null,
+      "captions": [],
+      "transcript_full": "",
+      "source_tier": 2,
+      "source_name": "Creator"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=an5sfbhT4BI",
+      "title": "AIR FRANCE'S NEW A350 Premium Economy – What a €250 Upgrade Gets You",
+      "year": 2026,
+      "published_at": "2026-12-26T14:38:36Z",
+      "channel_title": "Inflight Travel",
+      "view_count": 1074,
+      "like_count": 10,
+      "ife_system": null,
+      "ife_system_inferred": false,
+      "ife_system_guess": "Thales AVANT",
+      "chapters": [],
+      "media_type": "video",
+      "airlines_mentioned": [
+        {
+          "keyword": "air france",
+          "mentions": 7
+        }
+      ],
+      "aircraft_mentioned": [
+        {
+          "keyword": "a350",
+          "mentions": 4
+        },
+        {
+          "keyword": "airbus",
+          "mentions": 2
+        },
+        {
+          "keyword": "a350-900",
+          "mentions": 2
+        }
+      ],
+      "ife_features": {
+        "seat": true
+      },
+      "ife_specs": {},
+      "transcript_available": false,
+      "transcript_excerpt": null,
+      "captions": [],
+      "transcript_full": "",
+      "source_tier": 2,
+      "source_name": "Creator"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=-5JAeStiFPA",
+      "title": "Best Premium Economy? Air France vs KLM vs SWISS vs Austrian",
+      "year": 2026,
+      "published_at": "2026-12-26T14:00:26Z",
+      "channel_title": "Wanderlust Reports",
+      "view_count": 1297,
+      "like_count": 19,
+      "ife_system": null,
+      "ife_system_inferred": false,
+      "ife_system_guess": "Thales AVANT",
+      "chapters": [],
+      "media_type": "video",
+      "airlines_mentioned": [
+        {
+          "keyword": "air france",
+          "mentions": 3
+        },
+        {
+          "keyword": "klm",
+          "mentions": 3
+        },
+        {
+          "keyword": "swiss",
+          "mentions": 3
+        },
+        {
+          "keyword": "austrian airlines",
+          "mentions": 2
+        }
+      ],
+      "aircraft_mentioned": [],
+      "ife_features": {
+        "entertainment_system": true,
+        "connectivity": true,
+        "seat": true
+      },
+      "ife_specs": {
+        "wifi_type": "Wi-Fi"
+      },
+      "transcript_available": false,
+      "transcript_excerpt": null,
+      "captions": [],
+      "transcript_full": "",
+      "source_tier": 2,
+      "source_name": "Creator"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=gmsw1VaFKwo",
+      "title": "Air India A350-1000 Business Class | Maiden Day Flight | Honest & Detailed Review",
+      "year": 2026,
+      "published_at": "2026-12-26T11:16:37Z",
+      "channel_title": "explorerErwin",
+      "view_count": 1677,
+      "like_count": 8,
+      "ife_system": null,
+      "ife_system_inferred": false,
+      "ife_system_guess": "Panasonic eX3",
+      "chapters": [
+        {
+          "t": "00:00",
+          "sec": 0,
+          "title": "Introduction | Air India A350-1000",
+          "ife": false
+        },
+        {
+          "t": "01:23",
+          "sec": 83,
+          "title": "Boarding India's New Flagship",
+          "ife": false
+        },
+        {
+          "t": "02:37",
+          "sec": 157,
+          "title": "Business Class Hot Towel Service",
+          "ife": false
+        },
+        {
+          "t": "02:59",
+          "sec": 179,
+          "title": "Choice of Welcome Beverages",
+          "ife": false
+        },
+        {
+          "t": "03:19",
+          "sec": 199,
+          "title": "Exploring the RECARO R7 Business Class Suite",
+          "ife": false
+        },
+        {
+          "t": "04:27",
+          "sec": 267,
+          "title": "Words from the Captain | Maiden Flight",
+          "ife": false
+        },
+        {
+          "t": "05:28",
+          "sec": 328,
+          "title": "Business Class Cabin & Suite Features",
+          "ife": false
+        },
+        {
+          "t": "06:52",
+          "sec": 412,
+          "title": "Inflight Entertainment & Live Aircraft Cameras",
+          "ife": true
+        },
+        {
+          "t": "07:05",
+          "sec": 425,
+          "title": "Taxiing at Mumbai Airport",
+          "ife": false
+        },
+        {
+          "t": "08:14",
+          "sec": 494,
+          "title": "Maiden Day Takeoff from Mumbai",
+          "ife": false
+        },
+        {
+          "t": "09:15",
+          "sec": 555,
+          "title": "Exploring the Inflight Entertainment System (IFE)",
+          "ife": true
+        },
+        {
+          "t": "09:41",
+          "sec": 581,
+          "title": "Innovative Seat Number Projection",
+          "ife": false
+        },
+        {
+          "t": "09:52",
+          "sec": 592,
+          "title": "Business Class Lavatory Tour",
+          "ife": false
+        },
+        {
+          "t": "11:12",
+          "sec": 672,
+          "title": "Business Class Dinner Service",
+          "ife": false
+        },
+        {
+          "t": "13:18",
+          "sec": 798,
+          "title": "Seat Functionality & 79-inch Fully Flat Bed",
+          "ife": false
+        },
+        {
+          "t": "14:33",
+          "sec": 873,
+          "title": "Gentex Electrochromic Window Dimming Technology",
+          "ife": false
+        },
+        {
+          "t": "14:51",
+          "sec": 891,
+          "title": "Rolls-Royce Trent XWB-97 Engines",
+          "ife": false
+        },
+        {
+          "t": "15:20",
+          "sec": 920,
+          "title": "Economy Class Cabin Tour",
+          "ife": false
+        },
+        {
+          "t": "16:05",
+          "sec": 965,
+          "title": "Premium Economy Cabin Tour",
+          "ife": false
+        },
+        {
+          "t": "16:27",
+          "sec": 987,
+          "title": "My Customary Coffee Before Landing",
+          "ife": false
+        },
+        {
+          "t": "16:50",
+          "sec": 1010,
+          "title": "Onboard Literature & Safety Card",
+          "ife": false
+        },
+        {
+          "t": "17:29",
+          "sec": 1049,
+          "title": "My Verdict | Eight-Parameter Business Class Assessment",
+          "ife": false
+        },
+        {
+          "t": "20:21",
+          "sec": 1221,
+          "title": "Touchdown at New Delhi",
+          "ife": false
+        },
+        {
+          "t": "20:33",
+          "sec": 1233,
+          "title": "My Verdict Continues | Overall Experience",
+          "ife": false
+        },
+        {
+          "t": "22:17",
+          "sec": 1337,
+          "title": "What I Paid | Business Class Fare Revealed",
+          "ife": false
+        },
+        {
+          "t": "22:27",
+          "sec": 1347,
+          "title": "Final Views | Vistara & Air India's Two A350-1000s",
+          "ife": false
+        }
+      ],
+      "media_type": "video",
+      "airlines_mentioned": [
+        {
+          "keyword": "air india",
+          "mentions": 10
+        }
+      ],
+      "aircraft_mentioned": [
+        {
+          "keyword": "a350",
+          "mentions": 10
+        },
+        {
+          "keyword": "a350-1000",
+          "mentions": 6
+        },
+        {
+          "keyword": "airbus",
+          "mentions": 4
+        },
+        {
+          "keyword": "a350-900",
+          "mentions": 3
+        },
+        {
+          "keyword": "787",
+          "mentions": 1
+        }
+      ],
+      "ife_features": {
+        "entertainment_system": true,
+        "seat": true
+      },
+      "ife_specs": {},
+      "transcript_available": false,
+      "transcript_excerpt": null,
+      "captions": [],
+      "transcript_full": "",
+      "source_tier": 2,
+      "source_name": "Creator"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=3zwq31JtM4s",
+      "title": "Emirates Premium Economy Review: 14 Hours Dubai to Boston",
+      "year": 2026,
+      "published_at": "2026-12-26T13:00:27Z",
+      "channel_title": "Hina Umer | Travel & Food",
+      "view_count": 267,
+      "like_count": 8,
+      "ife_system": null,
+      "ife_system_inferred": false,
+      "ife_system_guess": "Emirates ICE",
+      "chapters": [
+        {
+          "t": "0:00",
+          "sec": 0,
+          "title": "AED 11,000 Dubai to Boston in Premium Economy",
+          "ife": false
+        },
+        {
+          "t": "0:38",
+          "sec": 38,
+          "title": "Dubai Airport, lounge and boarding",
+          "ife": false
+        },
+        {
+          "t": "1:18",
+          "sec": 78,
+          "title": "Premium Economy cabin and welcome drink",
+          "ife": false
+        },
+        {
+          "t": "1:45",
+          "sec": 105,
+          "title": "Seat, legroom and recline",
+          "ife": false
+        },
+        {
+          "t": "3:06",
+          "sec": 186,
+          "title": "Screen, cameras and amenity kit",
+          "ife": true
+        },
+        {
+          "t": "3:46",
+          "sec": 226,
+          "title": "Flight map to Boston",
+          "ife": false
+        },
+        {
+          "t": "3:58",
+          "sec": 238,
+          "title": "Breakfast on Royal Doulton china",
+          "ife": false
+        },
+        {
+          "t": "4:53",
+          "sec": 293,
+          "title": "Lunch: roasted salmon",
+          "ife": false
+        },
+        {
+          "t": "5:18",
+          "sec": 318,
+          "title": "Light bites and drinks",
+          "ife": false
+        },
+        {
+          "t": "5:31",
+          "sec": 331,
+          "title": "Sleep, entertainment and Wi-Fi",
+          "ife": true
+        },
+        {
+          "t": "7:04",
+          "sec": 424,
+          "title": "Landing in Boston",
+          "ife": false
+        },
+        {
+          "t": "7:17",
+          "sec": 437,
+          "title": "A few glimpses of Boston",
+          "ife": false
+        },
+        {
+          "t": "7:46",
+          "sec": 466,
+          "title": "Return flight: first-row window seat",
+          "ife": false
+        },
+        {
+          "t": "8:38",
+          "sec": 518,
+          "title": "Dinner to Dubai",
+          "ife": false
+        },
+        {
+          "t": "9:15",
+          "sec": 555,
+          "title": "Overnight, brunch and sunrise",
+          "ife": false
+        },
+        {
+          "t": "9:53",
+          "sec": 593,
+          "title": "Landing in Dubai",
+          "ife": false
+        },
+        {
+          "t": "10:12",
+          "sec": 612,
+          "title": "Verdict: is it worth AED 11,000?",
+          "ife": false
+        },
+        {
+          "t": "11:48",
+          "sec": 708,
+          "title": "Would you pay extra?",
+          "ife": false
+        }
+      ],
+      "media_type": "video",
+      "airlines_mentioned": [
+        {
+          "keyword": "emirates",
+          "mentions": 18
+        },
+        {
+          "keyword": "ana",
+          "mentions": 1
+        }
+      ],
+      "aircraft_mentioned": [
+        {
+          "keyword": "a380",
+          "mentions": 4
+        },
+        {
+          "keyword": "777",
+          "mentions": 2
+        },
+        {
+          "keyword": "boeing",
+          "mentions": 2
+        }
+      ],
+      "ife_features": {
+        "connectivity": true,
+        "seat": true,
+        "tail_camera": true,
+        "moving_map": true
+      },
+      "ife_specs": {
+        "wifi_type": "Wi-Fi"
+      },
+      "transcript_available": false,
+      "transcript_excerpt": null,
+      "captions": [],
+      "transcript_full": "",
+      "source_tier": 2,
+      "source_name": "Creator"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=CHDXuu6giig",
+      "title": "STARLUX First Class | AIR SORAYAMA GOLD A350-1000 | NEW Prague–Taipei Route JX102 星宇頭等艙",
+      "year": 2026,
+      "published_at": "2026-12-27T03:32:31Z",
+      "channel_title": "TriPapa’s Here~ Live & Travel Smarter together!",
+      "view_count": 44,
+      "like_count": 3,
+      "ife_system": null,
+      "ife_system_inferred": false,
+      "ife_system_guess": "Panasonic eX3",
+      "chapters": [],
+      "media_type": "video",
+      "airlines_mentioned": [
+        {
+          "keyword": "ana",
+          "mentions": 1
+        }
+      ],
+      "aircraft_mentioned": [
+        {
+          "keyword": "a350",
+          "mentions": 8
+        },
+        {
+          "keyword": "airbus",
+          "mentions": 6
+        },
+        {
+          "keyword": "a350-1000",
+          "mentions": 6
+        }
+      ],
+      "ife_features": {
+        "seat": true
+      },
+      "ife_specs": {},
+      "transcript_available": false,
+      "transcript_excerpt": null,
+      "captions": [],
+      "transcript_full": "",
+      "source_tier": 2,
       "source_name": "Creator"
     }
   ],
-  "last_updated": "2026-12-26T09:39:09.013355"
+  "last_updated": "2026-12-27T10:01:07.326212"
 }
