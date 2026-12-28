@@ -235948,7 +235948,9 @@
       "captions": [],
       "transcript_full": "",
       "source_tier": 2,
-      "source_name": "Creator"
+      "source_name": "Creator",
+      "sentiment": "negative",
+      "sentiment_score": -0.359
     },
     {
       "url": "https://www.youtube.com/watch?v=EW__gjiOBIY",
@@ -236065,7 +236067,9 @@
       "captions": [],
       "transcript_full": "",
       "source_tier": 2,
-      "source_name": "Creator"
+      "source_name": "Creator",
+      "sentiment": "neutral",
+      "sentiment_score": 0.0
     },
     {
       "url": "https://www.youtube.com/watch?v=BjkucVEl6qU",
@@ -236194,7 +236198,9 @@
       "captions": [],
       "transcript_full": "",
       "source_tier": 2,
-      "source_name": "Creator"
+      "source_name": "Creator",
+      "sentiment": "positive",
+      "sentiment_score": 0.637
     },
     {
       "url": "https://www.youtube.com/watch?v=RkJzCG_AyQs",
@@ -236324,7 +236330,9 @@
       "captions": [],
       "transcript_full": "",
       "source_tier": 2,
-      "source_name": "Creator"
+      "source_name": "Creator",
+      "sentiment": "neutral",
+      "sentiment_score": 0.0
     },
     {
       "url": "https://www.youtube.com/watch?v=7yfkEkQO0K4",
@@ -236374,7 +236382,9 @@
       "captions": [],
       "transcript_full": "",
       "source_tier": 2,
-      "source_name": "Creator"
+      "source_name": "Creator",
+      "sentiment": "negative",
+      "sentiment_score": -0.652
     },
     {
       "url": "https://www.youtube.com/watch?v=u2F5X3Jy8Ng",
@@ -236427,7 +236437,9 @@
       "captions": [],
       "transcript_full": "",
       "source_tier": 2,
-      "source_name": "Creator"
+      "source_name": "Creator",
+      "sentiment": "neutral",
+      "sentiment_score": 0.0
     },
     {
       "url": "https://www.youtube.com/watch?v=VAtwgbRzMmE",
@@ -236454,7 +236466,9 @@
       "captions": [],
       "transcript_full": "",
       "source_tier": 2,
-      "source_name": "Creator"
+      "source_name": "Creator",
+      "sentiment": "positive",
+      "sentiment_score": 0.637
     },
     {
       "url": "https://www.youtube.com/watch?v=an5sfbhT4BI",
@@ -236498,7 +236512,9 @@
       "captions": [],
       "transcript_full": "",
       "source_tier": 2,
-      "source_name": "Creator"
+      "source_name": "Creator",
+      "sentiment": "neutral",
+      "sentiment_score": 0.0
     },
     {
       "url": "https://www.youtube.com/watch?v=-5JAeStiFPA",
@@ -236545,7 +236561,9 @@
       "captions": [],
       "transcript_full": "",
       "source_tier": 2,
-      "source_name": "Creator"
+      "source_name": "Creator",
+      "sentiment": "positive",
+      "sentiment_score": 0.637
     },
     {
       "url": "https://www.youtube.com/watch?v=gmsw1VaFKwo",
@@ -236755,7 +236773,9 @@
       "captions": [],
       "transcript_full": "",
       "source_tier": 2,
-      "source_name": "Creator"
+      "source_name": "Creator",
+      "sentiment": "positive",
+      "sentiment_score": 0.511
     },
     {
       "url": "https://www.youtube.com/watch?v=3zwq31JtM4s",
@@ -236917,7 +236937,9 @@
       "captions": [],
       "transcript_full": "",
       "source_tier": 2,
-      "source_name": "Creator"
+      "source_name": "Creator",
+      "sentiment": "neutral",
+      "sentiment_score": 0.0
     },
     {
       "url": "https://www.youtube.com/watch?v=CHDXuu6giig",
@@ -236961,8 +236983,976 @@
       "captions": [],
       "transcript_full": "",
       "source_tier": 2,
+      "source_name": "Creator",
+      "sentiment": "neutral",
+      "sentiment_score": 0.0
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=TDHL3S2YX5k",
+      "title": "🇯🇵 SINGAPORE AIRLINES FULL JOURNEY TO JAPAN! SQ638 SIN–NRT & SQ621 KIX–SIN | Boeing 787-10 Review",
+      "year": 2026,
+      "published_at": "2026-12-27T15:31:10Z",
+      "channel_title": "TTC Explora",
+      "view_count": 648,
+      "like_count": 8,
+      "ife_system": null,
+      "ife_system_inferred": false,
+      "ife_system_guess": "KrisWorld",
+      "chapters": [],
+      "media_type": "video",
+      "airlines_mentioned": [
+        {
+          "keyword": "singapore airlines",
+          "mentions": 17
+        }
+      ],
+      "aircraft_mentioned": [
+        {
+          "keyword": "787",
+          "mentions": 11
+        },
+        {
+          "keyword": "boeing",
+          "mentions": 11
+        },
+        {
+          "keyword": "787-10",
+          "mentions": 10
+        },
+        {
+          "keyword": "dreamliner",
+          "mentions": 8
+        }
+      ],
+      "ife_features": {
+        "connectivity": true,
+        "seat": true
+      },
+      "ife_specs": {
+        "wifi_type": "Wi-Fi"
+      },
+      "transcript_available": false,
+      "transcript_excerpt": null,
+      "captions": [],
+      "transcript_full": "",
+      "source_tier": 2,
       "source_name": "Creator"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=9uHJclK66fw",
+      "title": "(FRITS #85) Scoot Flight Experience: TR262 Singapore SIN to Surabaya",
+      "year": 2026,
+      "published_at": "2026-12-27T09:04:17Z",
+      "channel_title": "Lone Star Flight Reviews (fka. Boria Travels)",
+      "view_count": 0,
+      "like_count": 2,
+      "ife_system": null,
+      "ife_system_inferred": false,
+      "ife_system_guess": "Panasonic eX3",
+      "chapters": [],
+      "media_type": "video",
+      "airlines_mentioned": [],
+      "aircraft_mentioned": [
+        {
+          "keyword": "dreamliner",
+          "mentions": 2
+        },
+        {
+          "keyword": "787",
+          "mentions": 1
+        },
+        {
+          "keyword": "boeing",
+          "mentions": 1
+        }
+      ],
+      "ife_features": {
+        "entertainment_system": true,
+        "content": true,
+        "connectivity": true,
+        "seat": true,
+        "usb_power": true
+      },
+      "ife_specs": {
+        "wifi_type": "Wi-Fi"
+      },
+      "transcript_available": false,
+      "transcript_excerpt": null,
+      "captions": [],
+      "transcript_full": "",
+      "source_tier": 2,
+      "source_name": "Creator"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=jA2RSKsO_6g",
+      "title": "Cathay Pacific A350 Business Class | 13 Hours from Hong Kong to Amsterdam",
+      "year": 2026,
+      "published_at": "2026-12-27T19:21:14Z",
+      "channel_title": "The Travel Man",
+      "view_count": 48,
+      "like_count": 3,
+      "ife_system": null,
+      "ife_system_inferred": false,
+      "ife_system_guess": "StudioCX",
+      "chapters": [],
+      "media_type": "video",
+      "airlines_mentioned": [
+        {
+          "keyword": "cathay pacific",
+          "mentions": 8
+        },
+        {
+          "keyword": "ana",
+          "mentions": 1
+        }
+      ],
+      "aircraft_mentioned": [
+        {
+          "keyword": "a350",
+          "mentions": 6
+        },
+        {
+          "keyword": "a350-900",
+          "mentions": 4
+        },
+        {
+          "keyword": "airbus",
+          "mentions": 3
+        }
+      ],
+      "ife_features": {
+        "entertainment_system": true,
+        "seat": true
+      },
+      "ife_specs": {},
+      "transcript_available": false,
+      "transcript_excerpt": null,
+      "captions": [],
+      "transcript_full": "",
+      "source_tier": 2,
+      "source_name": "Creator"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=N8bz81XKfGA",
+      "title": "Amazing ANA Domestic Premium Class | Boeing 777 & 767 – Trip Report 🇯🇵",
+      "year": 2026,
+      "published_at": "2026-12-27T16:00:26Z",
+      "channel_title": "Mat's Window Seat",
+      "view_count": 34,
+      "like_count": 3,
+      "ife_system": null,
+      "ife_system_inferred": false,
+      "ife_system_guess": "Panasonic eX3",
+      "chapters": [
+        {
+          "t": "00:00",
+          "sec": 0,
+          "title": "Video Overview",
+          "ife": false
+        },
+        {
+          "t": "00:34",
+          "sec": 34,
+          "title": "Haneda Airport",
+          "ife": false
+        },
+        {
+          "t": "01:32",
+          "sec": 92,
+          "title": "Boarding & Aircraft Info",
+          "ife": false
+        },
+        {
+          "t": "01:59",
+          "sec": 119,
+          "title": "ANA Domestic B777 Seat Info",
+          "ife": false
+        },
+        {
+          "t": "02:52",
+          "sec": 172,
+          "title": "Slippers and Headphones",
+          "ife": false
+        },
+        {
+          "t": "03:09",
+          "sec": 189,
+          "title": "Inflight Entertainment System",
+          "ife": true
+        },
+        {
+          "t": "03:45",
+          "sec": 225,
+          "title": "Departure from Haneda Airport",
+          "ife": false
+        },
+        {
+          "t": "04:26",
+          "sec": 266,
+          "title": "Dinner Service B777",
+          "ife": false
+        },
+        {
+          "t": "05:22",
+          "sec": 322,
+          "title": "Lavatory B777",
+          "ife": false
+        },
+        {
+          "t": "06:06",
+          "sec": 366,
+          "title": "Verdict ANA Boeing 777 Premium Class",
+          "ife": false
+        },
+        {
+          "t": "06:47",
+          "sec": 407,
+          "title": "Naha Okinawa Airport",
+          "ife": false
+        },
+        {
+          "t": "07:25",
+          "sec": 445,
+          "title": "ANA Domestic Premium Class Info",
+          "ife": false
+        },
+        {
+          "t": "08:08",
+          "sec": 488,
+          "title": "ANA Domestic B767 Seat Info",
+          "ife": false
+        },
+        {
+          "t": "09:07",
+          "sec": 547,
+          "title": "Departure from Naha Airport",
+          "ife": false
+        },
+        {
+          "t": "10:17",
+          "sec": 617,
+          "title": "Ana Domestic B767 Seat Info cont.",
+          "ife": false
+        },
+        {
+          "t": "10:48",
+          "sec": 648,
+          "title": "Breakfast Service B767",
+          "ife": false
+        },
+        {
+          "t": "11:25",
+          "sec": 685,
+          "title": "Lavatory B767",
+          "ife": false
+        },
+        {
+          "t": "11:56",
+          "sec": 716,
+          "title": "Verdict ANA Boeing 767 Premium Class",
+          "ife": false
+        }
+      ],
+      "media_type": "video",
+      "airlines_mentioned": [
+        {
+          "keyword": "ana",
+          "mentions": 12
+        }
+      ],
+      "aircraft_mentioned": [
+        {
+          "keyword": "boeing",
+          "mentions": 10
+        },
+        {
+          "keyword": "777",
+          "mentions": 9
+        }
+      ],
+      "ife_features": {
+        "entertainment_system": true,
+        "connectivity": true,
+        "seat": true
+      },
+      "ife_specs": {},
+      "transcript_available": false,
+      "transcript_excerpt": null,
+      "captions": [],
+      "transcript_full": "",
+      "source_tier": 2,
+      "source_name": "Creator"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=mOh1M28U5nE",
+      "title": "Flying Across the Atlantic in Aer Lingus Business Class 🇮🇪✈️🇺🇸 | Is It Worth It?",
+      "year": 2026,
+      "published_at": "2026-12-22T14:48:57Z",
+      "channel_title": "Travel Vlogs by RAVI KAWADE",
+      "view_count": 1355,
+      "like_count": 15,
+      "ife_system": null,
+      "ife_system_inferred": false,
+      "ife_system_guess": "Viasat (streaming)",
+      "chapters": [],
+      "media_type": "video",
+      "airlines_mentioned": [
+        {
+          "keyword": "level",
+          "mentions": 2
+        }
+      ],
+      "aircraft_mentioned": [
+        {
+          "keyword": "a321",
+          "mentions": 2
+        },
+        {
+          "keyword": "a321neo",
+          "mentions": 2
+        },
+        {
+          "keyword": "airbus",
+          "mentions": 1
+        }
+      ],
+      "ife_features": {
+        "entertainment_system": true,
+        "seat": true
+      },
+      "ife_specs": {},
+      "transcript_available": false,
+      "transcript_excerpt": null,
+      "captions": [],
+      "transcript_full": "",
+      "source_tier": 2,
+      "source_name": "Creator"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=nDVBny3Uya0",
+      "title": "EVA Air Business Class – Is This Asia's Most Underrated Airline? | Boeing 787-10",
+      "year": 2026,
+      "published_at": "2026-12-27T11:02:38Z",
+      "channel_title": "mosmiles",
+      "view_count": 624,
+      "like_count": 24,
+      "ife_system": null,
+      "ife_system_inferred": false,
+      "ife_system_guess": "Panasonic eX3",
+      "chapters": [
+        {
+          "t": "00:00",
+          "sec": 0,
+          "title": "Intro",
+          "ife": false
+        },
+        {
+          "t": "00:37",
+          "sec": 37,
+          "title": "Check-in/Boarding",
+          "ife": false
+        },
+        {
+          "t": "01:44",
+          "sec": 104,
+          "title": "Seat tour",
+          "ife": false
+        },
+        {
+          "t": "03:38",
+          "sec": 218,
+          "title": "Menu",
+          "ife": false
+        },
+        {
+          "t": "04:10",
+          "sec": 250,
+          "title": "Headphones",
+          "ife": false
+        },
+        {
+          "t": "04:20",
+          "sec": 260,
+          "title": "Privacy screen",
+          "ife": true
+        },
+        {
+          "t": "04:35",
+          "sec": 275,
+          "title": "Push back/Take off",
+          "ife": false
+        },
+        {
+          "t": "06:08",
+          "sec": 368,
+          "title": "IFE",
+          "ife": true
+        },
+        {
+          "t": "06:31",
+          "sec": 391,
+          "title": "Lounge",
+          "ife": false
+        },
+        {
+          "t": "07:06",
+          "sec": 426,
+          "title": "Lunch service",
+          "ife": false
+        },
+        {
+          "t": "08:17",
+          "sec": 497,
+          "title": "Toilet review",
+          "ife": false
+        },
+        {
+          "t": "08:27",
+          "sec": 507,
+          "title": "Comments",
+          "ife": false
+        },
+        {
+          "t": "09:09",
+          "sec": 549,
+          "title": "Wifi access",
+          "ife": true
+        },
+        {
+          "t": "09:15",
+          "sec": 555,
+          "title": "Thoughts/Landing",
+          "ife": false
+        }
+      ],
+      "media_type": "video",
+      "airlines_mentioned": [
+        {
+          "keyword": "eva air",
+          "mentions": 5
+        }
+      ],
+      "aircraft_mentioned": [
+        {
+          "keyword": "787",
+          "mentions": 5
+        },
+        {
+          "keyword": "boeing",
+          "mentions": 4
+        },
+        {
+          "keyword": "787-10",
+          "mentions": 3
+        },
+        {
+          "keyword": "dreamliner",
+          "mentions": 2
+        }
+      ],
+      "ife_features": {
+        "entertainment_system": true,
+        "connectivity": true,
+        "seat": true
+      },
+      "ife_specs": {
+        "wifi_type": "Wi-Fi"
+      },
+      "transcript_available": false,
+      "transcript_excerpt": null,
+      "captions": [],
+      "transcript_full": "",
+      "source_tier": 2,
+      "source_name": "Creator"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=6EU5Av_09kY",
+      "title": "Vietnam Airlines Flight Review ✈️ Airbus A350-900 & A321 | Mumbai to Vietnam to Bali | Episode 8",
+      "year": 2026,
+      "published_at": "2026-12-27T12:30:16Z",
+      "channel_title": "Ham Chale Ghumne",
+      "view_count": 51,
+      "like_count": 1,
+      "ife_system": null,
+      "ife_system_inferred": false,
+      "ife_system_guess": "Panasonic eX3",
+      "chapters": [],
+      "media_type": "video",
+      "airlines_mentioned": [],
+      "aircraft_mentioned": [
+        {
+          "keyword": "airbus",
+          "mentions": 10
+        },
+        {
+          "keyword": "a350",
+          "mentions": 7
+        },
+        {
+          "keyword": "a321",
+          "mentions": 6
+        },
+        {
+          "keyword": "a350-900",
+          "mentions": 4
+        }
+      ],
+      "ife_features": {
+        "seat": true
+      },
+      "ife_specs": {},
+      "transcript_available": false,
+      "transcript_excerpt": null,
+      "captions": [],
+      "transcript_full": "",
+      "source_tier": 2,
+      "source_name": "Creator"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=pbI0gA31EOM",
+      "title": "🇬🇧 LHR (London) 🇬🇧 ➡️ 🇨🇦 YYZ (Toronto) | Air Canada AC857 | Economy Class | Honest Flight Review",
+      "year": 2026,
+      "published_at": "2026-12-20T06:03:10Z",
+      "channel_title": "Xplorelifee",
+      "view_count": 966,
+      "like_count": 10,
+      "ife_system": null,
+      "ife_system_inferred": false,
+      "ife_system_guess": "Panasonic eX3",
+      "chapters": [],
+      "media_type": "video",
+      "airlines_mentioned": [
+        {
+          "keyword": "ana",
+          "mentions": 2
+        },
+        {
+          "keyword": "air canada",
+          "mentions": 2
+        }
+      ],
+      "aircraft_mentioned": [],
+      "ife_features": {
+        "entertainment_system": true
+      },
+      "ife_specs": {},
+      "transcript_available": false,
+      "transcript_excerpt": null,
+      "captions": [],
+      "transcript_full": "",
+      "source_tier": 2,
+      "source_name": "Creator"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=56Oj8crJbS4",
+      "title": "Lufthansa 747-400 Business Class Review: IAH to FRA (LH441) Houston to Frankfurt",
+      "year": 2026,
+      "published_at": "2026-12-15T04:37:57Z",
+      "channel_title": "Vikas Agarwal",
+      "view_count": 146,
+      "like_count": 1,
+      "ife_system": null,
+      "ife_system_inferred": false,
+      "ife_system_guess": "Thales AVANT",
+      "chapters": [
+        {
+          "t": "0:00",
+          "sec": 0,
+          "title": "Takeoff from Houston",
+          "ife": false
+        },
+        {
+          "t": "0:20",
+          "sec": 20,
+          "title": "Gate D16 and boarding",
+          "ife": false
+        },
+        {
+          "t": "0:31",
+          "sec": 31,
+          "title": "First look at the seat — 85K, upper deck",
+          "ife": false
+        },
+        {
+          "t": "0:55",
+          "sec": 55,
+          "title": "Seat controls and the open layout",
+          "ife": false
+        },
+        {
+          "t": "1:05",
+          "sec": 65,
+          "title": "Storage and bedding",
+          "ife": false
+        },
+        {
+          "t": "1:23",
+          "sec": 83,
+          "title": "Van Laack sleep shirt",
+          "ife": false
+        },
+        {
+          "t": "1:38",
+          "sec": 98,
+          "title": "Departure from Houston",
+          "ife": false
+        },
+        {
+          "t": "2:02",
+          "sec": 122,
+          "title": "Route to Frankfurt",
+          "ife": false
+        },
+        {
+          "t": "2:10",
+          "sec": 130,
+          "title": "Dinner menu",
+          "ife": false
+        },
+        {
+          "t": "2:28",
+          "sec": 148,
+          "title": "Bar, cocktails and drinks service",
+          "ife": false
+        },
+        {
+          "t": "3:06",
+          "sec": 186,
+          "title": "Beer, coffee and tea",
+          "ife": false
+        },
+        {
+          "t": "3:20",
+          "sec": 200,
+          "title": "Seatback entertainment and flight map",
+          "ife": true
+        },
+        {
+          "t": "3:55",
+          "sec": 235,
+          "title": "Breakfast before arrival",
+          "ife": false
+        },
+        {
+          "t": "4:15",
+          "sec": 255,
+          "title": "Window view on descent",
+          "ife": false
+        },
+        {
+          "t": "4:25",
+          "sec": 265,
+          "title": "Landing in Frankfurt",
+          "ife": false
+        },
+        {
+          "t": "4:45",
+          "sec": 285,
+          "title": "Verdict",
+          "ife": false
+        }
+      ],
+      "media_type": "video",
+      "airlines_mentioned": [
+        {
+          "keyword": "lufthansa",
+          "mentions": 3
+        }
+      ],
+      "aircraft_mentioned": [
+        {
+          "keyword": "777",
+          "mentions": 1
+        },
+        {
+          "keyword": "boeing",
+          "mentions": 1
+        },
+        {
+          "keyword": "777x",
+          "mentions": 1
+        }
+      ],
+      "ife_features": {
+        "seat": true,
+        "moving_map": true
+      },
+      "ife_specs": {},
+      "transcript_available": false,
+      "transcript_excerpt": null,
+      "captions": [],
+      "transcript_full": "",
+      "source_tier": 2,
+      "source_name": "Creator"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=FgWLR9QqLeQ",
+      "title": "Air Seychelles Business Class Airbus A320neo from Johannesburg to Victoria/Mahé Island in 4K",
+      "year": 2026,
+      "published_at": "2026-12-21T20:14:08Z",
+      "channel_title": "Hotels & Resorts All Around the World",
+      "view_count": 108,
+      "like_count": 0,
+      "ife_system": null,
+      "ife_system_inferred": false,
+      "ife_system_guess": "Viasat (streaming)",
+      "chapters": [],
+      "media_type": "video",
+      "airlines_mentioned": [],
+      "aircraft_mentioned": [
+        {
+          "keyword": "a320",
+          "mentions": 5
+        },
+        {
+          "keyword": "airbus",
+          "mentions": 3
+        }
+      ],
+      "ife_features": {
+        "entertainment_system": true,
+        "content": true,
+        "connectivity": true,
+        "4k_display": true,
+        "seat": true,
+        "usb_power": true
+      },
+      "ife_specs": {
+        "wifi_type": "Streaming"
+      },
+      "transcript_available": false,
+      "transcript_excerpt": null,
+      "captions": [],
+      "transcript_full": "",
+      "source_tier": 2,
+      "source_name": "Creator"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=uGjdV4AxI80",
+      "title": "Do Narrow-Body Aircraft Suit Singapore Airlines? | Boeing 737 MAX 8 Economy",
+      "year": 2026,
+      "published_at": "2026-12-27T13:00:07Z",
+      "channel_title": "Tristen’s Trip Reviews",
+      "view_count": 720,
+      "like_count": 15,
+      "ife_system": null,
+      "ife_system_inferred": false,
+      "ife_system_guess": "KrisWorld",
+      "chapters": [
+        {
+          "t": "00:00",
+          "sec": 0,
+          "title": "Introduction",
+          "ife": false
+        },
+        {
+          "t": "00:15",
+          "sec": 15,
+          "title": "Airport & Silk Air Story",
+          "ife": false
+        },
+        {
+          "t": "01:58",
+          "sec": 118,
+          "title": "Aircraft & Aircraft Information",
+          "ife": false
+        },
+        {
+          "t": "02:54",
+          "sec": 174,
+          "title": "Boarding",
+          "ife": false
+        },
+        {
+          "t": "03:24",
+          "sec": 204,
+          "title": "Seat",
+          "ife": false
+        },
+        {
+          "t": "04:14",
+          "sec": 254,
+          "title": "In-Flight Entertainment (IFE)",
+          "ife": true
+        },
+        {
+          "t": "04:42",
+          "sec": 282,
+          "title": "Taxiing and Safety Video",
+          "ife": false
+        },
+        {
+          "t": "05:29",
+          "sec": 329,
+          "title": "Takeoff & Ascend",
+          "ife": false
+        },
+        {
+          "t": "05:52",
+          "sec": 352,
+          "title": "Welcome to Tristen’s Trip Reviews",
+          "ife": false
+        },
+        {
+          "t": "06:50",
+          "sec": 410,
+          "title": "Inflight WiFi Status",
+          "ife": true
+        },
+        {
+          "t": "07:05",
+          "sec": 425,
+          "title": "Silk Air Story (Contd.)",
+          "ife": false
+        },
+        {
+          "t": "08:40",
+          "sec": 520,
+          "title": "Beverages",
+          "ife": false
+        },
+        {
+          "t": "08:48",
+          "sec": 528,
+          "title": "Cruising",
+          "ife": false
+        },
+        {
+          "t": "09:09",
+          "sec": 549,
+          "title": "Descent into Singapore",
+          "ife": false
+        },
+        {
+          "t": "09:39",
+          "sec": 579,
+          "title": "Landing",
+          "ife": false
+        },
+        {
+          "t": "10:15",
+          "sec": 615,
+          "title": "Feedback (Tristen’s SkyScore)",
+          "ife": false
+        },
+        {
+          "t": "12:22",
+          "sec": 742,
+          "title": "Score",
+          "ife": false
+        },
+        {
+          "t": "12:29",
+          "sec": 749,
+          "title": "General Verdict & Signing Off",
+          "ife": false
+        }
+      ],
+      "media_type": "video",
+      "airlines_mentioned": [
+        {
+          "keyword": "singapore airlines",
+          "mentions": 2
+        }
+      ],
+      "aircraft_mentioned": [
+        {
+          "keyword": "737",
+          "mentions": 2
+        },
+        {
+          "keyword": "737 max",
+          "mentions": 2
+        },
+        {
+          "keyword": "boeing",
+          "mentions": 1
+        }
+      ],
+      "ife_features": {
+        "entertainment_system": true,
+        "connectivity": true,
+        "seat": true
+      },
+      "ife_specs": {
+        "wifi_type": "Wi-Fi"
+      },
+      "transcript_available": false,
+      "transcript_excerpt": null,
+      "captions": [],
+      "transcript_full": "",
+      "source_tier": 2,
+      "source_name": "Creator"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=fYfCOUT4MF0",
+      "title": "Philippine Airlines A330 Business Class: What ₱4,000 Gets You from Cebu to Manila",
+      "year": 2026,
+      "published_at": "2026-12-22T15:06:22Z",
+      "channel_title": "OwenTravels",
+      "view_count": 2624,
+      "like_count": 17,
+      "ife_system": null,
+      "ife_system_inferred": false,
+      "ife_system_guess": "Panasonic eX3",
+      "chapters": [],
+      "media_type": "video",
+      "airlines_mentioned": [
+        {
+          "keyword": "ana",
+          "mentions": 1
+        }
+      ],
+      "aircraft_mentioned": [
+        {
+          "keyword": "a330",
+          "mentions": 4
+        },
+        {
+          "keyword": "airbus",
+          "mentions": 3
+        }
+      ],
+      "ife_features": {
+        "seat": true
+      },
+      "ife_specs": {},
+      "transcript_available": false,
+      "transcript_excerpt": null,
+      "captions": [],
+      "transcript_full": "",
+      "source_tier": 2,
+      "source_name": "Creator"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=uMbAkQ5bLFk",
+      "title": "Discovering Beijing | Etihad",
+      "year": 2026,
+      "published_at": "2026-12-26T09:08:56Z",
+      "channel_title": "Etihad Airways",
+      "view_count": 867,
+      "like_count": 47,
+      "ife_system": null,
+      "ife_system_inferred": false,
+      "ife_system_guess": "Panasonic eX3",
+      "chapters": [],
+      "media_type": "video",
+      "airlines_mentioned": [
+        {
+          "keyword": "etihad",
+          "mentions": 2
+        }
+      ],
+      "aircraft_mentioned": [],
+      "ife_features": {},
+      "ife_specs": {},
+      "transcript_available": false,
+      "transcript_excerpt": null,
+      "captions": [],
+      "transcript_full": "",
+      "source_tier": 2,
+      "source_name": "Official"
     }
   ],
-  "last_updated": "2026-12-27T10:01:07.326212"
+  "last_updated": "2026-12-28T11:03:52.042905"
 }
