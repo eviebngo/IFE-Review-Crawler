@@ -237036,7 +237036,9 @@
       "captions": [],
       "transcript_full": "",
       "source_tier": 2,
-      "source_name": "Creator"
+      "source_name": "Creator",
+      "sentiment": "neutral",
+      "sentiment_score": 0.0
     },
     {
       "url": "https://www.youtube.com/watch?v=9uHJclK66fw",
@@ -237081,7 +237083,9 @@
       "captions": [],
       "transcript_full": "",
       "source_tier": 2,
-      "source_name": "Creator"
+      "source_name": "Creator",
+      "sentiment": "negative",
+      "sentiment_score": -0.652
     },
     {
       "url": "https://www.youtube.com/watch?v=jA2RSKsO_6g",
@@ -237130,7 +237134,9 @@
       "captions": [],
       "transcript_full": "",
       "source_tier": 2,
-      "source_name": "Creator"
+      "source_name": "Creator",
+      "sentiment": "neutral",
+      "sentiment_score": 0.0
     },
     {
       "url": "https://www.youtube.com/watch?v=N8bz81XKfGA",
@@ -237281,7 +237287,9 @@
       "captions": [],
       "transcript_full": "",
       "source_tier": 2,
-      "source_name": "Creator"
+      "source_name": "Creator",
+      "sentiment": "positive",
+      "sentiment_score": 0.586
     },
     {
       "url": "https://www.youtube.com/watch?v=mOh1M28U5nE",
@@ -237326,7 +237334,9 @@
       "captions": [],
       "transcript_full": "",
       "source_tier": 2,
-      "source_name": "Creator"
+      "source_name": "Creator",
+      "sentiment": "positive",
+      "sentiment_score": 0.226
     },
     {
       "url": "https://www.youtube.com/watch?v=nDVBny3Uya0",
@@ -237463,7 +237473,9 @@
       "captions": [],
       "transcript_full": "",
       "source_tier": 2,
-      "source_name": "Creator"
+      "source_name": "Creator",
+      "sentiment": "neutral",
+      "sentiment_score": 0.0
     },
     {
       "url": "https://www.youtube.com/watch?v=6EU5Av_09kY",
@@ -237506,7 +237518,9 @@
       "captions": [],
       "transcript_full": "",
       "source_tier": 2,
-      "source_name": "Creator"
+      "source_name": "Creator",
+      "sentiment": "neutral",
+      "sentiment_score": 0.0
     },
     {
       "url": "https://www.youtube.com/watch?v=pbI0gA31EOM",
@@ -237541,7 +237555,9 @@
       "captions": [],
       "transcript_full": "",
       "source_tier": 2,
-      "source_name": "Creator"
+      "source_name": "Creator",
+      "sentiment": "positive",
+      "sentiment_score": 0.511
     },
     {
       "url": "https://www.youtube.com/watch?v=56Oj8crJbS4",
@@ -237683,7 +237699,9 @@
       "captions": [],
       "transcript_full": "",
       "source_tier": 2,
-      "source_name": "Creator"
+      "source_name": "Creator",
+      "sentiment": "neutral",
+      "sentiment_score": 0.0
     },
     {
       "url": "https://www.youtube.com/watch?v=FgWLR9QqLeQ",
@@ -237725,7 +237743,9 @@
       "captions": [],
       "transcript_full": "",
       "source_tier": 2,
-      "source_name": "Creator"
+      "source_name": "Creator",
+      "sentiment": "neutral",
+      "sentiment_score": 0.0
     },
     {
       "url": "https://www.youtube.com/watch?v=uGjdV4AxI80",
@@ -237882,7 +237902,9 @@
       "captions": [],
       "transcript_full": "",
       "source_tier": 2,
-      "source_name": "Creator"
+      "source_name": "Creator",
+      "sentiment": "neutral",
+      "sentiment_score": 0.0
     },
     {
       "url": "https://www.youtube.com/watch?v=fYfCOUT4MF0",
@@ -237922,7 +237944,9 @@
       "captions": [],
       "transcript_full": "",
       "source_tier": 2,
-      "source_name": "Creator"
+      "source_name": "Creator",
+      "sentiment": "neutral",
+      "sentiment_score": 0.0
     },
     {
       "url": "https://www.youtube.com/watch?v=uMbAkQ5bLFk",
@@ -237951,8 +237975,501 @@
       "captions": [],
       "transcript_full": "",
       "source_tier": 2,
+      "source_name": "Official",
+      "sentiment": "neutral",
+      "sentiment_score": 0.0
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=9exdDZuZyMQ",
+      "title": "Singapore Airlines Business Class: Brisbane to Frankfurt via Singapore: Full Review - September 2026",
+      "year": 2026,
+      "published_at": "2026-12-28T16:00:24Z",
+      "channel_title": "Moss Travel Media",
+      "view_count": 194,
+      "like_count": 0,
+      "ife_system": "KrisWorld",
+      "ife_system_inferred": false,
+      "ife_system_guess": null,
+      "chapters": [],
+      "media_type": "video",
+      "airlines_mentioned": [
+        {
+          "keyword": "singapore airlines",
+          "mentions": 12
+        }
+      ],
+      "aircraft_mentioned": [
+        {
+          "keyword": "airbus",
+          "mentions": 3
+        },
+        {
+          "keyword": "a350",
+          "mentions": 2
+        },
+        {
+          "keyword": "a350-900",
+          "mentions": 2
+        },
+        {
+          "keyword": "777",
+          "mentions": 1
+        },
+        {
+          "keyword": "a380",
+          "mentions": 1
+        }
+      ],
+      "ife_features": {
+        "entertainment_system": true,
+        "seat": true
+      },
+      "ife_specs": {},
+      "transcript_available": false,
+      "transcript_excerpt": null,
+      "captions": [],
+      "transcript_full": "",
+      "source_tier": 2,
+      "source_name": "Creator"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=_BvszJFcZ6o",
+      "title": "🇮🇳 Delhi (T3) - Mumbai (T2) 🇮🇳 | Air India Airbus A320neo Economy Class | FULL FLIGHT REPORT",
+      "year": 2026,
+      "published_at": "2026-12-28T14:30:12Z",
+      "channel_title": "The SkyDeck Reports",
+      "view_count": 3675,
+      "like_count": 30,
+      "ife_system": null,
+      "ife_system_inferred": false,
+      "ife_system_guess": "Panasonic eX3",
+      "chapters": [
+        {
+          "t": "00:00",
+          "sec": 0,
+          "title": "Introduction",
+          "ife": false
+        },
+        {
+          "t": "00:25",
+          "sec": 25,
+          "title": "Drive to Terminal 3 / Departure Hall / Check-in / Security",
+          "ife": false
+        },
+        {
+          "t": "02:40",
+          "sec": 160,
+          "title": "Airside / Terminal 3 Exploration",
+          "ife": false
+        },
+        {
+          "t": "09:45",
+          "sec": 585,
+          "title": "Boarding",
+          "ife": false
+        },
+        {
+          "t": "11:50",
+          "sec": 710,
+          "title": "Pushback",
+          "ife": false
+        },
+        {
+          "t": "14:30",
+          "sec": 870,
+          "title": "Taxi",
+          "ife": false
+        },
+        {
+          "t": "16:55",
+          "sec": 1015,
+          "title": "Take-off",
+          "ife": false
+        },
+        {
+          "t": "19:20",
+          "sec": 1160,
+          "title": "Seat Features",
+          "ife": false
+        },
+        {
+          "t": "19:50",
+          "sec": 1190,
+          "title": "Seat Pocket Content",
+          "ife": true
+        },
+        {
+          "t": "21:50",
+          "sec": 1310,
+          "title": "Meal Service",
+          "ife": false
+        },
+        {
+          "t": "22:25",
+          "sec": 1345,
+          "title": "Vista - In-flight Entertainment",
+          "ife": true
+        },
+        {
+          "t": "24:35",
+          "sec": 1475,
+          "title": "Lavatory Tour",
+          "ife": false
+        },
+        {
+          "t": "25:30",
+          "sec": 1530,
+          "title": "Descent in Mumbai",
+          "ife": false
+        },
+        {
+          "t": "28:00",
+          "sec": 1680,
+          "title": "Approach & Landing in Mumbai",
+          "ife": false
+        },
+        {
+          "t": "34:05",
+          "sec": 2045,
+          "title": "Exit Runway / Taxi to Gate",
+          "ife": false
+        },
+        {
+          "t": "37:10",
+          "sec": 2230,
+          "title": "Deplane",
+          "ife": false
+        },
+        {
+          "t": "38:40",
+          "sec": 2320,
+          "title": "Baggage Claim / Arrival Hall / Exit Airport",
+          "ife": false
+        }
+      ],
+      "media_type": "video",
+      "airlines_mentioned": [
+        {
+          "keyword": "air india",
+          "mentions": 8
+        }
+      ],
+      "aircraft_mentioned": [
+        {
+          "keyword": "a320",
+          "mentions": 4
+        },
+        {
+          "keyword": "airbus",
+          "mentions": 4
+        }
+      ],
+      "ife_features": {
+        "entertainment_system": true,
+        "seat": true
+      },
+      "ife_specs": {},
+      "transcript_available": false,
+      "transcript_excerpt": null,
+      "captions": [],
+      "transcript_full": "",
+      "source_tier": 2,
+      "source_name": "Creator"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=Et23CVPT1f8",
+      "title": "Etihad Airways Business Class Boeing 787-9 Abu Dhabi to Prague EY155 in 4K",
+      "year": 2026,
+      "published_at": "2026-12-28T15:52:07Z",
+      "channel_title": "Hotels & Resorts All Around the World",
+      "view_count": 71,
+      "like_count": 1,
+      "ife_system": null,
+      "ife_system_inferred": false,
+      "ife_system_guess": "Panasonic eX3",
+      "chapters": [],
+      "media_type": "video",
+      "airlines_mentioned": [
+        {
+          "keyword": "etihad",
+          "mentions": 3
+        }
+      ],
+      "aircraft_mentioned": [
+        {
+          "keyword": "787",
+          "mentions": 6
+        },
+        {
+          "keyword": "787-9",
+          "mentions": 3
+        },
+        {
+          "keyword": "dreamliner",
+          "mentions": 2
+        },
+        {
+          "keyword": "boeing",
+          "mentions": 2
+        },
+        {
+          "keyword": "787-10",
+          "mentions": 2
+        }
+      ],
+      "ife_features": {
+        "connectivity": true,
+        "4k_display": true,
+        "seat": true
+      },
+      "ife_specs": {
+        "wifi_type": "Wi-Fi"
+      },
+      "transcript_available": false,
+      "transcript_excerpt": null,
+      "captions": [],
+      "transcript_full": "",
+      "source_tier": 2,
+      "source_name": "Creator"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=iuagiJp7OoY",
+      "title": "SWISS Business Class Review: LX72 Zurich to Washington Dulles — The Full Flight",
+      "year": 2026,
+      "published_at": "2026-12-29T07:26:06Z",
+      "channel_title": "JetSet Tags",
+      "view_count": 8,
+      "like_count": 0,
+      "ife_system": null,
+      "ife_system_inferred": false,
+      "ife_system_guess": "Thales AVANT",
+      "chapters": [
+        {
+          "t": "0:00",
+          "sec": 0,
+          "title": "The Full Story",
+          "ife": false
+        },
+        {
+          "t": "0:39",
+          "sec": 39,
+          "title": "The Lounge — Zurich",
+          "ife": false
+        },
+        {
+          "t": "2:27",
+          "sec": 147,
+          "title": "Gate & Boarding",
+          "ife": false
+        },
+        {
+          "t": "3:01",
+          "sec": 181,
+          "title": "The Seat — 10A",
+          "ife": false
+        },
+        {
+          "t": "4:12",
+          "sec": 252,
+          "title": "The Amenity Kit",
+          "ife": false
+        },
+        {
+          "t": "4:47",
+          "sec": 287,
+          "title": "Service & The Menu",
+          "ife": false
+        },
+        {
+          "t": "5:24",
+          "sec": 324,
+          "title": "Dinner",
+          "ife": false
+        },
+        {
+          "t": "6:14",
+          "sec": 374,
+          "title": "Wi-Fi & The Middle Hours",
+          "ife": true
+        },
+        {
+          "t": "6:47",
+          "sec": 407,
+          "title": "Sleep",
+          "ife": false
+        },
+        {
+          "t": "7:14",
+          "sec": 434,
+          "title": "The Second Service",
+          "ife": false
+        },
+        {
+          "t": "7:48",
+          "sec": 468,
+          "title": "Landing — Washington Dulles",
+          "ife": false
+        },
+        {
+          "t": "8:24",
+          "sec": 504,
+          "title": "The Verdict",
+          "ife": false
+        }
+      ],
+      "media_type": "video",
+      "airlines_mentioned": [
+        {
+          "keyword": "swiss",
+          "mentions": 2
+        }
+      ],
+      "aircraft_mentioned": [],
+      "ife_features": {
+        "content": true,
+        "connectivity": true,
+        "seat": true
+      },
+      "ife_specs": {
+        "wifi_type": "Wi-Fi"
+      },
+      "transcript_available": false,
+      "transcript_excerpt": null,
+      "captions": [],
+      "transcript_full": "",
+      "source_tier": 2,
+      "source_name": "Creator"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=56hmydOQCTk",
+      "title": "[TRIP REPORT] Air Europa Boeing 737-800 (ECONOMY) Palma de Mallorca (PMI) - Madrid (MAD)",
+      "year": 2026,
+      "published_at": "2026-12-28T17:00:11Z",
+      "channel_title": "theplanesguy",
+      "view_count": 570,
+      "like_count": 8,
+      "ife_system": null,
+      "ife_system_inferred": false,
+      "ife_system_guess": "Viasat (streaming)",
+      "chapters": [],
+      "media_type": "video",
+      "airlines_mentioned": [],
+      "aircraft_mentioned": [
+        {
+          "keyword": "737",
+          "mentions": 2
+        },
+        {
+          "keyword": "boeing",
+          "mentions": 2
+        }
+      ],
+      "ife_features": {
+        "seat": true
+      },
+      "ife_specs": {},
+      "transcript_available": false,
+      "transcript_excerpt": null,
+      "captions": [],
+      "transcript_full": "",
+      "source_tier": 2,
+      "source_name": "Creator"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=6ZeYOk0U40I",
+      "title": "35 Heavy Jets Landing at London Heathrow",
+      "year": 2026,
+      "published_at": "2026-12-27T12:51:20Z",
+      "channel_title": "First Travel",
+      "view_count": 324,
+      "like_count": 4,
+      "ife_system": null,
+      "ife_system_inferred": false,
+      "ife_system_guess": "Panasonic eX3",
+      "chapters": [],
+      "media_type": "video",
+      "airlines_mentioned": [
+        {
+          "keyword": "british airways",
+          "mentions": 8
+        },
+        {
+          "keyword": "united airlines",
+          "mentions": 5
+        },
+        {
+          "keyword": "virgin atlantic",
+          "mentions": 5
+        },
+        {
+          "keyword": "american airlines",
+          "mentions": 4
+        },
+        {
+          "keyword": "qatar airways",
+          "mentions": 3
+        }
+      ],
+      "aircraft_mentioned": [
+        {
+          "keyword": "boeing",
+          "mentions": 29
+        },
+        {
+          "keyword": "787",
+          "mentions": 13
+        },
+        {
+          "keyword": "777",
+          "mentions": 12
+        },
+        {
+          "keyword": "airbus",
+          "mentions": 11
+        },
+        {
+          "keyword": "787-9",
+          "mentions": 11
+        }
+      ],
+      "ife_features": {},
+      "ife_specs": {},
+      "transcript_available": false,
+      "transcript_excerpt": null,
+      "captions": [],
+      "transcript_full": "",
+      "source_tier": 2,
+      "source_name": "Creator"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=uDAzT3bj52M",
+      "title": "Hikari Journeys | ​Episode 3: London, The Missing Piece​",
+      "year": 2026,
+      "published_at": "2026-12-26T10:00:38Z",
+      "channel_title": "Qatar Airways",
+      "view_count": 136181,
+      "like_count": 293,
+      "ife_system": null,
+      "ife_system_inferred": false,
+      "ife_system_guess": "Oryx One",
+      "chapters": [],
+      "media_type": "video",
+      "airlines_mentioned": [
+        {
+          "keyword": "qatar airways",
+          "mentions": 2
+        }
+      ],
+      "aircraft_mentioned": [],
+      "ife_features": {},
+      "ife_specs": {},
+      "transcript_available": false,
+      "transcript_excerpt": null,
+      "captions": [],
+      "transcript_full": "",
+      "source_tier": 2,
       "source_name": "Official"
     }
   ],
-  "last_updated": "2026-12-28T11:03:52.042905"
+  "last_updated": "2026-12-29T10:41:17.081669"
 }
