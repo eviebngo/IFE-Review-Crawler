@@ -223414,78 +223414,66 @@
         {
           "t": "00:00",
           "sec": 0,
-          "title": "Arrival into New York",
+          "title": "Intro",
           "ife": false
         },
         {
-          "t": "04:05",
-          "sec": 245,
-          "title": "Transferring from LaGuardia to JFK",
-          "ife": false
-        },
-        {
-          "t": "6:05",
-          "sec": 365,
-          "title": "Gulf Air GF 90 to Bahrain",
-          "ife": false
-        },
-        {
-          "t": "7:24",
-          "sec": 444,
+          "t": "01:19",
+          "sec": 79,
           "title": "Route to Bahrain and take off from Rwy 31L",
           "ife": false
         },
         {
-          "t": "13:02",
-          "sec": 782,
+          "t": "06:56",
+          "sec": 416,
           "title": "Inflight entertainment",
           "ife": true
         },
         {
-          "t": "14:20",
-          "sec": 860,
+          "t": "08:15",
+          "sec": 495,
           "title": "Fully able to control Dreamliner windows when dimmed",
           "ife": false
         },
         {
-          "t": "14:49",
-          "sec": 889,
+          "t": "08:44",
+          "sec": 524,
           "title": "Lunch is served",
           "ife": false
         },
         {
-          "t": "17:06",
-          "sec": 1026,
+          "t": "11:01",
+          "sec": 661,
           "title": "Second meal Pizza",
           "ife": false
         },
         {
-          "t": "18:27",
-          "sec": 1107,
+          "t": "12:16",
+          "sec": 736,
           "title": "Third meal Breakfast",
           "ife": false
         },
         {
-          "t": "19:25",
-          "sec": 1165,
+          "t": "13:12",
+          "sec": 792,
           "title": "Starlink has arrived at Gulf Air",
           "ife": false
         },
         {
-          "t": "20:28",
-          "sec": 1228,
+          "t": "14:19",
+          "sec": 859,
           "title": "Arrival in Bahrain and landing on Rwy 12L",
           "ife": false
         },
         {
-          "t": "23:04",
-          "sec": 1384,
+          "t": "16:58",
+          "sec": 1018,
           "title": "Previous flight on A9C-FH in Falcon Gold Business Class",
           "ife": false
         },
         {
-          "t": "23:55",
-          "sec": 1435,
+          "t": "17:49",
+          "sec": 1069,
           "title": "Gemini jets 1:200 Gulf Air Boeing 787-9 Dreamliner",
           "ife": false
         }
