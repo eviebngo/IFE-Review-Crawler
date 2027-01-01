@@ -239237,7 +239237,9 @@
       "captions": [],
       "transcript_full": "",
       "source_tier": 2,
-      "source_name": "Creator"
+      "source_name": "Creator",
+      "sentiment": "neutral",
+      "sentiment_score": 0.0
     },
     {
       "url": "https://www.youtube.com/watch?v=_oWol0eX0vw",
@@ -239281,7 +239283,9 @@
       "captions": [],
       "transcript_full": "",
       "source_tier": 2,
-      "source_name": "Creator"
+      "source_name": "Creator",
+      "sentiment": "neutral",
+      "sentiment_score": 0.0
     },
     {
       "url": "https://www.youtube.com/watch?v=ulKw7ONULA8",
@@ -239325,7 +239329,9 @@
       "captions": [],
       "transcript_full": "",
       "source_tier": 2,
-      "source_name": "Creator"
+      "source_name": "Creator",
+      "sentiment": "neutral",
+      "sentiment_score": 0.0
     },
     {
       "url": "https://www.youtube.com/watch?v=Y59gVc5PLlQ",
@@ -239369,7 +239375,9 @@
       "captions": [],
       "transcript_full": "",
       "source_tier": 2,
-      "source_name": "Creator"
+      "source_name": "Creator",
+      "sentiment": "neutral",
+      "sentiment_score": 0.0
     },
     {
       "url": "https://www.youtube.com/watch?v=IVaoIY5tVoE",
@@ -239513,7 +239521,9 @@
       "captions": [],
       "transcript_full": "",
       "source_tier": 2,
-      "source_name": "Creator"
+      "source_name": "Creator",
+      "sentiment": "neutral",
+      "sentiment_score": 0.0
     },
     {
       "url": "https://www.youtube.com/watch?v=NvybVEaCiss",
@@ -239568,7 +239578,9 @@
       "captions": [],
       "transcript_full": "",
       "source_tier": 2,
-      "source_name": "Creator"
+      "source_name": "Creator",
+      "sentiment": "neutral",
+      "sentiment_score": 0.0
     },
     {
       "url": "https://www.youtube.com/watch?v=FS1_vYGo6js",
@@ -239673,7 +239685,9 @@
       "captions": [],
       "transcript_full": "",
       "source_tier": 2,
-      "source_name": "Creator"
+      "source_name": "Creator",
+      "sentiment": "positive",
+      "sentiment_score": 0.713
     },
     {
       "url": "https://www.youtube.com/watch?v=ksoNqitactU",
@@ -239820,7 +239834,9 @@
       "captions": [],
       "transcript_full": "",
       "source_tier": 2,
-      "source_name": "Creator"
+      "source_name": "Creator",
+      "sentiment": "neutral",
+      "sentiment_score": 0.0
     },
     {
       "url": "https://www.youtube.com/watch?v=OG2_YdgtvWY",
@@ -239853,7 +239869,9 @@
       "captions": [],
       "transcript_full": "",
       "source_tier": 2,
-      "source_name": "Creator"
+      "source_name": "Creator",
+      "sentiment": "positive",
+      "sentiment_score": 0.226
     },
     {
       "url": "https://www.youtube.com/watch?v=WKpvK9bUkPE",
@@ -240002,7 +240020,9 @@
       "captions": [],
       "transcript_full": "",
       "source_tier": 2,
-      "source_name": "Creator"
+      "source_name": "Creator",
+      "sentiment": "neutral",
+      "sentiment_score": 0.0
     },
     {
       "url": "https://www.youtube.com/watch?v=nUeZI4seO6k",
@@ -240237,7 +240257,9 @@
       "captions": [],
       "transcript_full": "",
       "source_tier": 2,
-      "source_name": "Creator"
+      "source_name": "Creator",
+      "sentiment": "positive",
+      "sentiment_score": 0.421
     },
     {
       "url": "https://www.youtube.com/watch?v=ooyGTs3x_xs",
@@ -240399,7 +240421,9 @@
       "captions": [],
       "transcript_full": "",
       "source_tier": 2,
-      "source_name": "Creator"
+      "source_name": "Creator",
+      "sentiment": "neutral",
+      "sentiment_score": 0.0
     },
     {
       "url": "https://www.youtube.com/watch?v=KOA9Jqkp3E0",
@@ -240434,7 +240458,9 @@
       "captions": [],
       "transcript_full": "",
       "source_tier": 2,
-      "source_name": "Creator"
+      "source_name": "Creator",
+      "sentiment": "neutral",
+      "sentiment_score": 0.0
     },
     {
       "url": "https://www.youtube.com/watch?v=-dwk9Nm-7h4",
@@ -240478,7 +240504,9 @@
       "captions": [],
       "transcript_full": "",
       "source_tier": 2,
-      "source_name": "Creator"
+      "source_name": "Creator",
+      "sentiment": "neutral",
+      "sentiment_score": 0.0
     },
     {
       "url": "https://www.youtube.com/watch?v=EsFGepth9Ok",
@@ -240701,7 +240729,9 @@
       "captions": [],
       "transcript_full": "",
       "source_tier": 2,
-      "source_name": "Creator"
+      "source_name": "Creator",
+      "sentiment": "negative",
+      "sentiment_score": -0.447
     },
     {
       "url": "https://www.youtube.com/watch?v=3uozbS00Y7I",
@@ -240994,8 +241024,660 @@
       "captions": [],
       "transcript_full": "",
       "source_tier": 2,
+      "source_name": "Creator",
+      "sentiment": "neutral",
+      "sentiment_score": 0.0
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=xIxDPFilD00",
+      "title": "Qatar Airways QR944 Doha to Singapore Airbus A350-900 Economy Class Review Flight Trip Report Part 5",
+      "year": 2026,
+      "published_at": "2026-12-31T10:30:07Z",
+      "channel_title": "TTC Explora",
+      "view_count": 13,
+      "like_count": 0,
+      "ife_system": null,
+      "ife_system_inferred": false,
+      "ife_system_guess": "Oryx One",
+      "chapters": [],
+      "media_type": "video",
+      "airlines_mentioned": [
+        {
+          "keyword": "qatar airways",
+          "mentions": 12
+        }
+      ],
+      "aircraft_mentioned": [
+        {
+          "keyword": "a350",
+          "mentions": 7
+        },
+        {
+          "keyword": "airbus",
+          "mentions": 5
+        },
+        {
+          "keyword": "a350-900",
+          "mentions": 4
+        }
+      ],
+      "ife_features": {
+        "seat": true
+      },
+      "ife_specs": {},
+      "transcript_available": false,
+      "transcript_excerpt": null,
+      "captions": [],
+      "transcript_full": "",
+      "source_tier": 2,
+      "source_name": "Creator"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=POHP_erEZ8k",
+      "title": "Qatar Airways QR944 Doha to Singapore Airbus A350-900 Economy Class Review Flight Trip Report Part 6",
+      "year": 2026,
+      "published_at": "2026-12-31T11:00:27Z",
+      "channel_title": "TTC Explora",
+      "view_count": 43,
+      "like_count": 1,
+      "ife_system": null,
+      "ife_system_inferred": false,
+      "ife_system_guess": "Oryx One",
+      "chapters": [],
+      "media_type": "video",
+      "airlines_mentioned": [
+        {
+          "keyword": "qatar airways",
+          "mentions": 12
+        }
+      ],
+      "aircraft_mentioned": [
+        {
+          "keyword": "a350",
+          "mentions": 7
+        },
+        {
+          "keyword": "airbus",
+          "mentions": 5
+        },
+        {
+          "keyword": "a350-900",
+          "mentions": 4
+        }
+      ],
+      "ife_features": {
+        "seat": true
+      },
+      "ife_specs": {},
+      "transcript_available": false,
+      "transcript_excerpt": null,
+      "captions": [],
+      "transcript_full": "",
+      "source_tier": 2,
+      "source_name": "Creator"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=DxmxlLoLNWk",
+      "title": "Qatar Airways, but it's a Cathay Pacific Cabin! | HKG–Doha 777 Economy Review",
+      "year": 2027,
+      "published_at": "2027-01-01T10:00:09Z",
+      "channel_title": "HK Flyer Flight Reviews",
+      "view_count": 11,
+      "like_count": 2,
+      "ife_system": null,
+      "ife_system_inferred": false,
+      "ife_system_guess": "Oryx One",
+      "chapters": [
+        {
+          "t": "00:00",
+          "sec": 0,
+          "title": "Intro: Check-in at Hong Kong Airport",
+          "ife": false
+        },
+        {
+          "t": "00:34",
+          "sec": 34,
+          "title": "Before boarding: Dining at the Intervals Bar",
+          "ife": false
+        },
+        {
+          "t": "00:54",
+          "sec": 54,
+          "title": "The Doha route and the ex-Cathay 777",
+          "ife": false
+        },
+        {
+          "t": "02:06",
+          "sec": 126,
+          "title": "Seat characteristics",
+          "ife": false
+        },
+        {
+          "t": "02:48",
+          "sec": 168,
+          "title": "Inflight entertainment",
+          "ife": true
+        },
+        {
+          "t": "03:54",
+          "sec": 234,
+          "title": "Before takeoff: announcements and safety video",
+          "ife": false
+        },
+        {
+          "t": "05:13",
+          "sec": 313,
+          "title": "Inflight Wi-Fi and menu",
+          "ife": true
+        },
+        {
+          "t": "05:56",
+          "sec": 356,
+          "title": "First meal",
+          "ife": false
+        },
+        {
+          "t": "07:34",
+          "sec": 454,
+          "title": "Lavatory visit",
+          "ife": false
+        },
+        {
+          "t": "08:08",
+          "sec": 488,
+          "title": "Waking up and second meal",
+          "ife": false
+        },
+        {
+          "t": "09:28",
+          "sec": 568,
+          "title": "Landing in Doha",
+          "ife": false
+        },
+        {
+          "t": "10:20",
+          "sec": 620,
+          "title": "Final verdict",
+          "ife": false
+        }
+      ],
+      "media_type": "video",
+      "airlines_mentioned": [
+        {
+          "keyword": "qatar airways",
+          "mentions": 3
+        },
+        {
+          "keyword": "cathay pacific",
+          "mentions": 2
+        }
+      ],
+      "aircraft_mentioned": [
+        {
+          "keyword": "777",
+          "mentions": 5
+        },
+        {
+          "keyword": "boeing",
+          "mentions": 2
+        }
+      ],
+      "ife_features": {
+        "connectivity": true,
+        "seat": true
+      },
+      "ife_specs": {
+        "wifi_type": "Wi-Fi"
+      },
+      "transcript_available": false,
+      "transcript_excerpt": null,
+      "captions": [],
+      "transcript_full": "",
+      "source_tier": 2,
+      "source_name": "Creator"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=A6PUDAHF_6Y",
+      "title": "TRIP REPORT | Qantas A330-200 Economy: Better Value Than Singapore Airlines? | SIN to MEL | QF38",
+      "year": 2027,
+      "published_at": "2027-01-01T02:00:21Z",
+      "channel_title": "Ryancy Flight and Travel",
+      "view_count": 160,
+      "like_count": 4,
+      "ife_system": null,
+      "ife_system_inferred": false,
+      "ife_system_guess": "Panasonic eX3",
+      "chapters": [
+        {
+          "t": "00:00",
+          "sec": 0,
+          "title": "Introduction",
+          "ife": false
+        },
+        {
+          "t": "01:07",
+          "sec": 67,
+          "title": "Check In & Seat Selection",
+          "ife": false
+        },
+        {
+          "t": "02:17",
+          "sec": 137,
+          "title": "SIN Airport T1 Experience",
+          "ife": false
+        },
+        {
+          "t": "02:55",
+          "sec": 175,
+          "title": "Aircraft Introduction",
+          "ife": false
+        },
+        {
+          "t": "03:48",
+          "sec": 228,
+          "title": "Boarding",
+          "ife": false
+        },
+        {
+          "t": "04:53",
+          "sec": 293,
+          "title": "Cabin Walkthrough",
+          "ife": false
+        },
+        {
+          "t": "05:55",
+          "sec": 355,
+          "title": "Seat Features",
+          "ife": false
+        },
+        {
+          "t": "08:16",
+          "sec": 496,
+          "title": "Departure",
+          "ife": false
+        },
+        {
+          "t": "09:49",
+          "sec": 589,
+          "title": "In-flight Entertainment System",
+          "ife": true
+        },
+        {
+          "t": "11:25",
+          "sec": 685,
+          "title": "Supper Service",
+          "ife": false
+        },
+        {
+          "t": "12:25",
+          "sec": 745,
+          "title": "Lavatory Visit",
+          "ife": false
+        },
+        {
+          "t": "13:20",
+          "sec": 800,
+          "title": "Rest Time",
+          "ife": false
+        },
+        {
+          "t": "14:41",
+          "sec": 881,
+          "title": "Breakfast Service",
+          "ife": false
+        },
+        {
+          "t": "16:36",
+          "sec": 996,
+          "title": "Descent & Landing",
+          "ife": false
+        },
+        {
+          "t": "18:15",
+          "sec": 1095,
+          "title": "My Review",
+          "ife": false
+        },
+        {
+          "t": "19:05",
+          "sec": 1145,
+          "title": "Final Verdict",
+          "ife": false
+        }
+      ],
+      "media_type": "video",
+      "airlines_mentioned": [
+        {
+          "keyword": "qantas",
+          "mentions": 5
+        },
+        {
+          "keyword": "singapore airlines",
+          "mentions": 2
+        }
+      ],
+      "aircraft_mentioned": [
+        {
+          "keyword": "a330",
+          "mentions": 5
+        },
+        {
+          "keyword": "airbus",
+          "mentions": 3
+        }
+      ],
+      "ife_features": {
+        "entertainment_system": true,
+        "connectivity": true,
+        "seat": true
+      },
+      "ife_specs": {
+        "wifi_type": "Wi-Fi",
+        "controller": "Tablet"
+      },
+      "transcript_available": false,
+      "transcript_excerpt": null,
+      "captions": [],
+      "transcript_full": "",
+      "source_tier": 2,
+      "source_name": "Creator"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=eIkviIZhG9M",
+      "title": "FLIGHT REVIEW: Saudia airlines Boeing 787-10 SV852 jeddah to phuket (Economy class). #saudia #jeddah",
+      "year": 2026,
+      "published_at": "2026-12-31T06:59:37Z",
+      "channel_title": "aus-lebo aviation ",
+      "view_count": 230,
+      "like_count": 8,
+      "ife_system": null,
+      "ife_system_inferred": false,
+      "ife_system_guess": "Panasonic eX3",
+      "chapters": [],
+      "media_type": "video",
+      "airlines_mentioned": [],
+      "aircraft_mentioned": [
+        {
+          "keyword": "787",
+          "mentions": 2
+        },
+        {
+          "keyword": "boeing",
+          "mentions": 2
+        },
+        {
+          "keyword": "dreamliner",
+          "mentions": 1
+        },
+        {
+          "keyword": "787-9",
+          "mentions": 1
+        },
+        {
+          "keyword": "787-10",
+          "mentions": 1
+        }
+      ],
+      "ife_features": {
+        "seat": true
+      },
+      "ife_specs": {},
+      "transcript_available": false,
+      "transcript_excerpt": null,
+      "captions": [],
+      "transcript_full": "",
+      "source_tier": 2,
+      "source_name": "Creator"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=v8K5MDB4Vew",
+      "title": "THAI AIRWAYS A350 BUSINESS CLASS | Is Royal Silk Really That Good?",
+      "year": 2026,
+      "published_at": "2026-12-31T18:28:17Z",
+      "channel_title": "BoardingTimeHD",
+      "view_count": 0,
+      "like_count": 1,
+      "ife_system": null,
+      "ife_system_inferred": false,
+      "ife_system_guess": "Thales AVANT",
+      "chapters": [
+        {
+          "t": "00:00",
+          "sec": 0,
+          "title": "Intro",
+          "ife": false
+        },
+        {
+          "t": "00:49",
+          "sec": 49,
+          "title": "Jewel Changi Airport",
+          "ife": false
+        },
+        {
+          "t": "01:43",
+          "sec": 103,
+          "title": "Departures Hall",
+          "ife": false
+        },
+        {
+          "t": "03:23",
+          "sec": 203,
+          "title": "Sats Premier Lounge",
+          "ife": false
+        },
+        {
+          "t": "05:37",
+          "sec": 337,
+          "title": "Boarding",
+          "ife": false
+        },
+        {
+          "t": "09:25",
+          "sec": 565,
+          "title": "Take off from Singapore Changi Airport (SIN)",
+          "ife": false
+        },
+        {
+          "t": "12:36",
+          "sec": 756,
+          "title": "Catering service: Lunch",
+          "ife": false
+        },
+        {
+          "t": "15:06",
+          "sec": 906,
+          "title": "IFE system",
+          "ife": true
+        },
+        {
+          "t": "20:24",
+          "sec": 1224,
+          "title": "Landing at Suvarnabhumi Airport (BKK)",
+          "ife": false
+        },
+        {
+          "t": "27:09",
+          "sec": 1629,
+          "title": "Landing at Singapore Changi Airport (SIN)",
+          "ife": false
+        }
+      ],
+      "media_type": "video",
+      "airlines_mentioned": [
+        {
+          "keyword": "thai airways",
+          "mentions": 5
+        }
+      ],
+      "aircraft_mentioned": [
+        {
+          "keyword": "a350",
+          "mentions": 6
+        },
+        {
+          "keyword": "airbus",
+          "mentions": 4
+        },
+        {
+          "keyword": "a350-900",
+          "mentions": 3
+        }
+      ],
+      "ife_features": {
+        "entertainment_system": true,
+        "seat": true
+      },
+      "ife_specs": {},
+      "transcript_available": false,
+      "transcript_excerpt": null,
+      "captions": [],
+      "transcript_full": "",
+      "source_tier": 2,
+      "source_name": "Creator"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=vkSuiDKmZX4",
+      "title": "Thai Airways A320 Business Class | Bangkok to Chiang Mai (TG 120) Flight Review",
+      "year": 2026,
+      "published_at": "2026-12-31T12:21:39Z",
+      "channel_title": "Thapakorn Journeys",
+      "view_count": 578,
+      "like_count": 8,
+      "ife_system": null,
+      "ife_system_inferred": false,
+      "ife_system_guess": "Thales AVANT",
+      "chapters": [],
+      "media_type": "video",
+      "airlines_mentioned": [
+        {
+          "keyword": "thai airways",
+          "mentions": 3
+        }
+      ],
+      "aircraft_mentioned": [
+        {
+          "keyword": "a320",
+          "mentions": 3
+        },
+        {
+          "keyword": "airbus",
+          "mentions": 2
+        }
+      ],
+      "ife_features": {
+        "seat": true
+      },
+      "ife_specs": {},
+      "transcript_available": false,
+      "transcript_excerpt": null,
+      "captions": [],
+      "transcript_full": "",
+      "source_tier": 2,
+      "source_name": "Creator"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=VLytHJhdaiU",
+      "title": "SINGAPORE AIRLINES vs EMIRATES | Which Premium Economy is Better?",
+      "year": 2026,
+      "published_at": "2026-12-31T06:00:32Z",
+      "channel_title": "Airside Travel",
+      "view_count": 66,
+      "like_count": 1,
+      "ife_system": null,
+      "ife_system_inferred": false,
+      "ife_system_guess": "Emirates ICE",
+      "chapters": [],
+      "media_type": "video",
+      "airlines_mentioned": [
+        {
+          "keyword": "emirates",
+          "mentions": 5
+        },
+        {
+          "keyword": "singapore airlines",
+          "mentions": 4
+        }
+      ],
+      "aircraft_mentioned": [
+        {
+          "keyword": "a380",
+          "mentions": 3
+        }
+      ],
+      "ife_features": {
+        "seat": true
+      },
+      "ife_specs": {},
+      "transcript_available": false,
+      "transcript_excerpt": null,
+      "captions": [],
+      "transcript_full": "",
+      "source_tier": 2,
+      "source_name": "Creator"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=eZlFLepArrw",
+      "title": "Window Seat Sounds: American 737-800 Takeoff and Landing",
+      "year": 2026,
+      "published_at": "2026-12-31T15:27:16Z",
+      "channel_title": "First Travel",
+      "view_count": 37,
+      "like_count": 4,
+      "ife_system": null,
+      "ife_system_inferred": false,
+      "ife_system_guess": "Panasonic eX3",
+      "chapters": [
+        {
+          "t": "00:00",
+          "sec": 0,
+          "title": "Pushback at Dallas Fort Worth (DFW)",
+          "ife": false
+        },
+        {
+          "t": "02:38",
+          "sec": 158,
+          "title": "Takeoff and Climb to Cruise Altitude",
+          "ife": false
+        },
+        {
+          "t": "06:08",
+          "sec": 368,
+          "title": "Final Approach and Landing at Washington Reagan National (DCA)",
+          "ife": false
+        }
+      ],
+      "media_type": "video",
+      "airlines_mentioned": [
+        {
+          "keyword": "american airlines",
+          "mentions": 2
+        },
+        {
+          "keyword": "ana",
+          "mentions": 1
+        }
+      ],
+      "aircraft_mentioned": [
+        {
+          "keyword": "737",
+          "mentions": 6
+        },
+        {
+          "keyword": "boeing",
+          "mentions": 3
+        }
+      ],
+      "ife_features": {
+        "seat": true
+      },
+      "ife_specs": {},
+      "transcript_available": false,
+      "transcript_excerpt": null,
+      "captions": [],
+      "transcript_full": "",
+      "source_tier": 2,
       "source_name": "Creator"
     }
   ],
-  "last_updated": "2026-12-31T10:34:21.952539"
+  "last_updated": "2027-01-01T10:53:24.533084"
 }
